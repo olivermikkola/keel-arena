@@ -639,6 +639,10 @@ def markdown_summary(summary):
 
 
 def markdown_prediction(prediction):
+    composite = prediction["composite_metric"]
+    composite_txt = "unknown" if composite is None else f"{composite:.1%}"
+    params = prediction["param_count_b"]
+    params_txt = "unknown" if params is None else str(params)
     lines = [
         f"# Baseline prediction: {prediction['display_name']}",
         "",
@@ -646,14 +650,12 @@ def markdown_prediction(prediction):
         f"Catalog model: `{prediction['model']}`",
         f"Purpose: **{prediction['purpose']}**",
         "",
-        f"- Size tier: **{prediction['size_tier']}** "
-        f"({prediction['param_count_b'] if prediction['param_count_b'] is not None else 'unknown'}B)",
+        f"- Size tier: **{prediction['size_tier']}** ({params_txt}B)",
         f"- Overall Elo: **{prediction['elo']:.1f}** "
         f"(rank {prediction['overall_rank']}/{prediction['overall_count']})",
         f"- Size-tier Elo rank: **{prediction['size_tier_rank']}/"
         f"{prediction['size_tier_count']}**",
-        f"- Composite metric: "
-        f"{'unknown' if prediction['composite_metric'] is None else f'{prediction['composite_metric']:.1%}'}",
+        f"- Composite metric: {composite_txt}",
         "",
         "## Source scores",
         "",

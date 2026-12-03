@@ -84,10 +84,12 @@ def markdown(report):
                 lines.append(f"| {name} | no | — | — | — | "
                              f"{_rate((report.get('contestants') or {}).get(name, {}).get('matched_task_mean_solve_rate'))} |")
                 continue
+            elo = row.get('baseline_elo')
+            elo_txt = 'unknown' if elo is None else f'{elo:.1f}'
             lines.append(
                 f"| {name} | {row.get('display_name') or row.get('model')} | "
                 f"{row.get('size_tier') or '—'} | "
-                f"{'unknown' if row.get('baseline_elo') is None else f'{row['baseline_elo']:.1f}'} | "
+                f"{elo_txt} | "
                 f"{row.get('baseline_size_tier_rank') or '—'} | "
                 f"{_rate(row.get('arena_task_mean'))} |"
             )
