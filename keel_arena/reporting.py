@@ -71,6 +71,29 @@ def markdown(report):
                 f"{_rate(row['position_consistency'])} |"
             )
 
+    baseline = report.get('baseline_context')
+    if baseline:
+        lines += ['', '## External baseline context', '',
+                  f"Catalog purpose: **{baseline.get('purpose', 'unknown')}**; "
+                  f"models: {baseline.get('model_count', 0)}.",
+                  '',
+                  '| Contestant | Baseline match | Size tier | Baseline Elo | Tier rank | Arena task mean |',
+                  '| --- | --- | --- | ---: | ---: | ---: |']
+        for name, row in baseline.get('contestants', {}).items():
+            if not row.get('matched'):
+                lines.append(f"| {name} | no | — | — | — | "
+                             f"{_rate((report.get('contestants') or {}).get(name, {}).get('matched_task_mean_solve_rate'))} |")
+                continue
+            lines.append(
+                f"| {name} | {row.get('display_name') or row.get('model')} | "
+                f"{row.get('size_tier') or '—'} | "
+                f"{'unknown' if row.get('baseline_elo') is None else f'{row['baseline_elo']:.1f}'} | "
+                f"{row.get('baseline_size_tier_rank') or '—'} | "
+                f"{_rate(row.get('arena_task_mean'))} |"
+            )
+        if baseline.get('guidance'):
+            lines += ['', baseline['guidance']]
+
     lines += ['', '## Repeated attempts', '',
               '| k | Eligible tasks | ' + ' | '.join(names) + ' |',
               '| ---: | ---: | ' + ' | '.join('---:' for _ in names) + ' |']

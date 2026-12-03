@@ -16,6 +16,7 @@ ALLOWED_DIRS = {
     "tests",
     "docs",
     "examples",
+    "examples/baselines",
     "examples/synthetic-keel-mobile",
     "examples/synthetic-keel-mobile/base-run",
     "examples/synthetic-keel-mobile/adapted-run",

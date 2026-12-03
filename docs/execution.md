@@ -21,6 +21,14 @@ This does not claim that container isolation or model quality has been verified.
 - [Original development task pack](task-pack.md), pinned image and content
   manifests, with real Harbor/Docker oracle and no-op grading controls.
 
+## Baseline catalog
+
+Offline model list + size-aware Elo from Terminal-Bench / DeepSWE / ClawBench-style
+scores now lands in `keel_arena/baselines.py` with the demo catalog under
+`examples/baselines/`. Use it to pre-screen Hugging Face models before spending a
+Keel Arena run. Hub `fetch-baselines` is opt-in only; CI stays offline. See
+[baselines.md](baselines.md).
+
 ## Remaining end-to-end work
 
 1. Verify the new frozen-study command across complete live model comparisons.
