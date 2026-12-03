@@ -6,6 +6,7 @@ claims that Arena matches these projects' benchmark coverage.
 | Project | Useful mechanism | Arena decision |
 | --- | --- | --- |
 | Harbor | Installed-agent adapters, separate verifier environments, trial artifacts, ATIF | Integrate the existing engine; keep model execution out of the reporting CLI. Pin 0.26.0, validate its actual SDK, and retain native evidence. |
+| Terminal-Bench / DeepSWE / ClawBench / Artificial Analysis / BigCodeBench / Open LLM Leaderboard | Public coding-agent and LLM leaderboards (HF datasets + AA public embed), with harness/model identity and size metadata | Offline multi-source baseline catalog (`docs/baselines.md`) with published snapshots, size tiers, and Elo. Opt-in `fetch-baselines` for AA embed / ClawBench / BigCodeBench / OLL; never CI network. Arena stays the Keel-specific add-on. |
 | SWE-bench | Grade final patches against protected repository tests; explicit broken/fixed controls | Test task verifiers with broken, repaired and adversarial submissions before trusting a model score. Use content hashes and fresh run directories; never reuse a cached score for a changed patch. |
 | Inspect | Detailed evaluation logs, error policies, repeated epochs and clustered metrics | Keep infrastructure errors distinct, preserve unknown usage, and compare paired tasks. Repetitions are not independent tasks. Add task-clustered uncertainty before interpreting leaderboard differences. |
 | HumanEval | Combinatorial pass@k over repeated samples | Report it on explicit shared eligible cohorts, with sampling assumptions visible. |
@@ -35,9 +36,14 @@ A successful backend process without a valid protected reward is not a solve.
 - [Inspect clustered metrics](https://inspect.aisi.org.uk/metrics.html)
 - [HumanEval estimator](https://github.com/openai/human-eval/blob/master/human_eval/evaluation.py)
 - [Aider end-to-end benchmark methodology](https://aider.chat/docs/benchmarks.html)
+- [Terminal-Bench 2.1 on Hugging Face](https://huggingface.co/datasets/harborframework/terminal-bench-2.1)
+- [DeepSWE on Hugging Face](https://huggingface.co/datasets/datacurve/deep-swe)
+- [ClawBench leaderboard CSV](https://huggingface.co/datasets/NAIL-Group/ClawBench)
 
-No third-party source or dataset is vendored. Any future reuse must preserve the
-upstream license and attribution; techniques are reimplemented for Arena's needs.
+No third-party task corpora are vendored. Public baseline fixtures under
+`examples/baselines/` must stay attribution-labeled and purpose-tagged.
+Any future reuse must preserve the upstream license and attribution; techniques
+are reimplemented for Arena's needs.
 
 ## Slow-prefill transport finding
 

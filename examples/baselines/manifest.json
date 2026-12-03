@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "purpose": "published_snapshot",
+  "generated_at": "2026-12-03",
+  "default": "catalog.json",
+  "parts": [
+    "aa-intelligence.json",
+    "aa-coding-benchmarks.json",
+    "aa-capability-benchmarks.json",
+    "clawbench.json",
+    "bigcodebench.json",
+    "open-llm-leaderboard.json"
+  ]
+}

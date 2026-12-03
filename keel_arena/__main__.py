@@ -39,6 +39,10 @@ def main(argv=None):
             "run-study",
             "export-trace",
             "list-suites",
+            "list-models",
+            "baselines",
+            "predict",
+            "fetch-baselines",
             "init-study",
             "probe-edge",
             "judge",
@@ -69,7 +73,7 @@ def main(argv=None):
     parser.add_argument("--probe-edge", action="store_true", help="probe contestant endpoints during init-study")
     # probe-edge / judge shared options
     parser.add_argument("--base-url", help="OpenAI-compatible endpoint base URL")
-    parser.add_argument("--model", help="model identifier for probe-edge or judge")
+    parser.add_argument("--model", help="model identifier for probe-edge, judge, or predict")
     parser.add_argument("--api-key-env", default=None, help="environment variable holding API key")
     parser.add_argument("--streams", default="1,4", help="comma-separated concurrent stream counts for probe-edge")
     # judge / calibrate options
@@ -77,6 +81,23 @@ def main(argv=None):
     parser.add_argument("--overrides", help="path to human calibration overrides JSON")
     parser.add_argument("--results", help="optional results JSON to update during calibrate")
     parser.add_argument("--seed", type=int, default=0, help="judge RNG seed")
+    # baselines / list-models / predict
+    parser.add_argument(
+        "--baselines",
+        help="baseline catalog JSON (models + Terminal-Bench/DeepSWE/ClawBench-style scores)",
+    )
+    parser.add_argument(
+        "--size-tier",
+        help="filter list-models / baselines Elo to a size tier (lt-3B, 3-8B, 8-32B, 32-70B, 70B-plus, frontier)",
+    )
+    parser.add_argument(
+        "--source",
+        help="filter list-models or fetch-baselines source id (terminal-bench, deepswe, clawbench)",
+    )
+    parser.add_argument(
+        "--merge-into",
+        help="for fetch-baselines: existing catalog to merge the fetched snapshot into",
+    )
     # compare-keel-mobile / view --against options
     parser.add_argument(
         "--against",
@@ -129,11 +150,75 @@ def main(argv=None):
             parser.error("compare-keel-mobile supports --format json or markdown")
     if args.command == "calibrate" and not args.overrides:
         parser.error("calibrate requires --overrides")
+    if args.command in ("list-models", "baselines", "predict") and not args.baselines:
+        parser.error(f"{args.command} requires --baselines")
+    if args.command == "predict" and not args.model and not args.result:
+        parser.error("predict requires --model (or a model id as the result positional)")
+    if args.command == "fetch-baselines":
+        if not args.source:
+            parser.error(
+                "fetch-baselines requires --source "
+                "(aa-embed, clawbench, bigcodebench, open-llm-leaderboard, all)"
+            )
+        if not args.out:
+            parser.error("fetch-baselines requires --out")
+    if args.command == "report" and args.baselines and args.format in ("svg", "html"):
+        parser.error("report --baselines supports --format json or markdown")
 
     try:
         if args.command == "list-suites":
             from .quickstart import discover_suites
             result = discover_suites()
+        elif args.command == "list-models":
+            from .baselines import list_models, load_catalog
+            catalog = load_catalog(args.baselines)
+            result = list_models(catalog, size_tier=args.size_tier, source_id=args.source)
+        elif args.command == "baselines":
+            from .baselines import (
+                compute_baseline_elo,
+                load_catalog,
+                markdown_summary,
+                summarize_catalog,
+            )
+            catalog = load_catalog(args.baselines)
+            if args.size_tier or args.source:
+                board = compute_baseline_elo(
+                    catalog,
+                    source_id=args.source,
+                    size_tier=args.size_tier,
+                )
+                result = {
+                    "purpose": catalog["purpose"],
+                    "source": args.source,
+                    "size_tier": args.size_tier,
+                    "elo": board,
+                }
+            else:
+                result = summarize_catalog(catalog)
+                if args.format == "markdown":
+                    print(markdown_summary(result), end="")
+                    return 0
+        elif args.command == "predict":
+            from .baselines import load_catalog, markdown_prediction, predict_model
+            catalog = load_catalog(args.baselines)
+            query = args.model or args.result
+            result = predict_model(catalog, query)
+            if args.format == "markdown":
+                print(markdown_prediction(result), end="")
+                return 0
+        elif args.command == "fetch-baselines":
+            from .baselines import fetch_hub_snapshot, load_catalog, merge_catalogs
+            fetched = fetch_hub_snapshot(args.source)
+            if args.merge_into:
+                fetched = merge_catalogs(load_catalog(args.merge_into), fetched)
+            _write_json_out(args.out, fetched)
+            result = {
+                "written": args.out,
+                "purpose": fetched["purpose"],
+                "models": len(fetched["models"]),
+                "scores": len(fetched["scores"]),
+                "source": args.source,
+            }
         elif args.command == "init-study":
             from .quickstart import init_study
             result = init_study(
@@ -145,6 +230,25 @@ def main(argv=None):
                 thermal_limit_c=args.thermal_limit,
                 probe_edge=args.probe_edge,
             )
+            if args.baselines:
+                from .baselines import load_catalog, predict_model, resolve_model
+                catalog = load_catalog(args.baselines)
+                preview = {}
+                for name in result.get("contestants", {}):
+                    model_id = resolve_model(catalog, name)
+                    if model_id is None:
+                        preview[name] = {"matched": False}
+                    else:
+                        prediction = predict_model(catalog, model_id)
+                        preview[name] = {
+                            "matched": True,
+                            "model": prediction["model"],
+                            "baseline_elo": prediction["elo"],
+                            "size_tier": prediction["size_tier"],
+                            "size_tier_rank": prediction["size_tier_rank"],
+                            "overall_rank": prediction["overall_rank"],
+                        }
+                result = {**result, "baseline_preview": preview}
         elif args.command == "probe-edge":
             from .edge import detect_hardware, probe_server
             if args.base_url:
@@ -260,9 +364,13 @@ def main(argv=None):
                 if args.command == "report"
                 else {"valid": True, "purpose": data["purpose"], "attempts": len(data["attempts"])}
             )
+            if args.command == "report" and args.baselines:
+                from .baselines import annotate_arena_report, load_catalog
+                result = annotate_arena_report(result, load_catalog(args.baselines))
     except Exception as error:
         # Inputs can contain private data: do not echo values or file paths.
-        if args.command == "compare-keel-mobile" and isinstance(error, InvalidResult):
+        if args.command in ("compare-keel-mobile", "predict", "list-models", "baselines",
+                            "fetch-baselines") and isinstance(error, InvalidResult):
             # These messages are fixed strings that never include input values.
             print(f"keel-arena: {error}", file=sys.stderr)
         else:

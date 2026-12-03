@@ -1,0 +1,398 @@
+{
+  "schema_version": 1,
+  "purpose": "demonstration",
+  "generated_at": "2026-06-03",
+  "notes": "Demonstration baseline catalog for Keel Arena. Edge open-weight rows are synthetic relative rankings for tooling demos (purpose=demonstration), not measured leaderboard claims. ClawBench-style frontier rows mirror the public NAIL-Group/ClawBench leaderboard CSV shape for importer tests. Replace or merge with a published_snapshot before treating numbers as external measurements.",
+  "sources": {
+    "terminal-bench": {
+      "display_name": "Terminal-Bench 2.1",
+      "hub_dataset": "harborframework/terminal-bench-2.1",
+      "metric": "accuracy",
+      "url": "https://huggingface.co/datasets/harborframework/terminal-bench-2.1",
+      "snapshot_date": "2026-06-03",
+      "license_note": "Benchmark tasks Apache-2.0; demo scores are synthetic",
+      "task_count": 89
+    },
+    "deepswe": {
+      "display_name": "DeepSWE",
+      "hub_dataset": "datacurve/deep-swe",
+      "metric": "resolve_rate",
+      "url": "https://huggingface.co/datasets/datacurve/deep-swe",
+      "snapshot_date": "2026-06-03",
+      "license_note": "Upstream dataset may be gated; demo scores are synthetic",
+      "task_count": 113
+    },
+    "clawbench": {
+      "display_name": "ClawBench",
+      "hub_dataset": "NAIL-Group/ClawBench",
+      "metric": "pass_rate",
+      "url": "https://huggingface.co/datasets/NAIL-Group/ClawBench",
+      "snapshot_date": "2026-06-03",
+      "license_note": "Apache-2.0 public leaderboard CSV shape",
+      "task_count": 130
+    }
+  },
+  "models": {
+    "smollm2-1.7b-instruct": {
+      "display_name": "SmolLM2 1.7B Instruct",
+      "huggingface_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "param_count_b": 1.7,
+      "size_tier": "lt-3B",
+      "aliases": ["smollm2-1.7b", "smol-1.7b", "demo-edge-2b"],
+      "family": "smollm"
+    },
+    "qwen2.5-coder-3b-instruct": {
+      "display_name": "Qwen2.5-Coder 3B Instruct",
+      "huggingface_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+      "param_count_b": 3.1,
+      "size_tier": "3-8B",
+      "aliases": ["qwen2.5-coder-3b", "qwen-3b", "qwen3b"],
+      "family": "qwen-coder"
+    },
+    "phi-4-mini-instruct": {
+      "display_name": "Phi-4-mini Instruct",
+      "huggingface_id": "microsoft/Phi-4-mini-instruct",
+      "param_count_b": 3.8,
+      "size_tier": "3-8B",
+      "aliases": ["phi-4-mini", "phi4-mini"],
+      "family": "phi"
+    },
+    "qwen2.5-coder-7b-instruct": {
+      "display_name": "Qwen2.5-Coder 7B Instruct",
+      "huggingface_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "param_count_b": 7.6,
+      "size_tier": "3-8B",
+      "aliases": ["qwen2.5-coder-7b", "qwen-7b", "qwen7b", "qwen-4b", "demo-edge-4b"],
+      "family": "qwen-coder"
+    },
+    "deepseek-r1-distill-qwen-7b": {
+      "display_name": "DeepSeek-R1-Distill-Qwen-7B",
+      "huggingface_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "param_count_b": 7.6,
+      "size_tier": "3-8B",
+      "aliases": ["r1-distill-qwen-7b", "deepseek-7b"],
+      "family": "deepseek"
+    },
+    "qwen2.5-coder-14b-instruct": {
+      "display_name": "Qwen2.5-Coder 14B Instruct",
+      "huggingface_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "param_count_b": 14.7,
+      "size_tier": "8-32B",
+      "aliases": ["qwen2.5-coder-14b", "qwen-14b"],
+      "family": "qwen-coder"
+    },
+    "bonsai-9b": {
+      "display_name": "Bonsai 9B (demo contestant)",
+      "huggingface_id": null,
+      "param_count_b": 9.0,
+      "size_tier": "8-32B",
+      "aliases": ["bonsai-9b", "bonsai9b"],
+      "family": "keel-demo",
+      "notes": "Matches synthetic Arena contestant naming for integration demos"
+    },
+    "glm-5.1": {
+      "display_name": "GLM-5.1",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier",
+      "aliases": ["glm-5.1", "glm5.1"],
+      "family": "glm"
+    },
+    "deepseek-v4-pro": {
+      "display_name": "DeepSeek-V4-Pro",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier",
+      "aliases": ["deepseek-v4-pro"],
+      "family": "deepseek"
+    },
+    "claude-opus-4-7": {
+      "display_name": "Claude Opus 4.7",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier",
+      "aliases": ["claude-opus-4-7", "opus-4.7"],
+      "family": "claude"
+    },
+    "gpt-5.5": {
+      "display_name": "GPT-5.5",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier",
+      "aliases": ["gpt-5.5", "gpt5.5"],
+      "family": "gpt"
+    }
+  },
+  "scores": [
+    {
+      "model": "smollm2-1.7b-instruct",
+      "source": "terminal-bench",
+      "harness": "keel-demo",
+      "metric_value": 0.08,
+      "metric_raw": "8%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "smollm2-1.7b-instruct",
+      "source": "deepswe",
+      "harness": "keel-demo",
+      "metric_value": 0.05,
+      "metric_raw": "5%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "smollm2-1.7b-instruct",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.04,
+      "metric_raw": "4%",
+      "n_tasks": 130,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-3b-instruct",
+      "source": "terminal-bench",
+      "harness": "keel-demo",
+      "metric_value": 0.18,
+      "metric_raw": "18%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-3b-instruct",
+      "source": "deepswe",
+      "harness": "keel-demo",
+      "metric_value": 0.12,
+      "metric_raw": "12%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-3b-instruct",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.09,
+      "metric_raw": "9%",
+      "n_tasks": 130,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "phi-4-mini-instruct",
+      "source": "terminal-bench",
+      "harness": "keel-demo",
+      "metric_value": 0.22,
+      "metric_raw": "22%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "phi-4-mini-instruct",
+      "source": "deepswe",
+      "harness": "keel-demo",
+      "metric_value": 0.15,
+      "metric_raw": "15%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "phi-4-mini-instruct",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.11,
+      "metric_raw": "11%",
+      "n_tasks": 130,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "terminal-bench",
+      "harness": "keel-demo",
+      "metric_value": 0.31,
+      "metric_raw": "31%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "deepswe",
+      "harness": "keel-demo",
+      "metric_value": 0.24,
+      "metric_raw": "24%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-7b-instruct",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.17,
+      "metric_raw": "17%",
+      "n_tasks": 130,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "deepseek-r1-distill-qwen-7b",
+      "source": "terminal-bench",
+      "harness": "keel-demo",
+      "metric_value": 0.28,
+      "metric_raw": "28%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "deepseek-r1-distill-qwen-7b",
+      "source": "deepswe",
+      "harness": "keel-demo",
+      "metric_value": 0.27,
+      "metric_raw": "27%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "deepseek-r1-distill-qwen-7b",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.16,
+      "metric_raw": "16%",
+      "n_tasks": 130,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-14b-instruct",
+      "source": "terminal-bench",
+      "harness": "keel-demo",
+      "metric_value": 0.41,
+      "metric_raw": "41%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-14b-instruct",
+      "source": "deepswe",
+      "harness": "keel-demo",
+      "metric_value": 0.36,
+      "metric_raw": "36%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "qwen2.5-coder-14b-instruct",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.23,
+      "metric_raw": "23%",
+      "n_tasks": 130,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "bonsai-9b",
+      "source": "terminal-bench",
+      "harness": "keel-demo",
+      "metric_value": 0.34,
+      "metric_raw": "34%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "bonsai-9b",
+      "source": "deepswe",
+      "harness": "keel-demo",
+      "metric_value": 0.29,
+      "metric_raw": "29%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "bonsai-9b",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.19,
+      "metric_raw": "19%",
+      "n_tasks": 130,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "glm-5.1",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.4846,
+      "metric_raw": "48.46",
+      "n_tasks": 130,
+      "provenance": "clawbench_leaderboard_csv_shape"
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.4385,
+      "metric_raw": "43.85",
+      "n_tasks": 130,
+      "provenance": "clawbench_leaderboard_csv_shape"
+    },
+    {
+      "model": "claude-opus-4-7",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.5467,
+      "metric_raw": "54.67",
+      "n_tasks": 75,
+      "provenance": "clawbench_leaderboard_csv_shape"
+    },
+    {
+      "model": "gpt-5.5",
+      "source": "clawbench",
+      "harness": "hermes",
+      "metric_value": 0.4815,
+      "metric_raw": "48.15",
+      "n_tasks": 81,
+      "provenance": "clawbench_leaderboard_csv_shape"
+    },
+    {
+      "model": "glm-5.1",
+      "source": "terminal-bench",
+      "harness": "terminus-2",
+      "metric_value": 0.72,
+      "metric_raw": "72%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "claude-opus-4-7",
+      "source": "terminal-bench",
+      "harness": "claude-code",
+      "metric_value": 0.78,
+      "metric_raw": "78%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "gpt-5.5",
+      "source": "terminal-bench",
+      "harness": "codex",
+      "metric_value": 0.75,
+      "metric_raw": "75%",
+      "n_tasks": 89,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "source": "deepswe",
+      "harness": "mini-swe-agent",
+      "metric_value": 0.68,
+      "metric_raw": "68%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    },
+    {
+      "model": "claude-opus-4-7",
+      "source": "deepswe",
+      "harness": "mini-swe-agent",
+      "metric_value": 0.74,
+      "metric_raw": "74%",
+      "n_tasks": 113,
+      "provenance": "synthetic_demonstration"
+    }
+  ]
+}

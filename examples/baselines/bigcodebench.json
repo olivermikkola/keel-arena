@@ -1,0 +1,3938 @@
+{
+  "generated_at": "2026-12-03",
+  "models": {
+    "artigenz-coder-ds-6.7b": {
+      "aliases": [
+        "Artigenz-Coder-DS-6.7B",
+        "Artigenz/Artigenz-Coder-DS-6.7B",
+        "Artigenz-Coder-DS-6.7B"
+      ],
+      "display_name": "Artigenz-Coder-DS-6.7B",
+      "family": "bigcodebench",
+      "huggingface_id": "Artigenz/Artigenz-Coder-DS-6.7B",
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "athene-70b": {
+      "aliases": [
+        "Athene-70B",
+        "Nexusflow/Athene-70B",
+        "Athene-70B"
+      ],
+      "display_name": "Athene-70B",
+      "family": "bigcodebench",
+      "huggingface_id": "Nexusflow/Athene-70B",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "athene-v2-agent": {
+      "aliases": [
+        "Athene-V2-Agent",
+        "Nexusflow/Athene-V2-Agent",
+        "Athene-V2-Agent"
+      ],
+      "display_name": "Athene-V2-Agent",
+      "family": "bigcodebench",
+      "huggingface_id": "Nexusflow/Athene-V2-Agent",
+      "param_count_b": 72.0,
+      "size_tier": "70B-plus"
+    },
+    "athene-v2-chat": {
+      "aliases": [
+        "Athene-V2-Chat",
+        "Nexusflow/Athene-V2-Chat",
+        "Athene-V2-Chat"
+      ],
+      "display_name": "Athene-V2-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "Nexusflow/Athene-V2-Chat",
+      "param_count_b": 72.0,
+      "size_tier": "70B-plus"
+    },
+    "autocoder": {
+      "aliases": [
+        "AutoCoder",
+        "Bin12345/AutoCoder",
+        "AutoCoder"
+      ],
+      "display_name": "AutoCoder",
+      "family": "bigcodebench",
+      "huggingface_id": "Bin12345/AutoCoder",
+      "param_count_b": 33.0,
+      "size_tier": "32-70B"
+    },
+    "autocoder-qw-7b": {
+      "aliases": [
+        "AutoCoder-QW-7B",
+        "Bin12345/AutoCoder_QW_7B",
+        "AutoCoder_QW_7B"
+      ],
+      "display_name": "AutoCoder-QW-7B",
+      "family": "bigcodebench",
+      "huggingface_id": "Bin12345/AutoCoder_QW_7B",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "autocoder-s-6.7b": {
+      "aliases": [
+        "AutoCoder-S-6.7B",
+        "Bin12345/AutoCoder_S_6.7B",
+        "AutoCoder_S_6.7B"
+      ],
+      "display_name": "AutoCoder-S-6.7B",
+      "family": "bigcodebench",
+      "huggingface_id": "Bin12345/AutoCoder_S_6.7B",
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "c4ai-command-r-08-2024": {
+      "aliases": [
+        "C4AI-Command-R-08-2024",
+        "CohereForAI/c4ai-command-r-08-2024",
+        "c4ai-command-r-08-2024"
+      ],
+      "display_name": "C4AI-Command-R-08-2024",
+      "family": "bigcodebench",
+      "huggingface_id": "CohereForAI/c4ai-command-r-08-2024",
+      "param_count_b": 32.3,
+      "size_tier": "32-70B"
+    },
+    "claude-3-opus-20240229": {
+      "aliases": [
+        "Claude-3-Opus-20240229"
+      ],
+      "display_name": "Claude-3-Opus-20240229",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-3-sonnet-20240229": {
+      "aliases": [
+        "Claude-3-Sonnet-20240229"
+      ],
+      "display_name": "Claude-3-Sonnet-20240229",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-3.5-haiku-20241022": {
+      "aliases": [
+        "Claude-3.5-Haiku-20241022"
+      ],
+      "display_name": "Claude-3.5-Haiku-20241022",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-3.5-sonnet-20240620": {
+      "aliases": [
+        "Claude-3.5-Sonnet-20240620"
+      ],
+      "display_name": "Claude-3.5-Sonnet-20240620",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-3.5-sonnet-20241022": {
+      "aliases": [
+        "Claude-3.5-Sonnet-20241022"
+      ],
+      "display_name": "Claude-3.5-Sonnet-20241022",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "codegeex4-all-9b": {
+      "aliases": [
+        "CodeGeex4-All-9B",
+        "THUDM/codegeex4-all-9b",
+        "codegeex4-all-9b"
+      ],
+      "display_name": "CodeGeex4-All-9B",
+      "family": "bigcodebench",
+      "huggingface_id": "THUDM/codegeex4-all-9b",
+      "param_count_b": 9.0,
+      "size_tier": "8-32B"
+    },
+    "codegemma-2b": {
+      "aliases": [
+        "CodeGemma-2B",
+        "google/codegemma-2b",
+        "codegemma-2b"
+      ],
+      "display_name": "CodeGemma-2B",
+      "family": "bigcodebench",
+      "huggingface_id": "google/codegemma-2b",
+      "param_count_b": 2.0,
+      "size_tier": "lt-3B"
+    },
+    "codegemma-7b": {
+      "aliases": [
+        "CodeGemma-7B",
+        "google/codegemma-7b",
+        "codegemma-7b"
+      ],
+      "display_name": "CodeGemma-7B",
+      "family": "bigcodebench",
+      "huggingface_id": "google/codegemma-7b",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "codegemma-7b-instruct": {
+      "aliases": [
+        "CodeGemma-7B-Instruct",
+        "google/codegemma-7b-it",
+        "codegemma-7b-it"
+      ],
+      "display_name": "CodeGemma-7B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "google/codegemma-7b-it",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "codellama-13b-base": {
+      "aliases": [
+        "CodeLlama-13B-Base",
+        "codellama/CodeLlama-13b-hf",
+        "CodeLlama-13b-hf"
+      ],
+      "display_name": "CodeLlama-13B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "codellama/CodeLlama-13b-hf",
+      "param_count_b": 13.0,
+      "size_tier": "8-32B"
+    },
+    "codellama-13b-instruct": {
+      "aliases": [
+        "CodeLlama-13B-Instruct",
+        "codellama/CodeLlama-13b-Instruct-hf",
+        "CodeLlama-13b-Instruct-hf"
+      ],
+      "display_name": "CodeLlama-13B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "codellama/CodeLlama-13b-Instruct-hf",
+      "param_count_b": 13.0,
+      "size_tier": "8-32B"
+    },
+    "codellama-34b-base": {
+      "aliases": [
+        "CodeLlama-34B-Base",
+        "codellama/CodeLlama-34b-hf",
+        "CodeLlama-34b-hf"
+      ],
+      "display_name": "CodeLlama-34B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "codellama/CodeLlama-34b-hf",
+      "param_count_b": 34.0,
+      "size_tier": "32-70B"
+    },
+    "codellama-34b-instruct": {
+      "aliases": [
+        "CodeLlama-34B-Instruct",
+        "codellama/CodeLlama-34b-Instruct-hf",
+        "CodeLlama-34b-Instruct-hf"
+      ],
+      "display_name": "CodeLlama-34B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "codellama/CodeLlama-34b-Instruct-hf",
+      "param_count_b": 34.0,
+      "size_tier": "32-70B"
+    },
+    "codellama-70b-base": {
+      "aliases": [
+        "CodeLlama-70B-Base",
+        "codellama/CodeLlama-70b-hf",
+        "CodeLlama-70b-hf"
+      ],
+      "display_name": "CodeLlama-70B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "codellama/CodeLlama-70b-hf",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "codellama-70b-instruct": {
+      "aliases": [
+        "CodeLlama-70B-Instruct",
+        "codellama/CodeLlama-70b-Instruct-hf",
+        "CodeLlama-70b-Instruct-hf"
+      ],
+      "display_name": "CodeLlama-70B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "codellama/CodeLlama-70b-Instruct-hf",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "codellama-7b-base": {
+      "aliases": [
+        "CodeLlama-7B-Base",
+        "codellama/CodeLlama-7b-hf",
+        "CodeLlama-7b-hf"
+      ],
+      "display_name": "CodeLlama-7B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "codellama/CodeLlama-7b-hf",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "codellama-7b-instruct": {
+      "aliases": [
+        "CodeLlama-7B-Instruct",
+        "codellama/CodeLlama-7b-Instruct-hf",
+        "CodeLlama-7b-Instruct-hf"
+      ],
+      "display_name": "CodeLlama-7B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "codellama/CodeLlama-7b-Instruct-hf",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "codeqwen1.5-7b": {
+      "aliases": [
+        "CodeQwen1.5-7B",
+        "Qwen/CodeQwen1.5-7B",
+        "CodeQwen1.5-7B"
+      ],
+      "display_name": "CodeQwen1.5-7B",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/CodeQwen1.5-7B",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "codeqwen1.5-7b-chat": {
+      "aliases": [
+        "CodeQwen1.5-7B-Chat",
+        "Qwen/CodeQwen1.5-7B-Chat",
+        "CodeQwen1.5-7B-Chat"
+      ],
+      "display_name": "CodeQwen1.5-7B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/CodeQwen1.5-7B-Chat",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "codestral-22b-v0.1": {
+      "aliases": [
+        "Codestral-22B-v0.1",
+        "mistralai/Codestral-22B-v0.1",
+        "Codestral-22B-v0.1"
+      ],
+      "display_name": "Codestral-22B-v0.1",
+      "family": "bigcodebench",
+      "huggingface_id": "mistralai/Codestral-22B-v0.1",
+      "param_count_b": 22.0,
+      "size_tier": "8-32B"
+    },
+    "codestral-mamba": {
+      "aliases": [
+        "Codestral-Mamba",
+        "mistralai/mamba-codestral-7B-v0.1",
+        "mamba-codestral-7B-v0.1"
+      ],
+      "display_name": "Codestral-Mamba",
+      "family": "bigcodebench",
+      "huggingface_id": "mistralai/mamba-codestral-7B-v0.1",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "command-r": {
+      "aliases": [
+        "Command R+",
+        "CohereForAI/c4ai-command-r-plus",
+        "c4ai-command-r-plus"
+      ],
+      "display_name": "Command R+",
+      "family": "bigcodebench",
+      "huggingface_id": "CohereForAI/c4ai-command-r-plus",
+      "param_count_b": 104.0,
+      "size_tier": "70B-plus"
+    },
+    "deepcoder-14b-preview": {
+      "aliases": [
+        "DeepCoder-14B-Preview",
+        "agentica-org/DeepCoder-14B-Preview",
+        "DeepCoder-14B-Preview"
+      ],
+      "display_name": "DeepCoder-14B-Preview",
+      "family": "bigcodebench",
+      "huggingface_id": "agentica-org/DeepCoder-14B-Preview",
+      "param_count_b": 14.0,
+      "size_tier": "8-32B"
+    },
+    "deepseek-coder-1.3b-base": {
+      "aliases": [
+        "DeepSeek-Coder-1.3B-Base",
+        "deepseek-ai/deepseek-coder-1.3b-base",
+        "deepseek-coder-1.3b-base"
+      ],
+      "display_name": "DeepSeek-Coder-1.3B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/deepseek-coder-1.3b-base",
+      "param_count_b": 1.3,
+      "size_tier": "lt-3B"
+    },
+    "deepseek-coder-1.3b-instruct": {
+      "aliases": [
+        "DeepSeek-Coder-1.3B-Instruct",
+        "deepseek-ai/deepseek-coder-1.3b-instruct",
+        "deepseek-coder-1.3b-instruct"
+      ],
+      "display_name": "DeepSeek-Coder-1.3B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/deepseek-coder-1.3b-instruct",
+      "param_count_b": 1.3,
+      "size_tier": "lt-3B"
+    },
+    "deepseek-coder-33b-base": {
+      "aliases": [
+        "DeepSeek-Coder-33B-Base",
+        "deepseek-ai/deepseek-coder-33b-base",
+        "deepseek-coder-33b-base"
+      ],
+      "display_name": "DeepSeek-Coder-33B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/deepseek-coder-33b-base",
+      "param_count_b": 33.0,
+      "size_tier": "32-70B"
+    },
+    "deepseek-coder-33b-instruct": {
+      "aliases": [
+        "DeepSeek-Coder-33B-Instruct",
+        "deepseek-ai/deepseek-coder-33b-instruct",
+        "deepseek-coder-33b-instruct"
+      ],
+      "display_name": "DeepSeek-Coder-33B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/deepseek-coder-33b-instruct",
+      "param_count_b": 33.0,
+      "size_tier": "32-70B"
+    },
+    "deepseek-coder-6.7b-base": {
+      "aliases": [
+        "DeepSeek-Coder-6.7B-Base",
+        "deepseek-ai/deepseek-coder-6.7b-base",
+        "deepseek-coder-6.7b-base"
+      ],
+      "display_name": "DeepSeek-Coder-6.7B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/deepseek-coder-6.7b-base",
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "deepseek-coder-6.7b-instruct": {
+      "aliases": [
+        "DeepSeek-Coder-6.7B-Instruct",
+        "deepseek-ai/deepseek-coder-6.7b-instruct",
+        "deepseek-coder-6.7b-instruct"
+      ],
+      "display_name": "DeepSeek-Coder-6.7B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "deepseek-coder-v2-instruct": {
+      "aliases": [
+        "DeepSeek-Coder-V2-Instruct",
+        "deepseek-ai/DeepSeek-Coder-V2-Instruct",
+        "DeepSeek-Coder-V2-Instruct"
+      ],
+      "display_name": "DeepSeek-Coder-V2-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-Coder-V2-Instruct",
+      "param_count_b": 236.0,
+      "size_tier": "70B-plus"
+    },
+    "deepseek-coder-v2-lite-base": {
+      "aliases": [
+        "DeepSeek-Coder-V2-Lite-Base",
+        "deepseek-ai/DeepSeek-Coder-V2-Lite-Base",
+        "DeepSeek-Coder-V2-Lite-Base"
+      ],
+      "display_name": "DeepSeek-Coder-V2-Lite-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-Coder-V2-Lite-Base",
+      "param_count_b": 16.0,
+      "size_tier": "8-32B"
+    },
+    "deepseek-coder-v2-lite-instruct": {
+      "aliases": [
+        "DeepSeek-Coder-V2-Lite-Instruct",
+        "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
+        "DeepSeek-Coder-V2-Lite-Instruct"
+      ],
+      "display_name": "DeepSeek-Coder-V2-Lite-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
+      "param_count_b": 16.0,
+      "size_tier": "8-32B"
+    },
+    "deepseek-r1-distill-llama-70b": {
+      "aliases": [
+        "DeepSeek-R1-Distill-Llama-70B",
+        "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+        "DeepSeek-R1-Distill-Llama-70B"
+      ],
+      "display_name": "DeepSeek-R1-Distill-Llama-70B",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-70B",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "deepseek-r1-distill-llama-8b": {
+      "aliases": [
+        "DeepSeek-R1-Distill-Llama-8B",
+        "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+        "DeepSeek-R1-Distill-Llama-8B"
+      ],
+      "display_name": "DeepSeek-R1-Distill-Llama-8B",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "deepseek-r1-distill-qwen-1.5b": {
+      "aliases": [
+        "DeepSeek-R1-Distill-Qwen-1.5B",
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+        "DeepSeek-R1-Distill-Qwen-1.5B"
+      ],
+      "display_name": "DeepSeek-R1-Distill-Qwen-1.5B",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B",
+      "param_count_b": 1.5,
+      "size_tier": "lt-3B"
+    },
+    "deepseek-r1-distill-qwen-14b": {
+      "aliases": [
+        "DeepSeek-R1-Distill-Qwen-14B",
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+        "DeepSeek-R1-Distill-Qwen-14B"
+      ],
+      "display_name": "DeepSeek-R1-Distill-Qwen-14B",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+      "param_count_b": 14.0,
+      "size_tier": "8-32B"
+    },
+    "deepseek-r1-distill-qwen-32b": {
+      "aliases": [
+        "DeepSeek-R1-Distill-Qwen-32B",
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+        "DeepSeek-R1-Distill-Qwen-32B"
+      ],
+      "display_name": "DeepSeek-R1-Distill-Qwen-32B",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "param_count_b": 32.0,
+      "size_tier": "32-70B"
+    },
+    "deepseek-r1-distill-qwen-7b": {
+      "aliases": [
+        "DeepSeek-R1-Distill-Qwen-7B",
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+        "DeepSeek-R1-Distill-Qwen-7B"
+      ],
+      "display_name": "DeepSeek-R1-Distill-Qwen-7B",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "deepseek-v2-chat": {
+      "aliases": [
+        "DeepSeek-V2-Chat",
+        "deepseek-ai/DeepSeek-V2-Chat",
+        "DeepSeek-V2-Chat"
+      ],
+      "display_name": "DeepSeek-V2-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-V2-Chat",
+      "param_count_b": 236.0,
+      "size_tier": "70B-plus"
+    },
+    "deepseek-v2-chat--2024-06-28": {
+      "aliases": [
+        "DeepSeek-V2-Chat (2024-06-28)"
+      ],
+      "display_name": "DeepSeek-V2-Chat (2024-06-28)",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": 236.0,
+      "size_tier": "70B-plus"
+    },
+    "deepseek-v2.5-1210": {
+      "aliases": [
+        "DeepSeek-V2.5-1210"
+      ],
+      "display_name": "DeepSeek-V2.5-1210",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": 236.0,
+      "size_tier": "70B-plus"
+    },
+    "deepseek-v3": {
+      "aliases": [
+        "DeepSeek-V3",
+        "deepseek-ai/DeepSeek-V3",
+        "DeepSeek-V3"
+      ],
+      "display_name": "DeepSeek-V3",
+      "family": "bigcodebench",
+      "huggingface_id": "deepseek-ai/DeepSeek-V3",
+      "param_count_b": 671.0,
+      "size_tier": "70B-plus"
+    },
+    "gemini-1.5-flash-api-0514": {
+      "aliases": [
+        "Gemini-1.5-Flash-API-0514"
+      ],
+      "display_name": "Gemini-1.5-Flash-API-0514",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-1.5-pro-api-0514": {
+      "aliases": [
+        "Gemini-1.5-Pro-API-0514"
+      ],
+      "display_name": "Gemini-1.5-Pro-API-0514",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-2.0-flash-exp": {
+      "aliases": [
+        "Gemini-2.0-Flash-Exp"
+      ],
+      "display_name": "Gemini-2.0-Flash-Exp",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-exp-1114": {
+      "aliases": [
+        "Gemini-Exp-1114"
+      ],
+      "display_name": "Gemini-Exp-1114",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-exp-1121": {
+      "aliases": [
+        "Gemini-Exp-1121"
+      ],
+      "display_name": "Gemini-Exp-1121",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-exp-1206": {
+      "aliases": [
+        "Gemini-Exp-1206"
+      ],
+      "display_name": "Gemini-Exp-1206",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemma-2-27b-instruct": {
+      "aliases": [
+        "Gemma-2-27B-Instruct",
+        "google/gemma-2-27b-it",
+        "gemma-2-27b-it"
+      ],
+      "display_name": "Gemma-2-27B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "google/gemma-2-27b-it",
+      "param_count_b": 27.0,
+      "size_tier": "8-32B"
+    },
+    "gemma-2-9b-instruct": {
+      "aliases": [
+        "Gemma-2-9B-Instruct",
+        "google/gemma-2-9b-it",
+        "gemma-2-9b-it"
+      ],
+      "display_name": "Gemma-2-9B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "google/gemma-2-9b-it",
+      "param_count_b": 9.0,
+      "size_tier": "8-32B"
+    },
+    "gpt-4-0613": {
+      "aliases": [
+        "GPT-4-0613"
+      ],
+      "display_name": "GPT-4-0613",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-4-turbo-2024-04-09": {
+      "aliases": [
+        "GPT-4-Turbo-2024-04-09"
+      ],
+      "display_name": "GPT-4-Turbo-2024-04-09",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-4.1-mini-2025-04-14": {
+      "aliases": [
+        "GPT-4.1-Mini-2025-04-14"
+      ],
+      "display_name": "GPT-4.1-Mini-2025-04-14",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-4o-2024-05-13": {
+      "aliases": [
+        "GPT-4o-2024-05-13"
+      ],
+      "display_name": "GPT-4o-2024-05-13",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-4o-2024-11-20": {
+      "aliases": [
+        "GPT-4o-2024-11-20"
+      ],
+      "display_name": "GPT-4o-2024-11-20",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-4o-mini-2024-07-18": {
+      "aliases": [
+        "GPT-4o-mini-2024-07-18"
+      ],
+      "display_name": "GPT-4o-mini-2024-07-18",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "granite-3.0-2b-instruct": {
+      "aliases": [
+        "Granite-3.0-2B-Instruct",
+        "ibm-granite/granite-3.0-2b-instruct",
+        "granite-3.0-2b-instruct"
+      ],
+      "display_name": "Granite-3.0-2B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-3.0-2b-instruct",
+      "param_count_b": 2.0,
+      "size_tier": "lt-3B"
+    },
+    "granite-3.0-8b-instruct": {
+      "aliases": [
+        "Granite-3.0-8B-Instruct",
+        "ibm-granite/granite-3.0-8b-instruct",
+        "granite-3.0-8b-instruct"
+      ],
+      "display_name": "Granite-3.0-8B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-3.0-8b-instruct",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "granite-code-20b-base": {
+      "aliases": [
+        "Granite-Code-20B-Base",
+        "ibm-granite/granite-20b-code-base",
+        "granite-20b-code-base"
+      ],
+      "display_name": "Granite-Code-20B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-20b-code-base",
+      "param_count_b": 20.0,
+      "size_tier": "8-32B"
+    },
+    "granite-code-20b-instruct": {
+      "aliases": [
+        "Granite-Code-20B-Instruct",
+        "ibm-granite/granite-20b-code-instruct",
+        "granite-20b-code-instruct"
+      ],
+      "display_name": "Granite-Code-20B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-20b-code-instruct",
+      "param_count_b": 20.0,
+      "size_tier": "8-32B"
+    },
+    "granite-code-34b-base": {
+      "aliases": [
+        "Granite-Code-34B-Base",
+        "ibm-granite/granite-34b-code-base",
+        "granite-34b-code-base"
+      ],
+      "display_name": "Granite-Code-34B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-34b-code-base",
+      "param_count_b": 34.0,
+      "size_tier": "32-70B"
+    },
+    "granite-code-34b-instruct": {
+      "aliases": [
+        "Granite-Code-34B-Instruct",
+        "ibm-granite/granite-34b-code-instruct",
+        "granite-34b-code-instruct"
+      ],
+      "display_name": "Granite-Code-34B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-34b-code-instruct",
+      "param_count_b": 34.0,
+      "size_tier": "32-70B"
+    },
+    "granite-code-3b-base": {
+      "aliases": [
+        "Granite-Code-3B-Base",
+        "ibm-granite/granite-3b-code-base",
+        "granite-3b-code-base"
+      ],
+      "display_name": "Granite-Code-3B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-3b-code-base",
+      "param_count_b": 3.0,
+      "size_tier": "3-8B"
+    },
+    "granite-code-3b-instruct": {
+      "aliases": [
+        "Granite-Code-3B-Instruct",
+        "ibm-granite/granite-3b-code-instruct",
+        "granite-3b-code-instruct"
+      ],
+      "display_name": "Granite-Code-3B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-3b-code-instruct",
+      "param_count_b": 3.0,
+      "size_tier": "3-8B"
+    },
+    "granite-code-8b-base": {
+      "aliases": [
+        "Granite-Code-8B-Base",
+        "ibm-granite/granite-8b-code-base",
+        "granite-8b-code-base"
+      ],
+      "display_name": "Granite-Code-8B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-8b-code-base",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "granite-code-8b-instruct": {
+      "aliases": [
+        "Granite-Code-8B-Instruct",
+        "ibm-granite/granite-8b-code-instruct",
+        "granite-8b-code-instruct"
+      ],
+      "display_name": "Granite-Code-8B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "ibm-granite/granite-8b-code-instruct",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "hermes-2-pro-llama-3-70b": {
+      "aliases": [
+        "Hermes-2-Pro-Llama-3-70B",
+        "NousResearch/Hermes-2-Pro-Llama-3-70B",
+        "Hermes-2-Pro-Llama-3-70B"
+      ],
+      "display_name": "Hermes-2-Pro-Llama-3-70B",
+      "family": "bigcodebench",
+      "huggingface_id": "NousResearch/Hermes-2-Pro-Llama-3-70B",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "hermes-2-theta-llama-3-70b": {
+      "aliases": [
+        "Hermes-2-Theta-Llama-3-70B",
+        "NousResearch/Hermes-2-Theta-Llama-3-70B",
+        "Hermes-2-Theta-Llama-3-70B"
+      ],
+      "display_name": "Hermes-2-Theta-Llama-3-70B",
+      "family": "bigcodebench",
+      "huggingface_id": "NousResearch/Hermes-2-Theta-Llama-3-70B",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "internlm2.5-7b-chat": {
+      "aliases": [
+        "InternLM2.5-7B-Chat",
+        "internlm/internlm2_5-7b-chat",
+        "internlm2_5-7b-chat"
+      ],
+      "display_name": "InternLM2.5-7B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "internlm/internlm2_5-7b-chat",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "kwaicoder-23b-a4b-v1": {
+      "aliases": [
+        "KwaiCoder-23B-A4B-v1",
+        "Kwaipilot/KwaiCoder-23B-A4B-v1",
+        "KwaiCoder-23B-A4B-v1"
+      ],
+      "display_name": "KwaiCoder-23B-A4B-v1",
+      "family": "bigcodebench",
+      "huggingface_id": "Kwaipilot/KwaiCoder-23B-A4B-v1",
+      "param_count_b": 23.0,
+      "size_tier": "8-32B"
+    },
+    "llama-3-70b-base": {
+      "aliases": [
+        "Llama-3-70B-Base",
+        "meta-llama/Meta-Llama-3-70B",
+        "Meta-Llama-3-70B"
+      ],
+      "display_name": "Llama-3-70B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Meta-Llama-3-70B",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "llama-3-70b-instruct": {
+      "aliases": [
+        "Llama-3-70B-Instruct",
+        "meta-llama/Meta-Llama-3-70B-Instruct",
+        "Meta-Llama-3-70B-Instruct"
+      ],
+      "display_name": "Llama-3-70B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Meta-Llama-3-70B-Instruct",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "llama-3-70b-synthia-v3.5": {
+      "aliases": [
+        "Llama-3-70B-Synthia-v3.5",
+        "migtissera/Llama-3-70B-Synthia-v3.5",
+        "Llama-3-70B-Synthia-v3.5"
+      ],
+      "display_name": "Llama-3-70B-Synthia-v3.5",
+      "family": "bigcodebench",
+      "huggingface_id": "migtissera/Llama-3-70B-Synthia-v3.5",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "llama-3-8b-base": {
+      "aliases": [
+        "Llama-3-8B-Base",
+        "meta-llama/Meta-Llama-3-8B",
+        "Meta-Llama-3-8B"
+      ],
+      "display_name": "Llama-3-8B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Meta-Llama-3-8B",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "llama-3-8b-instruct": {
+      "aliases": [
+        "Llama-3-8B-Instruct",
+        "meta-llama/Meta-Llama-3-8B-Instruct",
+        "Meta-Llama-3-8B-Instruct"
+      ],
+      "display_name": "Llama-3-8B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "llama-3.1-70b-instruct": {
+      "aliases": [
+        "Llama-3.1-70B-Instruct",
+        "meta-llama/Meta-Llama-3.1-70B-Instruct",
+        "Meta-Llama-3.1-70B-Instruct"
+      ],
+      "display_name": "Llama-3.1-70B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Meta-Llama-3.1-70B-Instruct",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "llama-3.1-8b-instruct": {
+      "aliases": [
+        "Llama-3.1-8B-Instruct",
+        "meta-llama/Meta-Llama-3.1-8B-Instruct",
+        "Meta-Llama-3.1-8B-Instruct"
+      ],
+      "display_name": "Llama-3.1-8B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "llama-3.1-nemotron-70b-instruct": {
+      "aliases": [
+        "Llama-3.1-Nemotron-70B-Instruct",
+        "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
+        "Llama-3.1-Nemotron-70B-Instruct-HF"
+      ],
+      "display_name": "Llama-3.1-Nemotron-70B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "llama-3.2-1b-instruct": {
+      "aliases": [
+        "Llama-3.2-1B-Instruct",
+        "meta-llama/Llama-3.2-1B-Instruct",
+        "Llama-3.2-1B-Instruct"
+      ],
+      "display_name": "Llama-3.2-1B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Llama-3.2-1B-Instruct",
+      "param_count_b": 1.0,
+      "size_tier": "lt-3B"
+    },
+    "llama-3.2-3b-instruct": {
+      "aliases": [
+        "Llama-3.2-3B-Instruct",
+        "meta-llama/Llama-3.2-3B-Instruct",
+        "Llama-3.2-3B-Instruct"
+      ],
+      "display_name": "Llama-3.2-3B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Llama-3.2-3B-Instruct",
+      "param_count_b": 3.0,
+      "size_tier": "3-8B"
+    },
+    "llama-3.3-70b-instruct": {
+      "aliases": [
+        "Llama-3.3-70B-Instruct",
+        "meta-llama/Llama-3.3-70B-Instruct",
+        "Llama-3.3-70B-Instruct"
+      ],
+      "display_name": "Llama-3.3-70B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Llama-3.3-70B-Instruct",
+      "param_count_b": 70.0,
+      "size_tier": "70B-plus"
+    },
+    "llama-4-maverick": {
+      "aliases": [
+        "Llama-4-Maverick",
+        "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+        "Llama-4-Maverick-17B-128E-Instruct"
+      ],
+      "display_name": "Llama-4-Maverick",
+      "family": "bigcodebench",
+      "huggingface_id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+      "param_count_b": 109.0,
+      "size_tier": "70B-plus"
+    },
+    "magicoder-s-ds-6.7b": {
+      "aliases": [
+        "Magicoder-S-DS-6.7B",
+        "ise-uiuc/Magicoder-S-DS-6.7B",
+        "Magicoder-S-DS-6.7B"
+      ],
+      "display_name": "Magicoder-S-DS-6.7B",
+      "family": "bigcodebench",
+      "huggingface_id": "ise-uiuc/Magicoder-S-DS-6.7B",
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "mistral-7b-instruct-v0.3": {
+      "aliases": [
+        "Mistral-7B-Instruct-v0.3",
+        "mistralai/Mistral-7B-Instruct-v0.3",
+        "Mistral-7B-Instruct-v0.3"
+      ],
+      "display_name": "Mistral-7B-Instruct-v0.3",
+      "family": "bigcodebench",
+      "huggingface_id": "mistralai/Mistral-7B-Instruct-v0.3",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "mistral-7b-v0.3": {
+      "aliases": [
+        "Mistral-7B-v0.3",
+        "mistralai/Mistral-7B-v0.3",
+        "Mistral-7B-v0.3"
+      ],
+      "display_name": "Mistral-7B-v0.3",
+      "family": "bigcodebench",
+      "huggingface_id": "mistralai/Mistral-7B-v0.3",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "mistral-small-24b-instruct-2501": {
+      "aliases": [
+        "Mistral-Small-24B-Instruct-2501",
+        "mistralai/Mistral-Small-24B-Instruct-2501",
+        "Mistral-Small-24B-Instruct-2501"
+      ],
+      "display_name": "Mistral-Small-24B-Instruct-2501",
+      "family": "bigcodebench",
+      "huggingface_id": "mistralai/Mistral-Small-24B-Instruct-2501",
+      "param_count_b": 24.0,
+      "size_tier": "8-32B"
+    },
+    "mistral-small-instruct-2409": {
+      "aliases": [
+        "Mistral-Small-Instruct-2409",
+        "mistralai/Mistral-Small-Instruct-2409",
+        "Mistral-Small-Instruct-2409"
+      ],
+      "display_name": "Mistral-Small-Instruct-2409",
+      "family": "bigcodebench",
+      "huggingface_id": "mistralai/Mistral-Small-Instruct-2409",
+      "param_count_b": 22.2,
+      "size_tier": "8-32B"
+    },
+    "mixtral-8x22b-base": {
+      "aliases": [
+        "Mixtral-8x22B-Base",
+        "mistralai/Mixtral-8x22B-v0.1",
+        "Mixtral-8x22B-v0.1"
+      ],
+      "display_name": "Mixtral-8x22B-Base",
+      "family": "bigcodebench",
+      "huggingface_id": "mistralai/Mixtral-8x22B-v0.1",
+      "param_count_b": 176.0,
+      "size_tier": "70B-plus"
+    },
+    "mixtral-8x22b-instruct": {
+      "aliases": [
+        "Mixtral-8x22B-Instruct",
+        "mistralai/Mixtral-8x22B-Instruct-v0.1",
+        "Mixtral-8x22B-Instruct-v0.1"
+      ],
+      "display_name": "Mixtral-8x22B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "mistralai/Mixtral-8x22B-Instruct-v0.1",
+      "param_count_b": 176.0,
+      "size_tier": "70B-plus"
+    },
+    "nxcode-cq-7b-orpo": {
+      "aliases": [
+        "Nxcode-CQ-7B-Orpo",
+        "NTQAI/Nxcode-CQ-7B-orpo",
+        "Nxcode-CQ-7B-orpo"
+      ],
+      "display_name": "Nxcode-CQ-7B-Orpo",
+      "family": "bigcodebench",
+      "huggingface_id": "NTQAI/Nxcode-CQ-7B-orpo",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "openchat-3.6-8b-20240522": {
+      "aliases": [
+        "OpenChat-3.6-8B-20240522",
+        "openchat/openchat-3.6-8b-20240522",
+        "openchat-3.6-8b-20240522"
+      ],
+      "display_name": "OpenChat-3.6-8B-20240522",
+      "family": "bigcodebench",
+      "huggingface_id": "openchat/openchat-3.6-8b-20240522",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "opencodeinterpreter-ds-1.3b": {
+      "aliases": [
+        "OpenCodeInterpreter-DS-1.3B",
+        "m-a-p/OpenCodeInterpreter-DS-1.3B",
+        "OpenCodeInterpreter-DS-1.3B"
+      ],
+      "display_name": "OpenCodeInterpreter-DS-1.3B",
+      "family": "bigcodebench",
+      "huggingface_id": "m-a-p/OpenCodeInterpreter-DS-1.3B",
+      "param_count_b": 1.3,
+      "size_tier": "lt-3B"
+    },
+    "opencodeinterpreter-ds-33b": {
+      "aliases": [
+        "OpenCodeInterpreter-DS-33B",
+        "m-a-p/OpenCodeInterpreter-DS-33B",
+        "OpenCodeInterpreter-DS-33B"
+      ],
+      "display_name": "OpenCodeInterpreter-DS-33B",
+      "family": "bigcodebench",
+      "huggingface_id": "m-a-p/OpenCodeInterpreter-DS-33B",
+      "param_count_b": 33.0,
+      "size_tier": "32-70B"
+    },
+    "opencodeinterpreter-ds-6.7b": {
+      "aliases": [
+        "OpenCodeInterpreter-DS-6.7B",
+        "m-a-p/OpenCodeInterpreter-DS-6.7B",
+        "OpenCodeInterpreter-DS-6.7B"
+      ],
+      "display_name": "OpenCodeInterpreter-DS-6.7B",
+      "family": "bigcodebench",
+      "huggingface_id": "m-a-p/OpenCodeInterpreter-DS-6.7B",
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "opencoder-1.5b-instruct": {
+      "aliases": [
+        "OpenCoder-1.5B-Instruct",
+        "infly/OpenCoder-1.5B-Instruct",
+        "OpenCoder-1.5B-Instruct"
+      ],
+      "display_name": "OpenCoder-1.5B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "infly/OpenCoder-1.5B-Instruct",
+      "param_count_b": 1.5,
+      "size_tier": "lt-3B"
+    },
+    "opencoder-8b-instruct": {
+      "aliases": [
+        "OpenCoder-8B-Instruct",
+        "infly/OpenCoder-8B-Instruct",
+        "OpenCoder-8B-Instruct"
+      ],
+      "display_name": "OpenCoder-8B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "infly/OpenCoder-8B-Instruct",
+      "param_count_b": 8.0,
+      "size_tier": "8-32B"
+    },
+    "phi-3-medium-128k-instruct": {
+      "aliases": [
+        "Phi-3-Medium-128K-Instruct",
+        "microsoft/Phi-3-medium-128k-instruct",
+        "Phi-3-medium-128k-instruct"
+      ],
+      "display_name": "Phi-3-Medium-128K-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "microsoft/Phi-3-medium-128k-instruct",
+      "param_count_b": 14.0,
+      "size_tier": "8-32B"
+    },
+    "phi-3-mini-128k-instruct": {
+      "aliases": [
+        "Phi-3-Mini-128K-Instruct",
+        "microsoft/Phi-3-mini-128k-instruct",
+        "Phi-3-mini-128k-instruct"
+      ],
+      "display_name": "Phi-3-Mini-128K-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "microsoft/Phi-3-mini-128k-instruct",
+      "param_count_b": 3.8,
+      "size_tier": "3-8B"
+    },
+    "phi-3-small-128k-instruct": {
+      "aliases": [
+        "Phi-3-Small-128K-Instruct",
+        "microsoft/Phi-3-small-128k-instruct",
+        "Phi-3-small-128k-instruct"
+      ],
+      "display_name": "Phi-3-Small-128K-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "microsoft/Phi-3-small-128k-instruct",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "phi-3.1-mini-128k-instruct": {
+      "aliases": [
+        "Phi-3.1-Mini-128K-Instruct",
+        "microsoft/Phi-3-mini-128k-instruct",
+        "Phi-3-mini-128k-instruct"
+      ],
+      "display_name": "Phi-3.1-Mini-128K-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "microsoft/Phi-3-mini-128k-instruct",
+      "param_count_b": 3.8,
+      "size_tier": "3-8B"
+    },
+    "phi-3.5-mini-instruct": {
+      "aliases": [
+        "Phi-3.5-Mini-Instruct",
+        "microsoft/Phi-3.5-mini-instruct",
+        "Phi-3.5-mini-instruct"
+      ],
+      "display_name": "Phi-3.5-Mini-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "microsoft/Phi-3.5-mini-instruct",
+      "param_count_b": 3.8,
+      "size_tier": "3-8B"
+    },
+    "phi-4": {
+      "aliases": [
+        "Phi-4",
+        "microsoft/phi-4",
+        "phi-4"
+      ],
+      "display_name": "Phi-4",
+      "family": "bigcodebench",
+      "huggingface_id": "microsoft/phi-4",
+      "param_count_b": 14.7,
+      "size_tier": "8-32B"
+    },
+    "phind-codellama-34b-v2": {
+      "aliases": [
+        "Phind-CodeLlama-34B-v2",
+        "Phind/Phind-CodeLlama-34B-v2",
+        "Phind-CodeLlama-34B-v2"
+      ],
+      "display_name": "Phind-CodeLlama-34B-v2",
+      "family": "bigcodebench",
+      "huggingface_id": "Phind/Phind-CodeLlama-34B-v2",
+      "param_count_b": 34.0,
+      "size_tier": "32-70B"
+    },
+    "quasar-alpha": {
+      "aliases": [
+        "Quasar-Alpha"
+      ],
+      "display_name": "Quasar-Alpha",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "qwen1.5-110b-chat": {
+      "aliases": [
+        "Qwen1.5-110B-Chat",
+        "Qwen/Qwen1.5-110B-Chat",
+        "Qwen1.5-110B-Chat"
+      ],
+      "display_name": "Qwen1.5-110B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen1.5-110B-Chat",
+      "param_count_b": 110.0,
+      "size_tier": "70B-plus"
+    },
+    "qwen1.5-32b-chat": {
+      "aliases": [
+        "Qwen1.5-32B-Chat",
+        "Qwen/Qwen1.5-32B-Chat",
+        "Qwen1.5-32B-Chat"
+      ],
+      "display_name": "Qwen1.5-32B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen1.5-32B-Chat",
+      "param_count_b": 32.0,
+      "size_tier": "32-70B"
+    },
+    "qwen1.5-72b-chat": {
+      "aliases": [
+        "Qwen1.5-72B-Chat",
+        "Qwen/Qwen1.5-72B-Chat",
+        "Qwen1.5-72B-Chat"
+      ],
+      "display_name": "Qwen1.5-72B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen1.5-72B-Chat",
+      "param_count_b": 72.0,
+      "size_tier": "70B-plus"
+    },
+    "qwen2-57b-a14b": {
+      "aliases": [
+        "Qwen2-57B-A14B",
+        "Qwen/Qwen2-57B-A14B",
+        "Qwen2-57B-A14B"
+      ],
+      "display_name": "Qwen2-57B-A14B",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2-57B-A14B",
+      "param_count_b": 57.0,
+      "size_tier": "32-70B"
+    },
+    "qwen2-72b-chat": {
+      "aliases": [
+        "Qwen2-72B-Chat",
+        "Qwen/Qwen2-72B-Chat",
+        "Qwen2-72B-Chat"
+      ],
+      "display_name": "Qwen2-72B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2-72B-Chat",
+      "param_count_b": 72.0,
+      "size_tier": "70B-plus"
+    },
+    "qwen2-7b-instruct": {
+      "aliases": [
+        "Qwen2-7B-Instruct",
+        "Qwen/Qwen2-7B-Instruct",
+        "Qwen2-7B-Instruct"
+      ],
+      "display_name": "Qwen2-7B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2-7B-Instruct",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "qwen2.5-0.5b-instruct": {
+      "aliases": [
+        "Qwen2.5-0.5B-Instruct",
+        "Qwen/Qwen2.5-0.5B-Instruct",
+        "Qwen2.5-0.5B-Instruct"
+      ],
+      "display_name": "Qwen2.5-0.5B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "param_count_b": 0.5,
+      "size_tier": "lt-3B"
+    },
+    "qwen2.5-1.5b-instruct": {
+      "aliases": [
+        "Qwen2.5-1.5B-Instruct",
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "Qwen2.5-1.5B-Instruct"
+      ],
+      "display_name": "Qwen2.5-1.5B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "param_count_b": 1.5,
+      "size_tier": "lt-3B"
+    },
+    "qwen2.5-14b-instruct": {
+      "aliases": [
+        "Qwen2.5-14B-Instruct",
+        "Qwen/Qwen2.5-14B-Instruct",
+        "Qwen2.5-14B-Instruct"
+      ],
+      "display_name": "Qwen2.5-14B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-14B-Instruct",
+      "param_count_b": 14.0,
+      "size_tier": "8-32B"
+    },
+    "qwen2.5-32b-instruct": {
+      "aliases": [
+        "Qwen2.5-32B-Instruct",
+        "Qwen/Qwen2.5-32B-Instruct",
+        "Qwen2.5-32B-Instruct"
+      ],
+      "display_name": "Qwen2.5-32B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-32B-Instruct",
+      "param_count_b": 32.0,
+      "size_tier": "32-70B"
+    },
+    "qwen2.5-72b-instruct": {
+      "aliases": [
+        "Qwen2.5-72B-Instruct",
+        "Qwen/Qwen2.5-72B-Instruct",
+        "Qwen2.5-72B-Instruct"
+      ],
+      "display_name": "Qwen2.5-72B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-72B-Instruct",
+      "param_count_b": 72.0,
+      "size_tier": "70B-plus"
+    },
+    "qwen2.5-7b-instruct": {
+      "aliases": [
+        "Qwen2.5-7B-Instruct",
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen2.5-7B-Instruct"
+      ],
+      "display_name": "Qwen2.5-7B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-7B-Instruct",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "qwen2.5-coder-1.5b-instruct": {
+      "aliases": [
+        "Qwen2.5-Coder-1.5B-Instruct",
+        "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+        "Qwen2.5-Coder-1.5B-Instruct"
+      ],
+      "display_name": "Qwen2.5-Coder-1.5B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-Coder-1.5B-Instruct",
+      "param_count_b": 1.5,
+      "size_tier": "lt-3B"
+    },
+    "qwen2.5-coder-14b-instruct": {
+      "aliases": [
+        "Qwen2.5-Coder-14B-Instruct",
+        "Qwen/Qwen2.5-Coder-14B-Instruct",
+        "Qwen2.5-Coder-14B-Instruct"
+      ],
+      "display_name": "Qwen2.5-Coder-14B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "param_count_b": 14.0,
+      "size_tier": "8-32B"
+    },
+    "qwen2.5-coder-32b-instruct": {
+      "aliases": [
+        "Qwen2.5-Coder-32B-Instruct",
+        "Qwen/Qwen2.5-Coder-32B-Instruct",
+        "Qwen2.5-Coder-32B-Instruct"
+      ],
+      "display_name": "Qwen2.5-Coder-32B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "param_count_b": 32.0,
+      "size_tier": "32-70B"
+    },
+    "qwen2.5-coder-7b-instruct": {
+      "aliases": [
+        "Qwen2.5-Coder-7B-Instruct",
+        "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "Qwen2.5-Coder-7B-Instruct"
+      ],
+      "display_name": "Qwen2.5-Coder-7B-Instruct",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "qwq-32b-preview": {
+      "aliases": [
+        "QwQ-32B-Preview",
+        "Qwen/QwQ-32B-Preview",
+        "QwQ-32B-Preview"
+      ],
+      "display_name": "QwQ-32B-Preview",
+      "family": "bigcodebench",
+      "huggingface_id": "Qwen/QwQ-32B-Preview",
+      "param_count_b": 32.0,
+      "size_tier": "32-70B"
+    },
+    "reflectioncoder-cl-34b": {
+      "aliases": [
+        "ReflectionCoder-CL-34B",
+        "SenseLLM/ReflectionCoder-CL-34B",
+        "ReflectionCoder-CL-34B"
+      ],
+      "display_name": "ReflectionCoder-CL-34B",
+      "family": "bigcodebench",
+      "huggingface_id": "SenseLLM/ReflectionCoder-CL-34B",
+      "param_count_b": 34.0,
+      "size_tier": "32-70B"
+    },
+    "reflectioncoder-cl-7b": {
+      "aliases": [
+        "ReflectionCoder-CL-7B",
+        "SenseLLM/ReflectionCoder-CL-7B",
+        "ReflectionCoder-CL-7B"
+      ],
+      "display_name": "ReflectionCoder-CL-7B",
+      "family": "bigcodebench",
+      "huggingface_id": "SenseLLM/ReflectionCoder-CL-7B",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "reflectioncoder-ds-33b": {
+      "aliases": [
+        "ReflectionCoder-DS-33B",
+        "SenseLLM/ReflectionCoder-DS-33B",
+        "ReflectionCoder-DS-33B"
+      ],
+      "display_name": "ReflectionCoder-DS-33B",
+      "family": "bigcodebench",
+      "huggingface_id": "SenseLLM/ReflectionCoder-DS-33B",
+      "param_count_b": 33.0,
+      "size_tier": "32-70B"
+    },
+    "reflectioncoder-ds-6.7b": {
+      "aliases": [
+        "ReflectionCoder-DS-6.7B",
+        "SenseLLM/ReflectionCoder-DS-6.7B",
+        "ReflectionCoder-DS-6.7B"
+      ],
+      "display_name": "ReflectionCoder-DS-6.7B",
+      "family": "bigcodebench",
+      "huggingface_id": "SenseLLM/ReflectionCoder-DS-6.7B",
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "sky-t1-32b-flash": {
+      "aliases": [
+        "Sky-T1-32B-Flash",
+        "NovaSky-AI/Sky-T1-32B-Flash",
+        "Sky-T1-32B-Flash"
+      ],
+      "display_name": "Sky-T1-32B-Flash",
+      "family": "bigcodebench",
+      "huggingface_id": "NovaSky-AI/Sky-T1-32B-Flash",
+      "param_count_b": 32.0,
+      "size_tier": "32-70B"
+    },
+    "sky-t1-32b-preview": {
+      "aliases": [
+        "Sky-T1-32B-Preview",
+        "NovaSky-AI/Sky-T1-32B-Preview",
+        "Sky-T1-32B-Preview"
+      ],
+      "display_name": "Sky-T1-32B-Preview",
+      "family": "bigcodebench",
+      "huggingface_id": "NovaSky-AI/Sky-T1-32B-Preview",
+      "param_count_b": 32.0,
+      "size_tier": "32-70B"
+    },
+    "starcoder2-15b": {
+      "aliases": [
+        "StarCoder2-15B",
+        "bigcode/starcoder2-15b",
+        "starcoder2-15b"
+      ],
+      "display_name": "StarCoder2-15B",
+      "family": "bigcodebench",
+      "huggingface_id": "bigcode/starcoder2-15b",
+      "param_count_b": 15.0,
+      "size_tier": "8-32B"
+    },
+    "starcoder2-15b-instruct-v0.1": {
+      "aliases": [
+        "StarCoder2-15B-Instruct-v0.1",
+        "bigcode/starcoder2-15b-instruct-v0.1",
+        "starcoder2-15b-instruct-v0.1"
+      ],
+      "display_name": "StarCoder2-15B-Instruct-v0.1",
+      "family": "bigcodebench",
+      "huggingface_id": "bigcode/starcoder2-15b-instruct-v0.1",
+      "param_count_b": 15.0,
+      "size_tier": "8-32B"
+    },
+    "starcoder2-3b": {
+      "aliases": [
+        "StarCoder2-3B",
+        "bigcode/starcoder2-3b",
+        "starcoder2-3b"
+      ],
+      "display_name": "StarCoder2-3B",
+      "family": "bigcodebench",
+      "huggingface_id": "bigcode/starcoder2-3b",
+      "param_count_b": 3.0,
+      "size_tier": "3-8B"
+    },
+    "starcoder2-7b": {
+      "aliases": [
+        "StarCoder2-7B",
+        "bigcode/starcoder2-7b",
+        "starcoder2-7b"
+      ],
+      "display_name": "StarCoder2-7B",
+      "family": "bigcodebench",
+      "huggingface_id": "bigcode/starcoder2-7b",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "tess-v2.5.2-qwen2-72b": {
+      "aliases": [
+        "Tess-v2.5.2-Qwen2-72B",
+        "migtissera/Tess-v2.5.2-Qwen2-72B",
+        "Tess-v2.5.2-Qwen2-72B"
+      ],
+      "display_name": "Tess-v2.5.2-Qwen2-72B",
+      "family": "bigcodebench",
+      "huggingface_id": "migtissera/Tess-v2.5.2-Qwen2-72B",
+      "param_count_b": 72.0,
+      "size_tier": "70B-plus"
+    },
+    "warriorcoder-6.7b--reproduced": {
+      "aliases": [
+        "WarriorCoder-6.7B (Reproduced)"
+      ],
+      "display_name": "WarriorCoder-6.7B (Reproduced)",
+      "family": "bigcodebench",
+      "huggingface_id": null,
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "wavecoder-ultra-6.7b": {
+      "aliases": [
+        "WaveCoder-Ultra-6.7B",
+        "microsoft/wavecoder-ultra-6.7b",
+        "wavecoder-ultra-6.7b"
+      ],
+      "display_name": "WaveCoder-Ultra-6.7B",
+      "family": "bigcodebench",
+      "huggingface_id": "microsoft/wavecoder-ultra-6.7b",
+      "param_count_b": 6.7,
+      "size_tier": "3-8B"
+    },
+    "whiterabbitneo-33b-v1.5": {
+      "aliases": [
+        "WhiteRabbitNeo-33B-v1.5",
+        "WhiteRabbitNeo/WhiteRabbitNeo-33B-v1.5",
+        "WhiteRabbitNeo-33B-v1.5"
+      ],
+      "display_name": "WhiteRabbitNeo-33B-v1.5",
+      "family": "bigcodebench",
+      "huggingface_id": "WhiteRabbitNeo/WhiteRabbitNeo-33B-v1.5",
+      "param_count_b": 33.0,
+      "size_tier": "32-70B"
+    },
+    "yi-1.5-34b": {
+      "aliases": [
+        "Yi-1.5-34B",
+        "01-ai/Yi-1.5-34B",
+        "Yi-1.5-34B"
+      ],
+      "display_name": "Yi-1.5-34B",
+      "family": "bigcodebench",
+      "huggingface_id": "01-ai/Yi-1.5-34B",
+      "param_count_b": 34.0,
+      "size_tier": "32-70B"
+    },
+    "yi-1.5-34b-chat": {
+      "aliases": [
+        "Yi-1.5-34B-Chat",
+        "01-ai/Yi-1.5-34B-Chat",
+        "Yi-1.5-34B-Chat"
+      ],
+      "display_name": "Yi-1.5-34B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "01-ai/Yi-1.5-34B-Chat",
+      "param_count_b": 34.0,
+      "size_tier": "32-70B"
+    },
+    "yi-1.5-6b": {
+      "aliases": [
+        "Yi-1.5-6B",
+        "01-ai/Yi-1.5-6B",
+        "Yi-1.5-6B"
+      ],
+      "display_name": "Yi-1.5-6B",
+      "family": "bigcodebench",
+      "huggingface_id": "01-ai/Yi-1.5-6B",
+      "param_count_b": 6.0,
+      "size_tier": "3-8B"
+    },
+    "yi-1.5-6b-chat": {
+      "aliases": [
+        "Yi-1.5-6B-Chat",
+        "01-ai/Yi-1.5-6B-Chat",
+        "Yi-1.5-6B-Chat"
+      ],
+      "display_name": "Yi-1.5-6B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "01-ai/Yi-1.5-6B-Chat",
+      "param_count_b": 6.0,
+      "size_tier": "3-8B"
+    },
+    "yi-1.5-9b": {
+      "aliases": [
+        "Yi-1.5-9B",
+        "01-ai/Yi-1.5-9B",
+        "Yi-1.5-9B"
+      ],
+      "display_name": "Yi-1.5-9B",
+      "family": "bigcodebench",
+      "huggingface_id": "01-ai/Yi-1.5-9B",
+      "param_count_b": 9.0,
+      "size_tier": "8-32B"
+    },
+    "yi-1.5-9b-chat": {
+      "aliases": [
+        "Yi-1.5-9B-Chat",
+        "01-ai/Yi-1.5-9B-Chat",
+        "Yi-1.5-9B-Chat"
+      ],
+      "display_name": "Yi-1.5-9B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "01-ai/Yi-1.5-9B-Chat",
+      "param_count_b": 9.0,
+      "size_tier": "8-32B"
+    },
+    "yi-coder-9b-chat": {
+      "aliases": [
+        "Yi-Coder-9B-Chat",
+        "01-ai/Yi-Coder-9B-Chat",
+        "Yi-Coder-9B-Chat"
+      ],
+      "display_name": "Yi-Coder-9B-Chat",
+      "family": "bigcodebench",
+      "huggingface_id": "01-ai/Yi-Coder-9B-Chat",
+      "param_count_b": 9.0,
+      "size_tier": "8-32B"
+    }
+  },
+  "notes": "BigCodeBench public results subset.",
+  "purpose": "published_snapshot",
+  "schema_version": 1,
+  "scores": [
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "51.1",
+      "metric_value": 0.511,
+      "model": "gpt-4o-2024-05-13",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "61.1",
+      "metric_value": 0.611,
+      "model": "gpt-4o-2024-05-13",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "50.0",
+      "metric_value": 0.5,
+      "model": "deepseek-v3",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "62.2",
+      "metric_value": 0.622,
+      "model": "deepseek-v3",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.7",
+      "metric_value": 0.497,
+      "model": "llama-4-maverick",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "61.4",
+      "metric_value": 0.614,
+      "model": "llama-4-maverick",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.6",
+      "metric_value": 0.496,
+      "model": "quasar-alpha",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "60.6",
+      "metric_value": 0.606,
+      "model": "quasar-alpha",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.2",
+      "metric_value": 0.492,
+      "model": "gemini-exp-1114",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "59.3",
+      "metric_value": 0.593,
+      "model": "gemini-exp-1114",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.0",
+      "metric_value": 0.49,
+      "model": "qwen2.5-coder-32b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "58.0",
+      "metric_value": 0.58,
+      "model": "qwen2.5-coder-32b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.9",
+      "metric_value": 0.489,
+      "model": "deepseek-v2-chat--2024-06-28",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "59.4",
+      "metric_value": 0.594,
+      "model": "deepseek-v2-chat--2024-06-28",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.9",
+      "metric_value": 0.489,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "59.3",
+      "metric_value": 0.593,
+      "model": "gpt-4.1-mini-2025-04-14",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.6",
+      "metric_value": 0.486,
+      "model": "deepseek-v2.5-1210",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "53.2",
+      "metric_value": 0.532,
+      "model": "deepseek-v2.5-1210",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.2",
+      "metric_value": 0.482,
+      "model": "gpt-4-turbo-2024-04-09",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "58.2",
+      "metric_value": 0.582,
+      "model": "gpt-4-turbo-2024-04-09",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.2",
+      "metric_value": 0.482,
+      "model": "deepseek-coder-v2-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "59.7",
+      "metric_value": 0.597,
+      "model": "deepseek-coder-v2-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.2",
+      "metric_value": 0.482,
+      "model": "qwen2.5-coder-14b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "56.7",
+      "metric_value": 0.567,
+      "model": "qwen2.5-coder-14b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.0",
+      "metric_value": 0.48,
+      "model": "gpt-4o-2024-11-20",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "58.9",
+      "metric_value": 0.589,
+      "model": "gpt-4o-2024-11-20",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "47.2",
+      "metric_value": 0.472,
+      "model": "athene-v2-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "56.8",
+      "metric_value": 0.568,
+      "model": "athene-v2-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "47.0",
+      "metric_value": 0.47,
+      "model": "gemini-exp-1206",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "62.4",
+      "metric_value": 0.624,
+      "model": "gemini-exp-1206",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.9",
+      "metric_value": 0.469,
+      "model": "llama-3.3-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "57.5",
+      "metric_value": 0.575,
+      "model": "llama-3.3-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.8",
+      "metric_value": 0.468,
+      "model": "claude-3.5-sonnet-20240620",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "58.6",
+      "metric_value": 0.586,
+      "model": "claude-3.5-sonnet-20240620",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.2",
+      "metric_value": 0.462,
+      "model": "athene-v2-agent",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "56.1",
+      "metric_value": 0.561,
+      "model": "athene-v2-agent",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.1",
+      "metric_value": 0.461,
+      "model": "gpt-4o-mini-2024-07-18",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "57.4",
+      "metric_value": 0.574,
+      "model": "gpt-4o-mini-2024-07-18",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.1",
+      "metric_value": 0.461,
+      "model": "llama-3.1-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "54.8",
+      "metric_value": 0.548,
+      "model": "llama-3.1-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.1",
+      "metric_value": 0.461,
+      "model": "claude-3.5-haiku-20241022",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "59.0",
+      "metric_value": 0.59,
+      "model": "claude-3.5-haiku-20241022",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.0",
+      "metric_value": 0.46,
+      "model": "gpt-4-0613",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "57.2",
+      "metric_value": 0.572,
+      "model": "gpt-4-0613",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.9",
+      "metric_value": 0.459,
+      "model": "gemini-2.0-flash-exp",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "59.9",
+      "metric_value": 0.599,
+      "model": "gemini-2.0-flash-exp",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.8",
+      "metric_value": 0.458,
+      "model": "qwen2.5-72b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "55.9",
+      "metric_value": 0.559,
+      "model": "qwen2.5-72b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.6",
+      "metric_value": 0.456,
+      "model": "hermes-2-theta-llama-3-70b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "55.6",
+      "metric_value": 0.556,
+      "model": "hermes-2-theta-llama-3-70b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.5",
+      "metric_value": 0.455,
+      "model": "claude-3-opus-20240229",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "57.4",
+      "metric_value": 0.574,
+      "model": "claude-3-opus-20240229",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.5",
+      "metric_value": 0.455,
+      "model": "phi-4",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "55.4",
+      "metric_value": 0.554,
+      "model": "phi-4",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.4",
+      "metric_value": 0.454,
+      "model": "gemini-exp-1121",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "58.1",
+      "metric_value": 0.581,
+      "model": "gemini-exp-1121",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.3",
+      "metric_value": 0.453,
+      "model": "mistral-small-24b-instruct-2501",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "50.4",
+      "metric_value": 0.504,
+      "model": "mistral-small-24b-instruct-2501",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.1",
+      "metric_value": 0.451,
+      "model": "sky-t1-32b-flash",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "51.2",
+      "metric_value": 0.512,
+      "model": "sky-t1-32b-flash",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.0",
+      "metric_value": 0.45,
+      "model": "qwen2.5-32b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "52.3",
+      "metric_value": 0.523,
+      "model": "qwen2.5-32b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.9",
+      "metric_value": 0.449,
+      "model": "sky-t1-32b-preview",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "51.1",
+      "metric_value": 0.511,
+      "model": "sky-t1-32b-preview",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.6",
+      "metric_value": 0.446,
+      "model": "claude-3.5-sonnet-20241022",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "57.5",
+      "metric_value": 0.575,
+      "model": "claude-3.5-sonnet-20241022",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.6",
+      "metric_value": 0.446,
+      "model": "qwq-32b-preview",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "54.4",
+      "metric_value": 0.544,
+      "model": "qwq-32b-preview",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.9",
+      "metric_value": 0.439,
+      "model": "deepseek-r1-distill-qwen-32b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "54.9",
+      "metric_value": 0.549,
+      "model": "deepseek-r1-distill-qwen-32b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.8",
+      "metric_value": 0.438,
+      "model": "gemini-1.5-pro-api-0514",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "57.5",
+      "metric_value": 0.575,
+      "model": "gemini-1.5-pro-api-0514",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.6",
+      "metric_value": 0.436,
+      "model": "llama-3-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "54.5",
+      "metric_value": 0.545,
+      "model": "llama-3-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.5",
+      "metric_value": 0.435,
+      "model": "gemini-1.5-flash-api-0514",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "55.1",
+      "metric_value": 0.551,
+      "model": "gemini-1.5-flash-api-0514",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.2",
+      "metric_value": 0.432,
+      "model": "opencoder-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "50.9",
+      "metric_value": 0.509,
+      "model": "opencoder-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.8",
+      "metric_value": 0.428,
+      "model": "gemma-2-27b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "52.5",
+      "metric_value": 0.525,
+      "model": "gemma-2-27b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.8",
+      "metric_value": 0.428,
+      "model": "llama-3-70b-synthia-v3.5",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "54.1",
+      "metric_value": 0.541,
+      "model": "llama-3-70b-synthia-v3.5",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.7",
+      "metric_value": 0.427,
+      "model": "claude-3-sonnet-20240229",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "53.8",
+      "metric_value": 0.538,
+      "model": "claude-3-sonnet-20240229",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.4",
+      "metric_value": 0.424,
+      "model": "reflectioncoder-ds-33b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "52.9",
+      "metric_value": 0.529,
+      "model": "reflectioncoder-ds-33b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.0",
+      "metric_value": 0.42,
+      "model": "deepseek-coder-33b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "51.1",
+      "metric_value": 0.511,
+      "model": "deepseek-coder-33b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "41.8",
+      "metric_value": 0.418,
+      "model": "codestral-22b-v0.1",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "52.5",
+      "metric_value": 0.525,
+      "model": "codestral-22b-v0.1",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "41.7",
+      "metric_value": 0.417,
+      "model": "whiterabbitneo-33b-v1.5",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "52.6",
+      "metric_value": 0.526,
+      "model": "whiterabbitneo-33b-v1.5",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.7",
+      "metric_value": 0.407,
+      "model": "codellama-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.6",
+      "metric_value": 0.496,
+      "model": "codellama-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.7",
+      "metric_value": 0.407,
+      "model": "autocoder",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "52.5",
+      "metric_value": 0.525,
+      "model": "autocoder",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.6",
+      "metric_value": 0.406,
+      "model": "mixtral-8x22b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "50.2",
+      "metric_value": 0.502,
+      "model": "mixtral-8x22b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.4",
+      "metric_value": 0.404,
+      "model": "deepseek-v2-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.0",
+      "metric_value": 0.49,
+      "model": "deepseek-v2-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.4",
+      "metric_value": 0.404,
+      "model": "qwen2.5-coder-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.8",
+      "metric_value": 0.488,
+      "model": "qwen2.5-coder-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.0",
+      "metric_value": 0.4,
+      "model": "codegeex4-all-9b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.0",
+      "metric_value": 0.49,
+      "model": "codegeex4-all-9b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "39.9",
+      "metric_value": 0.399,
+      "model": "warriorcoder-6.7b--reproduced",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "39.8",
+      "metric_value": 0.398,
+      "model": "qwen2.5-14b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "52.2",
+      "metric_value": 0.522,
+      "model": "qwen2.5-14b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "39.6",
+      "metric_value": 0.396,
+      "model": "codeqwen1.5-7b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.6",
+      "metric_value": 0.436,
+      "model": "codeqwen1.5-7b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "39.6",
+      "metric_value": 0.396,
+      "model": "nxcode-cq-7b-orpo",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.6",
+      "metric_value": 0.446,
+      "model": "nxcode-cq-7b-orpo",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.7",
+      "metric_value": 0.387,
+      "model": "llama-3.1-nemotron-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.2",
+      "metric_value": 0.482,
+      "model": "llama-3.1-nemotron-70b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.5",
+      "metric_value": 0.385,
+      "model": "qwen2-72b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "54.0",
+      "metric_value": 0.54,
+      "model": "qwen2-72b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.2",
+      "metric_value": 0.382,
+      "model": "phind-codellama-34b-v2",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "47.5",
+      "metric_value": 0.475,
+      "model": "phind-codellama-34b-v2",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.2",
+      "metric_value": 0.382,
+      "model": "deepcoder-14b-preview",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.6",
+      "metric_value": 0.496,
+      "model": "deepcoder-14b-preview",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.1",
+      "metric_value": 0.381,
+      "model": "yi-coder-9b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.0",
+      "metric_value": 0.49,
+      "model": "yi-coder-9b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.1",
+      "metric_value": 0.381,
+      "model": "deepseek-r1-distill-qwen-14b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.4",
+      "metric_value": 0.484,
+      "model": "deepseek-r1-distill-qwen-14b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.0",
+      "metric_value": 0.38,
+      "model": "artigenz-coder-ds-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "47.1",
+      "metric_value": 0.471,
+      "model": "artigenz-coder-ds-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.7",
+      "metric_value": 0.377,
+      "model": "reflectioncoder-cl-34b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.8",
+      "metric_value": 0.468,
+      "model": "reflectioncoder-cl-34b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.6",
+      "metric_value": 0.376,
+      "model": "starcoder2-15b-instruct-v0.1",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.1",
+      "metric_value": 0.451,
+      "model": "starcoder2-15b-instruct-v0.1",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.6",
+      "metric_value": 0.376,
+      "model": "phi-3-medium-128k-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "48.7",
+      "metric_value": 0.487,
+      "model": "phi-3-medium-128k-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.6",
+      "metric_value": 0.376,
+      "model": "qwen2.5-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.1",
+      "metric_value": 0.461,
+      "model": "qwen2.5-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.2",
+      "metric_value": 0.372,
+      "model": "hermes-2-pro-llama-3-70b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "54.5",
+      "metric_value": 0.545,
+      "model": "hermes-2-pro-llama-3-70b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.1",
+      "metric_value": 0.371,
+      "model": "opencodeinterpreter-ds-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.6",
+      "metric_value": 0.446,
+      "model": "opencodeinterpreter-ds-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.1",
+      "metric_value": 0.371,
+      "model": "c4ai-command-r-08-2024",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.2",
+      "metric_value": 0.452,
+      "model": "c4ai-command-r-08-2024",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.0",
+      "metric_value": 0.37,
+      "model": "tess-v2.5.2-qwen2-72b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.3",
+      "metric_value": 0.463,
+      "model": "tess-v2.5.2-qwen2-72b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.8",
+      "metric_value": 0.368,
+      "model": "deepseek-coder-v2-lite-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "47.6",
+      "metric_value": 0.476,
+      "model": "deepseek-coder-v2-lite-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.8",
+      "metric_value": 0.368,
+      "model": "reflectioncoder-ds-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "47.8",
+      "metric_value": 0.478,
+      "model": "reflectioncoder-ds-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.8",
+      "metric_value": 0.368,
+      "model": "phi-3.1-mini-128k-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.2",
+      "metric_value": 0.462,
+      "model": "phi-3.1-mini-128k-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.8",
+      "metric_value": 0.368,
+      "model": "athene-70b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "47.5",
+      "metric_value": 0.475,
+      "model": "athene-70b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.2",
+      "metric_value": 0.362,
+      "model": "magicoder-s-ds-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "47.6",
+      "metric_value": 0.476,
+      "model": "magicoder-s-ds-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.1",
+      "metric_value": 0.361,
+      "model": "granite-code-34b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.4",
+      "metric_value": 0.444,
+      "model": "granite-code-34b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.1",
+      "metric_value": 0.361,
+      "model": "qwen2-57b-a14b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.8",
+      "metric_value": 0.468,
+      "model": "qwen2-57b-a14b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.1",
+      "metric_value": 0.361,
+      "model": "autocoder-s-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.5",
+      "metric_value": 0.465,
+      "model": "autocoder-s-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.1",
+      "metric_value": 0.361,
+      "model": "mistral-small-instruct-2409",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.6",
+      "metric_value": 0.466,
+      "model": "mistral-small-instruct-2409",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "35.9",
+      "metric_value": 0.359,
+      "model": "codestral-mamba",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.6",
+      "metric_value": 0.446,
+      "model": "codestral-mamba",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "35.5",
+      "metric_value": 0.355,
+      "model": "deepseek-coder-6.7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.8",
+      "metric_value": 0.438,
+      "model": "deepseek-coder-6.7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "35.3",
+      "metric_value": 0.353,
+      "model": "deepseek-r1-distill-llama-70b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.9",
+      "metric_value": 0.499,
+      "model": "deepseek-r1-distill-llama-70b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "35.0",
+      "metric_value": 0.35,
+      "model": "qwen1.5-110b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.4",
+      "metric_value": 0.444,
+      "model": "qwen1.5-110b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "34.9",
+      "metric_value": 0.349,
+      "model": "opencoder-1.5b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.8",
+      "metric_value": 0.388,
+      "model": "opencoder-1.5b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "34.7",
+      "metric_value": 0.347,
+      "model": "gemma-2-9b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.6",
+      "metric_value": 0.406,
+      "model": "gemma-2-9b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "34.5",
+      "metric_value": 0.345,
+      "model": "yi-1.5-9b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.4",
+      "metric_value": 0.424,
+      "model": "yi-1.5-9b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "34.0",
+      "metric_value": 0.34,
+      "model": "granite-code-20b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.0",
+      "metric_value": 0.42,
+      "model": "granite-code-20b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "33.9",
+      "metric_value": 0.339,
+      "model": "yi-1.5-34b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.8",
+      "metric_value": 0.438,
+      "model": "yi-1.5-34b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "33.9",
+      "metric_value": 0.339,
+      "model": "wavecoder-ultra-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.7",
+      "metric_value": 0.437,
+      "model": "wavecoder-ultra-6.7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "33.8",
+      "metric_value": 0.338,
+      "model": "command-r",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "41.9",
+      "metric_value": 0.419,
+      "model": "command-r",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "33.2",
+      "metric_value": 0.332,
+      "model": "qwen1.5-72b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.3",
+      "metric_value": 0.403,
+      "model": "qwen1.5-72b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "32.8",
+      "metric_value": 0.328,
+      "model": "llama-3.1-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.5",
+      "metric_value": 0.405,
+      "model": "llama-3.1-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "32.8",
+      "metric_value": 0.328,
+      "model": "phi-3.5-mini-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.5",
+      "metric_value": 0.385,
+      "model": "phi-3.5-mini-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "32.3",
+      "metric_value": 0.323,
+      "model": "codegemma-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "39.3",
+      "metric_value": 0.393,
+      "model": "codegemma-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "32.3",
+      "metric_value": 0.323,
+      "model": "qwen1.5-32b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.0",
+      "metric_value": 0.42,
+      "model": "qwen1.5-32b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "32.2",
+      "metric_value": 0.322,
+      "model": "autocoder-qw-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "41.8",
+      "metric_value": 0.418,
+      "model": "autocoder-qw-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "31.9",
+      "metric_value": 0.319,
+      "model": "llama-3-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "36.9",
+      "metric_value": 0.369,
+      "model": "llama-3-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "31.1",
+      "metric_value": 0.311,
+      "model": "phi-3-small-128k-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "39.4",
+      "metric_value": 0.394,
+      "model": "phi-3-small-128k-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "29.6",
+      "metric_value": 0.296,
+      "model": "phi-3-mini-128k-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.6",
+      "metric_value": 0.406,
+      "model": "phi-3-mini-128k-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "29.3",
+      "metric_value": 0.293,
+      "model": "granite-3.0-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "35.4",
+      "metric_value": 0.354,
+      "model": "granite-3.0-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "29.1",
+      "metric_value": 0.291,
+      "model": "qwen2-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "42.1",
+      "metric_value": 0.421,
+      "model": "qwen2-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "29.0",
+      "metric_value": 0.29,
+      "model": "codellama-34b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "35.6",
+      "metric_value": 0.356,
+      "model": "codellama-34b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "28.5",
+      "metric_value": 0.285,
+      "model": "codellama-13b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "31.7",
+      "metric_value": 0.317,
+      "model": "codellama-13b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "28.4",
+      "metric_value": 0.284,
+      "model": "reflectioncoder-cl-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.5",
+      "metric_value": 0.405,
+      "model": "reflectioncoder-cl-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "28.1",
+      "metric_value": 0.281,
+      "model": "openchat-3.6-8b-20240522",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.1",
+      "metric_value": 0.371,
+      "model": "openchat-3.6-8b-20240522",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "27.0",
+      "metric_value": 0.27,
+      "model": "qwen2.5-coder-1.5b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "32.7",
+      "metric_value": 0.327,
+      "model": "qwen2.5-coder-1.5b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "25.8",
+      "metric_value": 0.258,
+      "model": "internlm2.5-7b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "33.1",
+      "metric_value": 0.331,
+      "model": "internlm2.5-7b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "25.6",
+      "metric_value": 0.256,
+      "model": "yi-1.5-6b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "33.9",
+      "metric_value": 0.339,
+      "model": "yi-1.5-6b-chat",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "25.3",
+      "metric_value": 0.253,
+      "model": "opencodeinterpreter-ds-1.3b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "29.8",
+      "metric_value": 0.298,
+      "model": "opencodeinterpreter-ds-1.3b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "23.4",
+      "metric_value": 0.234,
+      "model": "llama-3.2-3b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "28.3",
+      "metric_value": 0.283,
+      "model": "llama-3.2-3b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "22.8",
+      "metric_value": 0.228,
+      "model": "deepseek-coder-1.3b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "29.6",
+      "metric_value": 0.296,
+      "model": "deepseek-coder-1.3b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "21.9",
+      "metric_value": 0.219,
+      "model": "codellama-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "25.7",
+      "metric_value": 0.257,
+      "model": "codellama-7b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "20.5",
+      "metric_value": 0.205,
+      "model": "granite-3.0-2b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "20.3",
+      "metric_value": 0.203,
+      "model": "qwen2.5-1.5b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "27.1",
+      "metric_value": 0.271,
+      "model": "qwen2.5-1.5b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "19.5",
+      "metric_value": 0.195,
+      "model": "mistral-7b-instruct-v0.3",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "27.3",
+      "metric_value": 0.273,
+      "model": "mistral-7b-instruct-v0.3",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "17.5",
+      "metric_value": 0.175,
+      "model": "deepseek-r1-distill-qwen-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "24.9",
+      "metric_value": 0.249,
+      "model": "deepseek-r1-distill-qwen-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "10.6",
+      "metric_value": 0.106,
+      "model": "deepseek-r1-distill-llama-8b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "15.3",
+      "metric_value": 0.153,
+      "model": "deepseek-r1-distill-llama-8b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "8.8",
+      "metric_value": 0.088,
+      "model": "qwen2.5-0.5b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "11.3",
+      "metric_value": 0.113,
+      "model": "qwen2.5-0.5b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "8.2",
+      "metric_value": 0.082,
+      "model": "llama-3.2-1b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "11.3",
+      "metric_value": 0.113,
+      "model": "llama-3.2-1b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "7.0",
+      "metric_value": 0.07,
+      "model": "deepseek-r1-distill-qwen-1.5b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-instruct"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "7.9",
+      "metric_value": 0.079,
+      "model": "deepseek-r1-distill-qwen-1.5b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "21.4",
+      "metric_value": 0.214,
+      "model": "starcoder2-3b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "27.7",
+      "metric_value": 0.277,
+      "model": "starcoder2-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.4",
+      "metric_value": 0.384,
+      "model": "starcoder2-15b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.6",
+      "metric_value": 0.456,
+      "model": "codeqwen1.5-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "23.9",
+      "metric_value": 0.239,
+      "model": "codegemma-2b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.3",
+      "metric_value": 0.383,
+      "model": "codegemma-7b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "28.7",
+      "metric_value": 0.287,
+      "model": "codellama-7b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "32.0",
+      "metric_value": 0.32,
+      "model": "codellama-13b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "45.3",
+      "metric_value": 0.453,
+      "model": "mixtral-8x22b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "37.1",
+      "metric_value": 0.371,
+      "model": "codellama-34b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "44.0",
+      "metric_value": 0.44,
+      "model": "codellama-70b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "22.2",
+      "metric_value": 0.222,
+      "model": "deepseek-coder-1.3b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "46.6",
+      "metric_value": 0.466,
+      "model": "deepseek-coder-33b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "41.8",
+      "metric_value": 0.418,
+      "model": "deepseek-coder-6.7b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "43.3",
+      "metric_value": 0.433,
+      "model": "llama-3-70b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "28.8",
+      "metric_value": 0.288,
+      "model": "llama-3-8b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "31.4",
+      "metric_value": 0.314,
+      "model": "granite-code-3b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "39.7",
+      "metric_value": 0.397,
+      "model": "granite-code-8b-instruct",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "20.0",
+      "metric_value": 0.2,
+      "model": "granite-code-3b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "35.7",
+      "metric_value": 0.357,
+      "model": "granite-code-8b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "25.6",
+      "metric_value": 0.256,
+      "model": "granite-code-20b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "38.4",
+      "metric_value": 0.384,
+      "model": "granite-code-34b-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "40.0",
+      "metric_value": 0.4,
+      "model": "yi-1.5-34b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "35.5",
+      "metric_value": 0.355,
+      "model": "yi-1.5-9b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "27.5",
+      "metric_value": 0.275,
+      "model": "yi-1.5-6b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "51.0",
+      "metric_value": 0.51,
+      "model": "opencodeinterpreter-ds-33b",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "23.5",
+      "metric_value": 0.235,
+      "model": "mistral-7b-v0.3",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "30.6",
+      "metric_value": 0.306,
+      "model": "deepseek-coder-v2-lite-base",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    },
+    {
+      "harness": "bigcodebench",
+      "metric_raw": "49.9",
+      "metric_value": 0.499,
+      "model": "kwaicoder-23b-a4b-v1",
+      "provenance": "bigcodebench_results_parquet",
+      "source": "bigcodebench-complete"
+    }
+  ],
+  "sources": {
+    "bigcodebench-complete": {
+      "display_name": "BigCodeBench Complete",
+      "hub_dataset": "bigcode/bigcodebench-results",
+      "license_note": "BigCodeBench results",
+      "metric": "complete",
+      "snapshot_date": "2026-12-03",
+      "url": "https://huggingface.co/datasets/bigcode/bigcodebench-results"
+    },
+    "bigcodebench-instruct": {
+      "display_name": "BigCodeBench Instruct",
+      "hub_dataset": "bigcode/bigcodebench-results",
+      "license_note": "BigCodeBench results",
+      "metric": "instruct",
+      "snapshot_date": "2026-12-03",
+      "url": "https://huggingface.co/datasets/bigcode/bigcodebench-results"
+    }
+  }
+}
