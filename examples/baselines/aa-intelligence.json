@@ -1,0 +1,1531 @@
+{
+  "generated_at": "2026-12-03",
+  "models": {
+    "a-x-k2": {
+      "aliases": [
+        "A.X-K2",
+        "A.X-K2",
+        "a-x-k2"
+      ],
+      "display_name": "A.X-K2",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "agnes-2-5-pro-theta": {
+      "aliases": [
+        "Agnes 2.5 Pro Theta",
+        "Agnes 2.5 Pro Theta",
+        "agnes-2-5-pro-theta"
+      ],
+      "display_name": "Agnes 2.5 Pro Theta",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "amazon-ergo": {
+      "aliases": [
+        "Amazon Ergo",
+        "Amazon Ergo",
+        "amazon-ergo"
+      ],
+      "display_name": "Amazon Ergo",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "apodex-1-1": {
+      "aliases": [
+        "Apodex 1.1",
+        "Apodex 1.1",
+        "apodex-1-1"
+      ],
+      "display_name": "Apodex 1.1",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-fable-5-2": {
+      "aliases": [
+        "Claude Fable 5.2 (Max, Default Fallback)",
+        "Claude Fable 5.2 (max)",
+        "claude-fable-5-2"
+      ],
+      "display_name": "Claude Fable 5.2 (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-haiku-5-5": {
+      "aliases": [
+        "Claude Haiku 5.5 (Max)",
+        "Claude Haiku 5.5 (max)",
+        "claude-haiku-5-5"
+      ],
+      "display_name": "Claude Haiku 5.5 (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-opus-5-5": {
+      "aliases": [
+        "Claude Opus 5.5 (Max, Default Fallback)",
+        "Claude Opus 5.5 (max)",
+        "claude-opus-5-5"
+      ],
+      "display_name": "Claude Opus 5.5 (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-sonnet-5-5": {
+      "aliases": [
+        "Claude Sonnet 5.5 (Max, Default Fallback)",
+        "Claude Sonnet 5.5 (max)",
+        "claude-sonnet-5-5"
+      ],
+      "display_name": "Claude Sonnet 5.5 (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "command-a-plus": {
+      "aliases": [
+        "Command A+",
+        "Command A+",
+        "command-a-plus"
+      ],
+      "display_name": "Command A+",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "deepseek-v4-1-flash-1017": {
+      "aliases": [
+        "DeepSeek V4.1 Flash 1017 (Max)",
+        "DeepSeek V4.1 Flash 1017 (max)",
+        "deepseek-v4-1-flash-1017"
+      ],
+      "display_name": "DeepSeek V4.1 Flash 1017 (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "deepseek-v4-pro": {
+      "aliases": [
+        "DeepSeek V4 Pro 0813 (Max)",
+        "DeepSeek V4 Pro 0813 (max)",
+        "deepseek-v4-pro"
+      ],
+      "display_name": "DeepSeek V4 Pro 0813 (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "ernie-5-5-flash": {
+      "aliases": [
+        "ERNIE 5.5 Flash Preview",
+        "ERNIE 5.5 Flash Preview",
+        "ernie-5-5-flash"
+      ],
+      "display_name": "ERNIE 5.5 Flash Preview",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-3-5-flash-lite": {
+      "aliases": [
+        "Gemini 3.5 Flash-Lite",
+        "Gemini 3.5 Flash-Lite",
+        "gemini-3-5-flash-lite"
+      ],
+      "display_name": "Gemini 3.5 Flash-Lite",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-4-argon": {
+      "aliases": [
+        "Gemini 4 Argon (High)",
+        "Gemini 4 Argon (high)",
+        "gemini-4-argon"
+      ],
+      "display_name": "Gemini 4 Argon (high)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-4-carbon": {
+      "aliases": [
+        "Gemini 4 Carbon (High)",
+        "Gemini 4 Carbon (high)",
+        "gemini-4-carbon"
+      ],
+      "display_name": "Gemini 4 Carbon (high)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-4-hydrogen": {
+      "aliases": [
+        "Gemini 4 Hydrogen (Xhigh)",
+        "Gemini 4 Hydrogen (xhigh)",
+        "gemini-4-hydrogen"
+      ],
+      "display_name": "Gemini 4 Hydrogen (xhigh)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemini-4-neon": {
+      "aliases": [
+        "Gemini 4 Neon (Xhigh)",
+        "Gemini 4 Neon (xhigh)",
+        "gemini-4-neon"
+      ],
+      "display_name": "Gemini 4 Neon (xhigh)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gemma-4-26b-a4b": {
+      "aliases": [
+        "Gemma 4 26B A4B (Reasoning)",
+        "Gemma 4 26B A4B",
+        "gemma-4-26b-a4b"
+      ],
+      "display_name": "Gemma 4 26B A4B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 26.0,
+      "size_tier": "8-32B"
+    },
+    "gemma-4-31b": {
+      "aliases": [
+        "Gemma 4 31B (Reasoning)",
+        "Gemma 4 31B",
+        "gemma-4-31b"
+      ],
+      "display_name": "Gemma 4 31B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 31.0,
+      "size_tier": "8-32B"
+    },
+    "gemma-4-e4b": {
+      "aliases": [
+        "Gemma 4 E4B (Reasoning)",
+        "Gemma 4 E4B",
+        "gemma-4-e4b"
+      ],
+      "display_name": "Gemma 4 E4B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 4.0,
+      "size_tier": "3-8B"
+    },
+    "glm-5-3": {
+      "aliases": [
+        "GLM-5.3 (Max)",
+        "GLM-5.3 (max)",
+        "glm-5-3"
+      ],
+      "display_name": "GLM-5.3 (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "glm-5-3-flash": {
+      "aliases": [
+        "GLM-5.3-Flash (Max)",
+        "GLM-5.3-Flash (max)",
+        "glm-5-3-flash"
+      ],
+      "display_name": "GLM-5.3-Flash (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-6-1-terra": {
+      "aliases": [
+        "GPT-6.1 Terra (Max)",
+        "GPT-6.1 Terra (max)",
+        "gpt-6-1-terra"
+      ],
+      "display_name": "GPT-6.1 Terra (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-6-2-astra": {
+      "aliases": [
+        "GPT-6.2 Astra (Max)",
+        "GPT-6.2 Astra (max)",
+        "gpt-6-2-astra"
+      ],
+      "display_name": "GPT-6.2 Astra (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-6-2-sol": {
+      "aliases": [
+        "GPT-6.2 Sol (Max)",
+        "GPT-6.2 Sol (max)",
+        "gpt-6-2-sol"
+      ],
+      "display_name": "GPT-6.2 Sol (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-6-luna": {
+      "aliases": [
+        "GPT-6 Luna (Max)",
+        "GPT-6 Luna (max)",
+        "gpt-6-luna"
+      ],
+      "display_name": "GPT-6 Luna (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-oss-120b": {
+      "aliases": [
+        "gpt-oss-120b (High)",
+        "gpt-oss-120b (high)",
+        "gpt-oss-120b"
+      ],
+      "display_name": "gpt-oss-120b (high)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 120.0,
+      "size_tier": "70B-plus"
+    },
+    "grok-4-7": {
+      "aliases": [
+        "Grok 4.7 (Xhigh)",
+        "Grok 4.7 (xhigh)",
+        "grok-4-7"
+      ],
+      "display_name": "Grok 4.7 (xhigh)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "inkling": {
+      "aliases": [
+        "Inkling (Xhigh)",
+        "Inkling (xhigh)",
+        "inkling"
+      ],
+      "display_name": "Inkling (xhigh)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "inkling-2-mini": {
+      "aliases": [
+        "Inkling 2 Mini",
+        "Inkling 2 Mini",
+        "inkling-2-mini"
+      ],
+      "display_name": "Inkling 2 Mini",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "inkling-2-small": {
+      "aliases": [
+        "Inkling 2 Small",
+        "Inkling 2 Small",
+        "inkling-2-small"
+      ],
+      "display_name": "Inkling 2 Small",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "joyai-vl": {
+      "aliases": [
+        "JoyAI-VL-Preview",
+        "JoyAI-VL-Preview",
+        "joyai-vl"
+      ],
+      "display_name": "JoyAI-VL-Preview",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "jt-4-1-flash-236b-a21b": {
+      "aliases": [
+        "JT-4.1 Flash 236B A21B",
+        "JT-4.1 Flash 236B A21B",
+        "jt-4-1-flash-236b-a21b"
+      ],
+      "display_name": "JT-4.1 Flash 236B A21B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 236.0,
+      "size_tier": "70B-plus"
+    },
+    "k-exaone-2-0": {
+      "aliases": [
+        "K-EXAONE 2.0",
+        "K-EXAONE 2.0",
+        "k-exaone-2-0"
+      ],
+      "display_name": "K-EXAONE 2.0",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "k2-horizon-0-9b": {
+      "aliases": [
+        "K2 Horizon 0.9B",
+        "K2 Horizon 0.9B",
+        "k2-horizon-0-9b"
+      ],
+      "display_name": "K2 Horizon 0.9B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 0.9,
+      "size_tier": "lt-3B"
+    },
+    "k2-horizon-3-7b": {
+      "aliases": [
+        "K2 Horizon 3.7B",
+        "K2 Horizon 3.7B",
+        "k2-horizon-3-7b"
+      ],
+      "display_name": "K2 Horizon 3.7B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 3.7,
+      "size_tier": "3-8B"
+    },
+    "k2-horizon-32b": {
+      "aliases": [
+        "K2 Horizon 32B",
+        "K2 Horizon 32B",
+        "k2-horizon-32b"
+      ],
+      "display_name": "K2 Horizon 32B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 32.0,
+      "size_tier": "32-70B"
+    },
+    "k2-horizon-375b-a23b": {
+      "aliases": [
+        "K2 Horizon 375B A23B",
+        "K2 Horizon 375B A23B",
+        "k2-horizon-375b-a23b"
+      ],
+      "display_name": "K2 Horizon 375B A23B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 375.0,
+      "size_tier": "70B-plus"
+    },
+    "k2-horizon-7b": {
+      "aliases": [
+        "K2 Horizon 7B",
+        "K2 Horizon 7B",
+        "k2-horizon-7b"
+      ],
+      "display_name": "K2 Horizon 7B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 7.0,
+      "size_tier": "3-8B"
+    },
+    "k2-horizon-mova-36b-a4b": {
+      "aliases": [
+        "K2 Horizon MoVA 36B A4B",
+        "K2 Horizon MoVA 36B A4B",
+        "k2-horizon-mova-36b-a4b"
+      ],
+      "display_name": "K2 Horizon MoVA 36B A4B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 36.0,
+      "size_tier": "32-70B"
+    },
+    "kimi-k3-1-pro": {
+      "aliases": [
+        "Kimi K3.1 Pro",
+        "Kimi K3.1 Pro",
+        "kimi-k3-1-pro"
+      ],
+      "display_name": "Kimi K3.1 Pro",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "lfm3-1-7b": {
+      "aliases": [
+        "LFM3-1.7B",
+        "LFM3-1.7B",
+        "lfm3-1-7b"
+      ],
+      "display_name": "LFM3-1.7B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 1.7,
+      "size_tier": "lt-3B"
+    },
+    "lfm3-vl-2b": {
+      "aliases": [
+        "LFM3-VL-2B",
+        "LFM3-VL-2B",
+        "lfm3-vl-2b"
+      ],
+      "display_name": "LFM3-VL-2B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 2.0,
+      "size_tier": "lt-3B"
+    },
+    "ling-3-1-flash": {
+      "aliases": [
+        "Ling 3.1 Flash 1019",
+        "Ling 3.1 Flash 1019",
+        "ling-3-1-flash"
+      ],
+      "display_name": "Ling 3.1 Flash 1019",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "ling-3-2-air": {
+      "aliases": [
+        "Ling-3.2-air",
+        "Ling-3.2-air",
+        "ling-3-2-air"
+      ],
+      "display_name": "Ling-3.2-air",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "midm-k-3-0-pro": {
+      "aliases": [
+        "Mi:dm K 3.0 Pro",
+        "Mi:dm K 3.0 Pro",
+        "midm-k-3-0-pro"
+      ],
+      "display_name": "Mi:dm K 3.0 Pro",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "mimo-v2-6-flash": {
+      "aliases": [
+        "MiMo-V2.6-Flash",
+        "MiMo-V2.6-Flash",
+        "mimo-v2-6-flash"
+      ],
+      "display_name": "MiMo-V2.6-Flash",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "mimo-v2-6-pro": {
+      "aliases": [
+        "MiMo-V2.6-Pro",
+        "MiMo-V2.6-Pro",
+        "mimo-v2-6-pro"
+      ],
+      "display_name": "MiMo-V2.6-Pro",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "minimax-m3": {
+      "aliases": [
+        "MiniMax-M3",
+        "MiniMax-M3",
+        "minimax-m3"
+      ],
+      "display_name": "MiniMax-M3",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "minimax-m3-1-flash": {
+      "aliases": [
+        "MiniMax-M3.1-Flash",
+        "MiniMax-M3.1-Flash",
+        "minimax-m3-1-flash"
+      ],
+      "display_name": "MiniMax-M3.1-Flash",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "mistral-large-4": {
+      "aliases": [
+        "Mistral Large 4 (High)",
+        "Mistral Large 4 (high)",
+        "mistral-large-4"
+      ],
+      "display_name": "Mistral Large 4 (high)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "mistral-medium-3-5": {
+      "aliases": [
+        "Mistral Medium 3.5",
+        "Mistral Medium 3.5",
+        "mistral-medium-3-5"
+      ],
+      "display_name": "Mistral Medium 3.5",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "mistral-small-4": {
+      "aliases": [
+        "Mistral Small 4 (Reasoning)",
+        "Mistral Small 4",
+        "mistral-small-4"
+      ],
+      "display_name": "Mistral Small 4",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "muse-ember": {
+      "aliases": [
+        "Muse Ember (Max)",
+        "Muse Ember (max)",
+        "muse-ember"
+      ],
+      "display_name": "Muse Ember (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "muse-glimmer": {
+      "aliases": [
+        "Muse Glimmer (High)",
+        "Muse Glimmer (high)",
+        "muse-glimmer"
+      ],
+      "display_name": "Muse Glimmer (high)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "muse-spark-open": {
+      "aliases": [
+        "Muse Spark Open (Xhigh)",
+        "Muse Spark Open (xhigh)",
+        "muse-spark-open"
+      ],
+      "display_name": "Muse Spark Open (xhigh)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "muse-wonder": {
+      "aliases": [
+        "Muse Wonder (Max)",
+        "Muse Wonder (max)",
+        "muse-wonder"
+      ],
+      "display_name": "Muse Wonder (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "muse-wonder-full": {
+      "aliases": [
+        "Muse Wonder Full (Max)",
+        "Muse Wonder Full (max)",
+        "muse-wonder-full"
+      ],
+      "display_name": "Muse Wonder Full (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "nanbeige4-3-33b": {
+      "aliases": [
+        "Nanbeige4.3-33B",
+        "Nanbeige4.3-33B",
+        "nanbeige4-3-33b"
+      ],
+      "display_name": "Nanbeige4.3-33B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 33.0,
+      "size_tier": "32-70B"
+    },
+    "nemotron-3-5-lightning": {
+      "aliases": [
+        "Nemotron 3.5 Lightning",
+        "Nemotron 3.5 Lightning",
+        "nemotron-3-5-lightning"
+      ],
+      "display_name": "Nemotron 3.5 Lightning",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "nemotron-3-5-super-vl": {
+      "aliases": [
+        "Nemotron 3.5 Super VL",
+        "Nemotron 3.5 Super VL",
+        "nemotron-3-5-super-vl"
+      ],
+      "display_name": "Nemotron 3.5 Super VL",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "nemotron-3-ultra-550b-a55b": {
+      "aliases": [
+        "Nemotron 3 Ultra 550B A55B (Reasoning)",
+        "Nemotron 3 Ultra",
+        "nemotron-3-ultra-550b-a55b"
+      ],
+      "display_name": "Nemotron 3 Ultra",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "north-mini-code": {
+      "aliases": [
+        "North Mini Code",
+        "North Mini Code",
+        "north-mini-code"
+      ],
+      "display_name": "North Mini Code",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "nvidia-nemotron-3-nano-4b": {
+      "aliases": [
+        "NVIDIA Nemotron 3 Nano 4B",
+        "Nemotron 3 Nano 4B",
+        "nvidia-nemotron-3-nano-4b"
+      ],
+      "display_name": "Nemotron 3 Nano 4B",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 4.0,
+      "size_tier": "3-8B"
+    },
+    "quasar-1-2-358b": {
+      "aliases": [
+        "Quasar 1.2 358B (Max, Based on GLM-5.3)",
+        "Quasar 1.2 358B (max)",
+        "quasar-1-2-358b"
+      ],
+      "display_name": "Quasar 1.2 358B (max)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 358.0,
+      "size_tier": "70B-plus"
+    },
+    "qwen3-8-27b": {
+      "aliases": [
+        "Qwen3.8 27B (Xhigh)",
+        "Qwen3.8 27B (xhigh)",
+        "qwen3-8-27b"
+      ],
+      "display_name": "Qwen3.8 27B (xhigh)",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": 27.0,
+      "size_tier": "8-32B"
+    },
+    "qwen3-8-flash-next": {
+      "aliases": [
+        "Qwen3.8-Flash-Next",
+        "Qwen3.8-Flash-Next",
+        "qwen3-8-flash-next"
+      ],
+      "display_name": "Qwen3.8-Flash-Next",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "qwen4-max": {
+      "aliases": [
+        "Qwen4 Max",
+        "Qwen4 Max",
+        "qwen4-max"
+      ],
+      "display_name": "Qwen4 Max",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "reflection-beam": {
+      "aliases": [
+        "Beam 1.0",
+        "Beam 1.0",
+        "reflection-beam"
+      ],
+      "display_name": "Beam 1.0",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "solar-pro-4": {
+      "aliases": [
+        "Solar Pro 4",
+        "Solar Pro 4",
+        "solar-pro-4"
+      ],
+      "display_name": "Solar Pro 4",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "step-5": {
+      "aliases": [
+        "Step 5",
+        "Step 5",
+        "step-5"
+      ],
+      "display_name": "Step 5",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "tencent-hy4": {
+      "aliases": [
+        "Tencent Hy4",
+        "Tencent Hy4",
+        "tencent-hy4"
+      ],
+      "display_name": "Tencent Hy4",
+      "family": "artificial-analysis",
+      "huggingface_id": null,
+      "notes": "From Artificial Analysis public embed snapshot",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    }
+  },
+  "notes": "Artificial Analysis Intelligence Index (public embed snapshot).",
+  "purpose": "published_snapshot",
+  "schema_version": 1,
+  "scores": [
+    {
+      "harness": "aa-default",
+      "metric_raw": "54.7282",
+      "metric_value": 0.547282,
+      "model": "claude-sonnet-5-5",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "13.7218",
+      "metric_value": 0.137218,
+      "model": "apodex-1-1",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "11.6563",
+      "metric_value": 0.116563,
+      "model": "gemini-3-5-flash-lite",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "61.5498",
+      "metric_value": 0.615498,
+      "model": "gemini-4-neon",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "64.7656",
+      "metric_value": 0.647656,
+      "model": "claude-fable-5-2",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "31.2872",
+      "metric_value": 0.312872,
+      "model": "ernie-5-5-flash",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "51.3908",
+      "metric_value": 0.513908,
+      "model": "gpt-6-1-terra",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "60.1267",
+      "metric_value": 0.601267,
+      "model": "gemini-4-carbon",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "12.5287",
+      "metric_value": 0.125287,
+      "model": "inkling",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "10.563",
+      "metric_value": 0.10563,
+      "model": "k2-horizon-7b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "26.8287",
+      "metric_value": 0.268287,
+      "model": "mimo-v2-6-flash",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "4.2972",
+      "metric_value": 0.042972,
+      "model": "mistral-small-4",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "14.1589",
+      "metric_value": 0.141589,
+      "model": "solar-pro-4",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "40.3986",
+      "metric_value": 0.403986,
+      "model": "step-5",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "23.0789",
+      "metric_value": 0.230789,
+      "model": "quasar-1-2-358b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "7.5636",
+      "metric_value": 0.075636,
+      "model": "k-exaone-2-0",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "27.743",
+      "metric_value": 0.27743,
+      "model": "glm-5-3-flash",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "27.8552",
+      "metric_value": 0.278552,
+      "model": "gpt-6-luna",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "3.3742",
+      "metric_value": 0.033742,
+      "model": "north-mini-code",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "36.535",
+      "metric_value": 0.36535,
+      "model": "claude-haiku-5-5",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "35.3663",
+      "metric_value": 0.353663,
+      "model": "grok-4-7",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "29.9403",
+      "metric_value": 0.299403,
+      "model": "mimo-v2-6-pro",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "19.0484",
+      "metric_value": 0.190484,
+      "model": "minimax-m3",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "26.125",
+      "metric_value": 0.26125,
+      "model": "mistral-large-4",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "57.2576",
+      "metric_value": 0.572576,
+      "model": "gpt-6-2-sol",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "5.5347",
+      "metric_value": 0.055347,
+      "model": "nemotron-3-5-lightning",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "1.7063",
+      "metric_value": 0.017063,
+      "model": "lfm3-vl-2b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "6.2412",
+      "metric_value": 0.062412,
+      "model": "command-a-plus",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "59.125",
+      "metric_value": 0.59125,
+      "model": "claude-opus-5-5",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "8.0227",
+      "metric_value": 0.080227,
+      "model": "k2-horizon-3-7b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "20.1069",
+      "metric_value": 0.201069,
+      "model": "qwen3-8-27b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "24.8816",
+      "metric_value": 0.248816,
+      "model": "muse-spark-open",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "43.7263",
+      "metric_value": 0.437263,
+      "model": "muse-wonder",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "50.5132",
+      "metric_value": 0.505132,
+      "model": "gemini-4-argon",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "20.3566",
+      "metric_value": 0.203566,
+      "model": "nanbeige4-3-33b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "4.7808",
+      "metric_value": 0.047808,
+      "model": "gemma-4-e4b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "29.6547",
+      "metric_value": 0.296547,
+      "model": "ling-3-1-flash",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "13.8459",
+      "metric_value": 0.138459,
+      "model": "k2-horizon-mova-36b-a4b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "32.4042",
+      "metric_value": 0.324042,
+      "model": "deepseek-v4-1-flash-1017",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "6.3102",
+      "metric_value": 0.063102,
+      "model": "muse-glimmer",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "62.1893",
+      "metric_value": 0.621893,
+      "model": "gpt-6-2-astra",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "11.7593",
+      "metric_value": 0.117593,
+      "model": "nemotron-3-ultra-550b-a55b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "27.9178",
+      "metric_value": 0.279178,
+      "model": "joyai-vl",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "46.5536",
+      "metric_value": 0.465536,
+      "model": "kimi-k3-1-pro",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "17.663",
+      "metric_value": 0.17663,
+      "model": "reflection-beam",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "3.9714",
+      "metric_value": 0.039714,
+      "model": "gemma-4-26b-a4b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "36.092",
+      "metric_value": 0.36092,
+      "model": "muse-ember",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "9.0441",
+      "metric_value": 0.090441,
+      "model": "a-x-k2",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "23.0633",
+      "metric_value": 0.230633,
+      "model": "deepseek-v4-pro",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "10.5828",
+      "metric_value": 0.105828,
+      "model": "midm-k-3-0-pro",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "54.0707",
+      "metric_value": 0.540707,
+      "model": "gemini-4-hydrogen",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "13.8805",
+      "metric_value": 0.138805,
+      "model": "k2-horizon-32b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "28.474",
+      "metric_value": 0.28474,
+      "model": "qwen3-8-flash-next",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "2.7176",
+      "metric_value": 0.027176,
+      "model": "k2-horizon-0-9b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "1.8158",
+      "metric_value": 0.018158,
+      "model": "nvidia-nemotron-3-nano-4b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "18.9529",
+      "metric_value": 0.189529,
+      "model": "jt-4-1-flash-236b-a21b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "17.7898",
+      "metric_value": 0.177898,
+      "model": "k2-horizon-375b-a23b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "5.9939",
+      "metric_value": 0.059939,
+      "model": "lfm3-1-7b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "3.8198",
+      "metric_value": 0.038198,
+      "model": "gpt-oss-120b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "31.5524",
+      "metric_value": 0.315524,
+      "model": "glm-5-3",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "4.3844",
+      "metric_value": 0.043844,
+      "model": "gemma-4-31b",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "38.0206",
+      "metric_value": 0.380206,
+      "model": "amazon-ergo",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "34.5714",
+      "metric_value": 0.345714,
+      "model": "tencent-hy4",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "29.0595",
+      "metric_value": 0.290595,
+      "model": "minimax-m3-1-flash",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "24.0795",
+      "metric_value": 0.240795,
+      "model": "agnes-2-5-pro-theta",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "20.1315",
+      "metric_value": 0.201315,
+      "model": "inkling-2-mini",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "4.6451",
+      "metric_value": 0.046451,
+      "model": "mistral-medium-3-5",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "13.6203",
+      "metric_value": 0.136203,
+      "model": "nemotron-3-5-super-vl",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "30.6792",
+      "metric_value": 0.306792,
+      "model": "inkling-2-small",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "49.9257",
+      "metric_value": 0.499257,
+      "model": "muse-wonder-full",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "23.4383",
+      "metric_value": 0.234383,
+      "model": "ling-3-2-air",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    },
+    {
+      "harness": "aa-default",
+      "metric_raw": "42.7904",
+      "metric_value": 0.427904,
+      "model": "qwen4-max",
+      "provenance": "aa_public_embed_snapshot",
+      "source": "aa-intelligence"
+    }
+  ],
+  "sources": {
+    "aa-intelligence": {
+      "display_name": "Artificial Analysis Intelligence Index",
+      "license_note": "Public AA embed snapshot; index/100",
+      "metric": "intelligence_index_0_100",
+      "snapshot_date": "2026-12-03",
+      "url": "https://artificialanalysis.ai/leaderboards/models"
+    }
+  }
+}

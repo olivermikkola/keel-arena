@@ -1,0 +1,248 @@
+{
+  "generated_at": "2026-12-03",
+  "models": {
+    "claude-haiku-4-5-20251001": {
+      "aliases": [
+        "claude-haiku-4-5-20251001"
+      ],
+      "display_name": "claude-haiku-4-5-20251001",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-opus-4-6": {
+      "aliases": [
+        "claude-opus-4-6"
+      ],
+      "display_name": "claude-opus-4-6",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-opus-4-7": {
+      "aliases": [
+        "claude-opus-4-7"
+      ],
+      "display_name": "claude-opus-4-7",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "claude-sonnet-4-6": {
+      "aliases": [
+        "claude-sonnet-4-6"
+      ],
+      "display_name": "claude-sonnet-4-6",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "deepseek-v4-flash": {
+      "aliases": [
+        "deepseek-v4-flash"
+      ],
+      "display_name": "deepseek-v4-flash",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "deepseek-v4-pro": {
+      "aliases": [
+        "deepseek-v4-pro"
+      ],
+      "display_name": "deepseek-v4-pro",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "glm-5.1": {
+      "aliases": [
+        "glm-5.1"
+      ],
+      "display_name": "glm-5.1",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-5.4-2026-03-05": {
+      "aliases": [
+        "gpt-5.4-2026-03-05"
+      ],
+      "display_name": "gpt-5.4-2026-03-05",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-5.4-mini-2026-03-17": {
+      "aliases": [
+        "gpt-5.4-mini-2026-03-17"
+      ],
+      "display_name": "gpt-5.4-mini-2026-03-17",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "gpt-5.5": {
+      "aliases": [
+        "gpt-5.5"
+      ],
+      "display_name": "gpt-5.5",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "kimi-k2.5": {
+      "aliases": [
+        "kimi-k2.5"
+      ],
+      "display_name": "kimi-k2.5",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "openrouter-owl-alpha": {
+      "aliases": [
+        "openrouter-owl-alpha"
+      ],
+      "display_name": "openrouter-owl-alpha",
+      "family": "clawbench",
+      "huggingface_id": null,
+      "param_count_b": null,
+      "size_tier": "frontier"
+    }
+  },
+  "notes": "ClawBench public leaderboard CSV.",
+  "purpose": "published_snapshot",
+  "schema_version": 1,
+  "scores": [
+    {
+      "harness": "hermes",
+      "metric_raw": "48.46",
+      "metric_value": 0.4846,
+      "model": "glm-5.1",
+      "n_tasks": 130,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "43.85",
+      "metric_value": 0.4385,
+      "model": "deepseek-v4-pro",
+      "n_tasks": 130,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "54.67",
+      "metric_value": 0.5467,
+      "model": "claude-opus-4-7",
+      "n_tasks": 75,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "48.15",
+      "metric_value": 0.4815,
+      "model": "gpt-5.5",
+      "n_tasks": 81,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "14.62",
+      "metric_value": 0.1462,
+      "model": "openrouter-owl-alpha",
+      "n_tasks": 130,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "3.08",
+      "metric_value": 0.0308,
+      "model": "deepseek-v4-flash",
+      "n_tasks": 130,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "61.44",
+      "metric_value": 0.6144,
+      "model": "claude-opus-4-6",
+      "n_tasks": 153,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "56.86",
+      "metric_value": 0.5686,
+      "model": "claude-sonnet-4-6",
+      "n_tasks": 153,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "30.07",
+      "metric_value": 0.3007,
+      "model": "claude-haiku-4-5-20251001",
+      "n_tasks": 153,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "25.49",
+      "metric_value": 0.2549,
+      "model": "gpt-5.4-2026-03-05",
+      "n_tasks": 153,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "24.84",
+      "metric_value": 0.2484,
+      "model": "gpt-5.4-mini-2026-03-17",
+      "n_tasks": 153,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    },
+    {
+      "harness": "hermes",
+      "metric_raw": "17.65",
+      "metric_value": 0.1765,
+      "model": "kimi-k2.5",
+      "n_tasks": 153,
+      "provenance": "clawbench_leaderboard_csv",
+      "source": "clawbench"
+    }
+  ],
+  "sources": {
+    "clawbench": {
+      "display_name": "ClawBench",
+      "hub_dataset": "NAIL-Group/ClawBench",
+      "license_note": "Apache-2.0",
+      "metric": "pass_rate",
+      "snapshot_date": "2026-12-03",
+      "url": "https://huggingface.co/datasets/NAIL-Group/ClawBench"
+    }
+  }
+}

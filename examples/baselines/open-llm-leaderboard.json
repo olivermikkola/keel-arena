@@ -1,0 +1,1540 @@
+{
+  "generated_at": "2026-12-03",
+  "models": {
+    "cognitivecomputations--dolphin-2.9.2-phi-3-medium": {
+      "aliases": [
+        "cognitivecomputations/dolphin-2.9.2-Phi-3-Medium",
+        "dolphin-2.9.2-Phi-3-Medium"
+      ],
+      "display_name": "dolphin-2.9.2-Phi-3-Medium",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "cognitivecomputations/dolphin-2.9.2-Phi-3-Medium",
+      "param_count_b": null,
+      "size_tier": "frontier"
+    },
+    "combinhorizon--zetasepic-abliteratedv2-qwen2.5-32b-inst-basemerge-ties": {
+      "aliases": [
+        "CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES",
+        "zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES"
+      ],
+      "display_name": "zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "CombinHorizon/zetasepic-abliteratedV2-Qwen2.5-32B-Inst-BaseMerge-TIES",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "cran-may--tempmotacilla-cinerea-0308": {
+      "aliases": [
+        "Cran-May/tempmotacilla-cinerea-0308",
+        "tempmotacilla-cinerea-0308"
+      ],
+      "display_name": "tempmotacilla-cinerea-0308",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Cran-May/tempmotacilla-cinerea-0308",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "darkc0de--buddyglass_v0.3_xortron7methedupswitchedup": {
+      "aliases": [
+        "darkc0de/BuddyGlass_v0.3_Xortron7MethedUpSwitchedUp",
+        "BuddyGlass_v0.3_Xortron7MethedUpSwitchedUp"
+      ],
+      "display_name": "BuddyGlass_v0.3_Xortron7MethedUpSwitchedUp",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "darkc0de/BuddyGlass_v0.3_Xortron7MethedUpSwitchedUp",
+      "param_count_b": 0.007,
+      "size_tier": "lt-3B"
+    },
+    "deepmount00--llama-3.1-8b-ita": {
+      "aliases": [
+        "DeepMount00/Llama-3.1-8b-Ita",
+        "Llama-3.1-8b-Ita"
+      ],
+      "display_name": "Llama-3.1-8b-Ita",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "DeepMount00/Llama-3.1-8b-Ita",
+      "param_count_b": 0.0,
+      "size_tier": "lt-3B"
+    },
+    "deepseek-ai--deepseek-r1-distill-qwen-14b": {
+      "aliases": [
+        "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+        "DeepSeek-R1-Distill-Qwen-14B"
+      ],
+      "display_name": "DeepSeek-R1-Distill-Qwen-14B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-14B",
+      "param_count_b": 14.77,
+      "size_tier": "8-32B"
+    },
+    "dfurman--calmerys-78b-orpo-v0.1": {
+      "aliases": [
+        "dfurman/CalmeRys-78B-Orpo-v0.1",
+        "CalmeRys-78B-Orpo-v0.1"
+      ],
+      "display_name": "CalmeRys-78B-Orpo-v0.1",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "dfurman/CalmeRys-78B-Orpo-v0.1",
+      "param_count_b": 77.965,
+      "size_tier": "70B-plus"
+    },
+    "ehristoforu--qwen2.5-test-32b-it": {
+      "aliases": [
+        "ehristoforu/qwen2.5-test-32b-it",
+        "qwen2.5-test-32b-it"
+      ],
+      "display_name": "qwen2.5-test-32b-it",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "ehristoforu/qwen2.5-test-32b-it",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "fingu-ai--romboultima-32b": {
+      "aliases": [
+        "FINGU-AI/RomboUltima-32B",
+        "RomboUltima-32B"
+      ],
+      "display_name": "RomboUltima-32B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "FINGU-AI/RomboUltima-32B",
+      "param_count_b": 17.645,
+      "size_tier": "8-32B"
+    },
+    "fluently-lm--fluentlylm-prinum": {
+      "aliases": [
+        "fluently-lm/FluentlyLM-Prinum",
+        "FluentlyLM-Prinum"
+      ],
+      "display_name": "FluentlyLM-Prinum",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "fluently-lm/FluentlyLM-Prinum",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "google--gemma-2-27b-it": {
+      "aliases": [
+        "google/gemma-2-27b-it",
+        "gemma-2-27b-it"
+      ],
+      "display_name": "gemma-2-27b-it",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "google/gemma-2-27b-it",
+      "param_count_b": 27.227,
+      "size_tier": "8-32B"
+    },
+    "google--gemma-2-2b-jpn-it": {
+      "aliases": [
+        "google/gemma-2-2b-jpn-it",
+        "gemma-2-2b-jpn-it"
+      ],
+      "display_name": "gemma-2-2b-jpn-it",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "google/gemma-2-2b-jpn-it",
+      "param_count_b": 2.614,
+      "size_tier": "lt-3B"
+    },
+    "gz987--qwen2.5-7b-cabs-v0.3": {
+      "aliases": [
+        "gz987/qwen2.5-7b-cabs-v0.3",
+        "qwen2.5-7b-cabs-v0.3"
+      ],
+      "display_name": "qwen2.5-7b-cabs-v0.3",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "gz987/qwen2.5-7b-cabs-v0.3",
+      "param_count_b": 7.616,
+      "size_tier": "3-8B"
+    },
+    "gz987--qwen2.5-7b-cabs-v0.4": {
+      "aliases": [
+        "gz987/qwen2.5-7b-cabs-v0.4",
+        "qwen2.5-7b-cabs-v0.4"
+      ],
+      "display_name": "qwen2.5-7b-cabs-v0.4",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "gz987/qwen2.5-7b-cabs-v0.4",
+      "param_count_b": 7.616,
+      "size_tier": "3-8B"
+    },
+    "huihui-ai--qwen2.5-72b-instruct-abliterated": {
+      "aliases": [
+        "huihui-ai/Qwen2.5-72B-Instruct-abliterated",
+        "Qwen2.5-72B-Instruct-abliterated"
+      ],
+      "display_name": "Qwen2.5-72B-Instruct-abliterated",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "huihui-ai/Qwen2.5-72B-Instruct-abliterated",
+      "param_count_b": 72.706,
+      "size_tier": "70B-plus"
+    },
+    "ibm-granite--granite-3.1-2b-instruct": {
+      "aliases": [
+        "ibm-granite/granite-3.1-2b-instruct",
+        "granite-3.1-2b-instruct"
+      ],
+      "display_name": "granite-3.1-2b-instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "ibm-granite/granite-3.1-2b-instruct",
+      "param_count_b": 2.534,
+      "size_tier": "lt-3B"
+    },
+    "ifaz--llama32_3b_en_emo_1000_stp": {
+      "aliases": [
+        "iFaz/llama32_3B_en_emo_1000_stp",
+        "llama32_3B_en_emo_1000_stp"
+      ],
+      "display_name": "llama32_3B_en_emo_1000_stp",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "iFaz/llama32_3B_en_emo_1000_stp",
+      "param_count_b": 1.848,
+      "size_tier": "lt-3B"
+    },
+    "ifaz--llama32_3b_en_emo_2000_stp": {
+      "aliases": [
+        "iFaz/llama32_3B_en_emo_2000_stp",
+        "llama32_3B_en_emo_2000_stp"
+      ],
+      "display_name": "llama32_3B_en_emo_2000_stp",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "iFaz/llama32_3B_en_emo_2000_stp",
+      "param_count_b": 1.848,
+      "size_tier": "lt-3B"
+    },
+    "ifaz--llama32_3b_en_emo_300_stp": {
+      "aliases": [
+        "iFaz/llama32_3B_en_emo_300_stp",
+        "llama32_3B_en_emo_300_stp"
+      ],
+      "display_name": "llama32_3B_en_emo_300_stp",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "iFaz/llama32_3B_en_emo_300_stp",
+      "param_count_b": 1.848,
+      "size_tier": "lt-3B"
+    },
+    "ifaz--llama32_3b_en_emo_5000_stp": {
+      "aliases": [
+        "iFaz/llama32_3B_en_emo_5000_stp",
+        "llama32_3B_en_emo_5000_stp"
+      ],
+      "display_name": "llama32_3B_en_emo_5000_stp",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "iFaz/llama32_3B_en_emo_5000_stp",
+      "param_count_b": 1.848,
+      "size_tier": "lt-3B"
+    },
+    "jungzoona--t3q-qwen2.5-14b-instruct-1m-e3": {
+      "aliases": [
+        "JungZoona/T3Q-Qwen2.5-14B-Instruct-1M-e3",
+        "T3Q-Qwen2.5-14B-Instruct-1M-e3"
+      ],
+      "display_name": "T3Q-Qwen2.5-14B-Instruct-1M-e3",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "JungZoona/T3Q-Qwen2.5-14B-Instruct-1M-e3",
+      "param_count_b": 0.0,
+      "size_tier": "lt-3B"
+    },
+    "jungzoona--t3q-qwen2.5-14b-v1.0-e3": {
+      "aliases": [
+        "JungZoona/T3Q-qwen2.5-14b-v1.0-e3",
+        "T3Q-qwen2.5-14b-v1.0-e3"
+      ],
+      "display_name": "T3Q-qwen2.5-14b-v1.0-e3",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "JungZoona/T3Q-qwen2.5-14b-v1.0-e3",
+      "param_count_b": 14.77,
+      "size_tier": "8-32B"
+    },
+    "lgai-exaone--exaone-3.5-2.4b-instruct": {
+      "aliases": [
+        "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct",
+        "EXAONE-3.5-2.4B-Instruct"
+      ],
+      "display_name": "EXAONE-3.5-2.4B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct",
+      "param_count_b": 2.405,
+      "size_tier": "lt-3B"
+    },
+    "lunzima--nqlsg-qwen2.5-14b-megafusion-v8.7": {
+      "aliases": [
+        "Lunzima/NQLSG-Qwen2.5-14B-MegaFusion-v8.7",
+        "NQLSG-Qwen2.5-14B-MegaFusion-v8.7"
+      ],
+      "display_name": "NQLSG-Qwen2.5-14B-MegaFusion-v8.7",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Lunzima/NQLSG-Qwen2.5-14B-MegaFusion-v8.7",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "lunzima--nqlsg-qwen2.5-14b-megafusion-v9.1": {
+      "aliases": [
+        "Lunzima/NQLSG-Qwen2.5-14B-MegaFusion-v9.1",
+        "NQLSG-Qwen2.5-14B-MegaFusion-v9.1"
+      ],
+      "display_name": "NQLSG-Qwen2.5-14B-MegaFusion-v9.1",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Lunzima/NQLSG-Qwen2.5-14B-MegaFusion-v9.1",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "lunzima--nqlsg-qwen2.5-14b-megafusion-v9.2": {
+      "aliases": [
+        "Lunzima/NQLSG-Qwen2.5-14B-MegaFusion-v9.2",
+        "NQLSG-Qwen2.5-14B-MegaFusion-v9.2"
+      ],
+      "display_name": "NQLSG-Qwen2.5-14B-MegaFusion-v9.2",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Lunzima/NQLSG-Qwen2.5-14B-MegaFusion-v9.2",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "maldv--awqward2.5-32b-instruct": {
+      "aliases": [
+        "maldv/Awqward2.5-32B-Instruct",
+        "Awqward2.5-32B-Instruct"
+      ],
+      "display_name": "Awqward2.5-32B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "maldv/Awqward2.5-32B-Instruct",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "maldv--qwentile2.5-32b-instruct": {
+      "aliases": [
+        "maldv/Qwentile2.5-32B-Instruct",
+        "Qwentile2.5-32B-Instruct"
+      ],
+      "display_name": "Qwentile2.5-32B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "maldv/Qwentile2.5-32B-Instruct",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "marcuscedricridia--cursa-o1-7b": {
+      "aliases": [
+        "marcuscedricridia/cursa-o1-7b",
+        "cursa-o1-7b"
+      ],
+      "display_name": "cursa-o1-7b",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "marcuscedricridia/cursa-o1-7b",
+      "param_count_b": 7.613,
+      "size_tier": "3-8B"
+    },
+    "marcuscedricridia--cursa-o1-7b-v1.2-normalize-false": {
+      "aliases": [
+        "marcuscedricridia/cursa-o1-7b-v1.2-normalize-false",
+        "cursa-o1-7b-v1.2-normalize-false"
+      ],
+      "display_name": "cursa-o1-7b-v1.2-normalize-false",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "marcuscedricridia/cursa-o1-7b-v1.2-normalize-false",
+      "param_count_b": 7.613,
+      "size_tier": "3-8B"
+    },
+    "marcuscedricridia--pre-cursa-o1-v1.2": {
+      "aliases": [
+        "marcuscedricridia/pre-cursa-o1-v1.2",
+        "pre-cursa-o1-v1.2"
+      ],
+      "display_name": "pre-cursa-o1-v1.2",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "marcuscedricridia/pre-cursa-o1-v1.2",
+      "param_count_b": 7.613,
+      "size_tier": "3-8B"
+    },
+    "marcuscedricridia--pre-cursa-o1-v1.3": {
+      "aliases": [
+        "marcuscedricridia/pre-cursa-o1-v1.3",
+        "pre-cursa-o1-v1.3"
+      ],
+      "display_name": "pre-cursa-o1-v1.3",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "marcuscedricridia/pre-cursa-o1-v1.3",
+      "param_count_b": 7.613,
+      "size_tier": "3-8B"
+    },
+    "marcuscedricridia--pre-cursa-o1-v1.6": {
+      "aliases": [
+        "marcuscedricridia/pre-cursa-o1-v1.6",
+        "pre-cursa-o1-v1.6"
+      ],
+      "display_name": "pre-cursa-o1-v1.6",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "marcuscedricridia/pre-cursa-o1-v1.6",
+      "param_count_b": 7.613,
+      "size_tier": "3-8B"
+    },
+    "marcuscedricridia--sbr-o1-7b": {
+      "aliases": [
+        "marcuscedricridia/sbr-o1-7b",
+        "sbr-o1-7b"
+      ],
+      "display_name": "sbr-o1-7b",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "marcuscedricridia/sbr-o1-7b",
+      "param_count_b": 7.613,
+      "size_tier": "3-8B"
+    },
+    "maziyarpanahi--calme-2.1-qwen2.5-72b": {
+      "aliases": [
+        "MaziyarPanahi/calme-2.1-qwen2.5-72b",
+        "calme-2.1-qwen2.5-72b"
+      ],
+      "display_name": "calme-2.1-qwen2.5-72b",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "MaziyarPanahi/calme-2.1-qwen2.5-72b",
+      "param_count_b": 72.7,
+      "size_tier": "70B-plus"
+    },
+    "maziyarpanahi--calme-2.2-qwen2.5-72b": {
+      "aliases": [
+        "MaziyarPanahi/calme-2.2-qwen2.5-72b",
+        "calme-2.2-qwen2.5-72b"
+      ],
+      "display_name": "calme-2.2-qwen2.5-72b",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "MaziyarPanahi/calme-2.2-qwen2.5-72b",
+      "param_count_b": 72.7,
+      "size_tier": "70B-plus"
+    },
+    "maziyarpanahi--calme-2.4-rys-78b": {
+      "aliases": [
+        "MaziyarPanahi/calme-2.4-rys-78b",
+        "calme-2.4-rys-78b"
+      ],
+      "display_name": "calme-2.4-rys-78b",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "MaziyarPanahi/calme-2.4-rys-78b",
+      "param_count_b": 77.965,
+      "size_tier": "70B-plus"
+    },
+    "maziyarpanahi--calme-3.1-instruct-78b": {
+      "aliases": [
+        "MaziyarPanahi/calme-3.1-instruct-78b",
+        "calme-3.1-instruct-78b"
+      ],
+      "display_name": "calme-3.1-instruct-78b",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "MaziyarPanahi/calme-3.1-instruct-78b",
+      "param_count_b": 77.965,
+      "size_tier": "70B-plus"
+    },
+    "maziyarpanahi--calme-3.2-instruct-78b": {
+      "aliases": [
+        "MaziyarPanahi/calme-3.2-instruct-78b",
+        "calme-3.2-instruct-78b"
+      ],
+      "display_name": "calme-3.2-instruct-78b",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "MaziyarPanahi/calme-3.2-instruct-78b",
+      "param_count_b": 77.965,
+      "size_tier": "70B-plus"
+    },
+    "meta-llama--llama-3.1-70b-instruct": {
+      "aliases": [
+        "meta-llama/Llama-3.1-70B-Instruct",
+        "Llama-3.1-70B-Instruct"
+      ],
+      "display_name": "Llama-3.1-70B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "meta-llama/Llama-3.1-70B-Instruct",
+      "param_count_b": 70.554,
+      "size_tier": "70B-plus"
+    },
+    "meta-llama--llama-3.3-70b-instruct": {
+      "aliases": [
+        "meta-llama/Llama-3.3-70B-Instruct",
+        "Llama-3.3-70B-Instruct"
+      ],
+      "display_name": "Llama-3.3-70B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "meta-llama/Llama-3.3-70B-Instruct",
+      "param_count_b": 70.554,
+      "size_tier": "70B-plus"
+    },
+    "microsoft--phi-3-small-8k-instruct": {
+      "aliases": [
+        "microsoft/Phi-3-small-8k-instruct",
+        "Phi-3-small-8k-instruct"
+      ],
+      "display_name": "Phi-3-small-8k-instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "microsoft/Phi-3-small-8k-instruct",
+      "param_count_b": 7.392,
+      "size_tier": "3-8B"
+    },
+    "microsoft--phi-3.5-moe-instruct": {
+      "aliases": [
+        "microsoft/Phi-3.5-MoE-instruct",
+        "Phi-3.5-MoE-instruct"
+      ],
+      "display_name": "Phi-3.5-MoE-instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "microsoft/Phi-3.5-MoE-instruct",
+      "param_count_b": 42.0,
+      "size_tier": "32-70B"
+    },
+    "mistralai--mistral-large-instruct-2411": {
+      "aliases": [
+        "mistralai/Mistral-Large-Instruct-2411",
+        "Mistral-Large-Instruct-2411"
+      ],
+      "display_name": "Mistral-Large-Instruct-2411",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "mistralai/Mistral-Large-Instruct-2411",
+      "param_count_b": 122.61,
+      "size_tier": "70B-plus"
+    },
+    "newsbang--homer-v1.0-qwen2.5-72b": {
+      "aliases": [
+        "newsbang/Homer-v1.0-Qwen2.5-72B",
+        "Homer-v1.0-Qwen2.5-72B"
+      ],
+      "display_name": "Homer-v1.0-Qwen2.5-72B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "newsbang/Homer-v1.0-Qwen2.5-72B",
+      "param_count_b": 72.706,
+      "size_tier": "70B-plus"
+    },
+    "nvidia--aceinstruct-1.5b": {
+      "aliases": [
+        "nvidia/AceInstruct-1.5B",
+        "AceInstruct-1.5B"
+      ],
+      "display_name": "AceInstruct-1.5B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "nvidia/AceInstruct-1.5B",
+      "param_count_b": 1.777,
+      "size_tier": "lt-3B"
+    },
+    "nvidia--aceinstruct-7b": {
+      "aliases": [
+        "nvidia/AceInstruct-7B",
+        "AceInstruct-7B"
+      ],
+      "display_name": "AceInstruct-7B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "nvidia/AceInstruct-7B",
+      "param_count_b": 7.616,
+      "size_tier": "3-8B"
+    },
+    "nvidia--acemath-1.5b-instruct": {
+      "aliases": [
+        "nvidia/AceMath-1.5B-Instruct",
+        "AceMath-1.5B-Instruct"
+      ],
+      "display_name": "AceMath-1.5B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "nvidia/AceMath-1.5B-Instruct",
+      "param_count_b": 1.777,
+      "size_tier": "lt-3B"
+    },
+    "prithivmlmods--galactic-qwen-14b-exp2": {
+      "aliases": [
+        "prithivMLmods/Galactic-Qwen-14B-Exp2",
+        "Galactic-Qwen-14B-Exp2"
+      ],
+      "display_name": "Galactic-Qwen-14B-Exp2",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "prithivMLmods/Galactic-Qwen-14B-Exp2",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "qingy2024--benchmaxx-llama-3.2-1b-instruct": {
+      "aliases": [
+        "qingy2024/Benchmaxx-Llama-3.2-1B-Instruct",
+        "Benchmaxx-Llama-3.2-1B-Instruct"
+      ],
+      "display_name": "Benchmaxx-Llama-3.2-1B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "qingy2024/Benchmaxx-Llama-3.2-1B-Instruct",
+      "param_count_b": 1.236,
+      "size_tier": "lt-3B"
+    },
+    "quazim0t0--odb-14b-sce": {
+      "aliases": [
+        "Quazim0t0/ODB-14B-sce",
+        "ODB-14B-sce"
+      ],
+      "display_name": "ODB-14B-sce",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Quazim0t0/ODB-14B-sce",
+      "param_count_b": 0.0,
+      "size_tier": "lt-3B"
+    },
+    "qwen--qwen2-72b-instruct": {
+      "aliases": [
+        "Qwen/Qwen2-72B-Instruct",
+        "Qwen2-72B-Instruct"
+      ],
+      "display_name": "Qwen2-72B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2-72B-Instruct",
+      "param_count_b": 72.706,
+      "size_tier": "70B-plus"
+    },
+    "qwen--qwen2.5-1.5b-instruct": {
+      "aliases": [
+        "Qwen/Qwen2.5-1.5B-Instruct",
+        "Qwen2.5-1.5B-Instruct"
+      ],
+      "display_name": "Qwen2.5-1.5B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "param_count_b": 1.5,
+      "size_tier": "lt-3B"
+    },
+    "qwen--qwen2.5-14b-instruct": {
+      "aliases": [
+        "Qwen/Qwen2.5-14B-Instruct",
+        "Qwen2.5-14B-Instruct"
+      ],
+      "display_name": "Qwen2.5-14B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-14B-Instruct",
+      "param_count_b": 14.77,
+      "size_tier": "8-32B"
+    },
+    "qwen--qwen2.5-14b-instruct-1m": {
+      "aliases": [
+        "Qwen/Qwen2.5-14B-Instruct-1M",
+        "Qwen2.5-14B-Instruct-1M"
+      ],
+      "display_name": "Qwen2.5-14B-Instruct-1M",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-14B-Instruct-1M",
+      "param_count_b": 14.77,
+      "size_tier": "8-32B"
+    },
+    "qwen--qwen2.5-32b": {
+      "aliases": [
+        "Qwen/Qwen2.5-32B",
+        "Qwen2.5-32B"
+      ],
+      "display_name": "Qwen2.5-32B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-32B",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "qwen--qwen2.5-32b-instruct": {
+      "aliases": [
+        "Qwen/Qwen2.5-32B-Instruct",
+        "Qwen2.5-32B-Instruct"
+      ],
+      "display_name": "Qwen2.5-32B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-32B-Instruct",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "qwen--qwen2.5-72b-instruct": {
+      "aliases": [
+        "Qwen/Qwen2.5-72B-Instruct",
+        "Qwen2.5-72B-Instruct"
+      ],
+      "display_name": "Qwen2.5-72B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-72B-Instruct",
+      "param_count_b": 72.706,
+      "size_tier": "70B-plus"
+    },
+    "qwen--qwen2.5-7b-instruct": {
+      "aliases": [
+        "Qwen/Qwen2.5-7B-Instruct",
+        "Qwen2.5-7B-Instruct"
+      ],
+      "display_name": "Qwen2.5-7B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-7B-Instruct",
+      "param_count_b": 7.616,
+      "size_tier": "3-8B"
+    },
+    "qwen--qwen2.5-7b-instruct-1m": {
+      "aliases": [
+        "Qwen/Qwen2.5-7B-Instruct-1M",
+        "Qwen2.5-7B-Instruct-1M"
+      ],
+      "display_name": "Qwen2.5-7B-Instruct-1M",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-7B-Instruct-1M",
+      "param_count_b": 7.616,
+      "size_tier": "3-8B"
+    },
+    "qwen--qwen2.5-coder-32b-instruct": {
+      "aliases": [
+        "Qwen/Qwen2.5-Coder-32B-Instruct",
+        "Qwen2.5-Coder-32B-Instruct"
+      ],
+      "display_name": "Qwen2.5-Coder-32B-Instruct",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/Qwen2.5-Coder-32B-Instruct",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "qwen--qwq-32b-preview": {
+      "aliases": [
+        "Qwen/QwQ-32B-Preview",
+        "QwQ-32B-Preview"
+      ],
+      "display_name": "QwQ-32B-Preview",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Qwen/QwQ-32B-Preview",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "raphgg--test-2.5-72b": {
+      "aliases": [
+        "raphgg/test-2.5-72B",
+        "test-2.5-72B"
+      ],
+      "display_name": "test-2.5-72B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "raphgg/test-2.5-72B",
+      "param_count_b": 72.706,
+      "size_tier": "70B-plus"
+    },
+    "rombodawg--rombos-llm-v2.5-qwen-32b": {
+      "aliases": [
+        "rombodawg/Rombos-LLM-V2.5-Qwen-32b",
+        "Rombos-LLM-V2.5-Qwen-32b"
+      ],
+      "display_name": "Rombos-LLM-V2.5-Qwen-32b",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "rombodawg/Rombos-LLM-V2.5-Qwen-32b",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "rubenroy--gilgamesh-72b": {
+      "aliases": [
+        "rubenroy/Gilgamesh-72B",
+        "Gilgamesh-72B"
+      ],
+      "display_name": "Gilgamesh-72B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "rubenroy/Gilgamesh-72B",
+      "param_count_b": 72.706,
+      "size_tier": "70B-plus"
+    },
+    "sakalti--ultiima-72b": {
+      "aliases": [
+        "Sakalti/ultiima-72B",
+        "ultiima-72B"
+      ],
+      "display_name": "ultiima-72B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Sakalti/ultiima-72B",
+      "param_count_b": 72.706,
+      "size_tier": "70B-plus"
+    },
+    "saxo--linkbricks-horizon-ai-avengers-v1-32b": {
+      "aliases": [
+        "Saxo/Linkbricks-Horizon-AI-Avengers-V1-32B",
+        "Linkbricks-Horizon-AI-Avengers-V1-32B"
+      ],
+      "display_name": "Linkbricks-Horizon-AI-Avengers-V1-32B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Saxo/Linkbricks-Horizon-AI-Avengers-V1-32B",
+      "param_count_b": 32.76,
+      "size_tier": "32-70B"
+    },
+    "saxo--linkbricks-horizon-ai-avengers-v3-32b": {
+      "aliases": [
+        "Saxo/Linkbricks-Horizon-AI-Avengers-V3-32B",
+        "Linkbricks-Horizon-AI-Avengers-V3-32B"
+      ],
+      "display_name": "Linkbricks-Horizon-AI-Avengers-V3-32B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Saxo/Linkbricks-Horizon-AI-Avengers-V3-32B",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "saxo--linkbricks-horizon-ai-avengers-v6-32b": {
+      "aliases": [
+        "Saxo/Linkbricks-Horizon-AI-Avengers-V6-32B",
+        "Linkbricks-Horizon-AI-Avengers-V6-32B"
+      ],
+      "display_name": "Linkbricks-Horizon-AI-Avengers-V6-32B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Saxo/Linkbricks-Horizon-AI-Avengers-V6-32B",
+      "param_count_b": 32.76,
+      "size_tier": "32-70B"
+    },
+    "suayptalha--clarus-7b-v0.1": {
+      "aliases": [
+        "suayptalha/Clarus-7B-v0.1",
+        "Clarus-7B-v0.1"
+      ],
+      "display_name": "Clarus-7B-v0.1",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "suayptalha/Clarus-7B-v0.1",
+      "param_count_b": 7.616,
+      "size_tier": "3-8B"
+    },
+    "suayptalha--clarus-7b-v0.2": {
+      "aliases": [
+        "suayptalha/Clarus-7B-v0.2",
+        "Clarus-7B-v0.2"
+      ],
+      "display_name": "Clarus-7B-v0.2",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "suayptalha/Clarus-7B-v0.2",
+      "param_count_b": 7.613,
+      "size_tier": "3-8B"
+    },
+    "suayptalha--clarus-7b-v0.3": {
+      "aliases": [
+        "suayptalha/Clarus-7B-v0.3",
+        "Clarus-7B-v0.3"
+      ],
+      "display_name": "Clarus-7B-v0.3",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "suayptalha/Clarus-7B-v0.3",
+      "param_count_b": 7.616,
+      "size_tier": "3-8B"
+    },
+    "suayptalha--lamarckvergence-14b": {
+      "aliases": [
+        "suayptalha/Lamarckvergence-14B",
+        "Lamarckvergence-14B"
+      ],
+      "display_name": "Lamarckvergence-14B",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "suayptalha/Lamarckvergence-14B",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "suayptalha--lix-14b-v0.1": {
+      "aliases": [
+        "suayptalha/Lix-14B-v0.1",
+        "Lix-14B-v0.1"
+      ],
+      "display_name": "Lix-14B-v0.1",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "suayptalha/Lix-14B-v0.1",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "tanliboy--lambda-qwen2.5-32b-dpo-test": {
+      "aliases": [
+        "tanliboy/lambda-qwen2.5-32b-dpo-test",
+        "lambda-qwen2.5-32b-dpo-test"
+      ],
+      "display_name": "lambda-qwen2.5-32b-dpo-test",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "tanliboy/lambda-qwen2.5-32b-dpo-test",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    },
+    "tensopolis--lamarckvergence-14b-tensopolis-v1": {
+      "aliases": [
+        "tensopolis/lamarckvergence-14b-tensopolis-v1",
+        "lamarckvergence-14b-tensopolis-v1"
+      ],
+      "display_name": "lamarckvergence-14b-tensopolis-v1",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "tensopolis/lamarckvergence-14b-tensopolis-v1",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "wanlige--li-14b-v0.4": {
+      "aliases": [
+        "wanlige/li-14b-v0.4",
+        "li-14b-v0.4"
+      ],
+      "display_name": "li-14b-v0.4",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "wanlige/li-14b-v0.4",
+      "param_count_b": 14.77,
+      "size_tier": "8-32B"
+    },
+    "xiaojian9992024--qwen2.5-dyanka-7b-preview": {
+      "aliases": [
+        "Xiaojian9992024/Qwen2.5-Dyanka-7B-Preview",
+        "Qwen2.5-Dyanka-7B-Preview"
+      ],
+      "display_name": "Qwen2.5-Dyanka-7B-Preview",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "Xiaojian9992024/Qwen2.5-Dyanka-7B-Preview",
+      "param_count_b": 7.616,
+      "size_tier": "3-8B"
+    },
+    "yoyo-ai--zyh-llm-qwen2.5-14b-v4": {
+      "aliases": [
+        "YOYO-AI/ZYH-LLM-Qwen2.5-14B-V4",
+        "ZYH-LLM-Qwen2.5-14B-V4"
+      ],
+      "display_name": "ZYH-LLM-Qwen2.5-14B-V4",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "YOYO-AI/ZYH-LLM-Qwen2.5-14B-V4",
+      "param_count_b": 14.766,
+      "size_tier": "8-32B"
+    },
+    "zetasepic--qwen2.5-32b-instruct-abliterated-v2": {
+      "aliases": [
+        "zetasepic/Qwen2.5-32B-Instruct-abliterated-v2",
+        "Qwen2.5-32B-Instruct-abliterated-v2"
+      ],
+      "display_name": "Qwen2.5-32B-Instruct-abliterated-v2",
+      "family": "open-llm-leaderboard",
+      "huggingface_id": "zetasepic/Qwen2.5-32B-Instruct-abliterated-v2",
+      "param_count_b": 32.764,
+      "size_tier": "32-70B"
+    }
+  },
+  "notes": "Size-stratified Open LLM Leaderboard subset.",
+  "purpose": "published_snapshot",
+  "schema_version": 1,
+  "scores": [
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "52.08138397879168",
+      "metric_value": 0.520814,
+      "model": "maziyarpanahi--calme-3.2-instruct-78b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "51.28748997363473",
+      "metric_value": 0.512875,
+      "model": "maziyarpanahi--calme-3.1-instruct-78b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "51.23132307602696",
+      "metric_value": 0.512313,
+      "model": "dfurman--calmerys-78b-orpo-v0.1",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "50.76504719022304",
+      "metric_value": 0.50765,
+      "model": "maziyarpanahi--calme-2.4-rys-78b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "48.10647092442315",
+      "metric_value": 0.481065,
+      "model": "huihui-ai--qwen2.5-72b-instruct-abliterated",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.98045991216864",
+      "metric_value": 0.479805,
+      "model": "qwen--qwen2.5-72b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.85672202584548",
+      "metric_value": 0.478567,
+      "model": "maziyarpanahi--calme-2.1-qwen2.5-72b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.464376408361055",
+      "metric_value": 0.474644,
+      "model": "newsbang--homer-v1.0-qwen2.5-72b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.36835680458376",
+      "metric_value": 0.473684,
+      "model": "ehristoforu--qwen2.5-test-32b-it",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.33695645964031",
+      "metric_value": 0.47337,
+      "model": "saxo--linkbricks-horizon-ai-avengers-v1-32b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.22457675508573",
+      "metric_value": 0.472246,
+      "model": "maziyarpanahi--calme-2.2-qwen2.5-72b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.21693789116021",
+      "metric_value": 0.472169,
+      "model": "fluently-lm--fluentlylm-prinum",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.091544713804204",
+      "metric_value": 0.470915,
+      "model": "jungzoona--t3q-qwen2.5-14b-instruct-1m-e3",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "47.091544713804204",
+      "metric_value": 0.470915,
+      "model": "jungzoona--t3q-qwen2.5-14b-v1.0-e3",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.88867299768722",
+      "metric_value": 0.468887,
+      "model": "zetasepic--qwen2.5-32b-instruct-abliterated-v2",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.793671661266096",
+      "metric_value": 0.467937,
+      "model": "rubenroy--gilgamesh-72b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.76723892225559",
+      "metric_value": 0.467672,
+      "model": "sakalti--ultiima-72b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.76362120574333",
+      "metric_value": 0.467636,
+      "model": "combinhorizon--zetasepic-abliteratedv2-qwen2.5-32b-inst-basemerge-ties",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.74902268350894",
+      "metric_value": 0.46749,
+      "model": "maldv--awqward2.5-32b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.73987796559809",
+      "metric_value": 0.467399,
+      "model": "raphgg--test-2.5-72b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.59714569921449",
+      "metric_value": 0.465971,
+      "model": "qwen--qwen2.5-32b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.524214355965",
+      "metric_value": 0.465242,
+      "model": "mistralai--mistral-large-instruct-2411",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.36626657304592",
+      "metric_value": 0.463663,
+      "model": "saxo--linkbricks-horizon-ai-avengers-v3-32b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "46.23110024344452",
+      "metric_value": 0.462311,
+      "model": "saxo--linkbricks-horizon-ai-avengers-v6-32b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "45.924592588188716",
+      "metric_value": 0.459246,
+      "model": "tanliboy--lambda-qwen2.5-32b-dpo-test",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "45.9002633632381",
+      "metric_value": 0.459003,
+      "model": "maldv--qwentile2.5-32b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "45.83301184834238",
+      "metric_value": 0.45833,
+      "model": "rombodawg--rombos-llm-v2.5-qwen-32b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "44.84747145129876",
+      "metric_value": 0.448475,
+      "model": "meta-llama--llama-3.3-70b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "44.731545333278405",
+      "metric_value": 0.447315,
+      "model": "fingu-ai--romboultima-32b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.65996249118637",
+      "metric_value": 0.4366,
+      "model": "wanlige--li-14b-v0.4",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.6405549503723",
+      "metric_value": 0.436406,
+      "model": "cran-may--tempmotacilla-cinerea-0308",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.59406246367795",
+      "metric_value": 0.435941,
+      "model": "qwen--qwen2-72b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.56371836153858",
+      "metric_value": 0.435637,
+      "model": "prithivmlmods--galactic-qwen-14b-exp2",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.409948245645786",
+      "metric_value": 0.434099,
+      "model": "meta-llama--llama-3.1-70b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.320333136542786",
+      "metric_value": 0.433203,
+      "model": "suayptalha--lamarckvergence-14b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.31763225045196",
+      "metric_value": 0.433176,
+      "model": "suayptalha--lix-14b-v0.1",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.309072158690384",
+      "metric_value": 0.433091,
+      "model": "lunzima--nqlsg-qwen2.5-14b-megafusion-v9.1",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.22504860283835",
+      "metric_value": 0.43225,
+      "model": "lunzima--nqlsg-qwen2.5-14b-megafusion-v9.2",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.137421470516735",
+      "metric_value": 0.431374,
+      "model": "yoyo-ai--zyh-llm-qwen2.5-14b-v4",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "43.093410973736184",
+      "metric_value": 0.430934,
+      "model": "lunzima--nqlsg-qwen2.5-14b-megafusion-v8.7",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "42.91732437905944",
+      "metric_value": 0.429173,
+      "model": "tensopolis--lamarckvergence-14b-tensopolis-v1",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "41.559026792386994",
+      "metric_value": 0.41559,
+      "model": "qwen--qwen2.5-14b-instruct-1m",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "41.30945747711163",
+      "metric_value": 0.413095,
+      "model": "qwen--qwen2.5-14b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "39.885471774422804",
+      "metric_value": 0.398855,
+      "model": "qwen--qwen2.5-coder-32b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "38.22146462032291",
+      "metric_value": 0.382215,
+      "model": "deepseek-ai--deepseek-r1-distill-qwen-14b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "38.00796730514634",
+      "metric_value": 0.38008,
+      "model": "qwen--qwen2.5-32b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "37.29594433542609",
+      "metric_value": 0.372959,
+      "model": "xiaojian9992024--qwen2.5-dyanka-7b-preview",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.93504663341147",
+      "metric_value": 0.36935,
+      "model": "gz987--qwen2.5-7b-cabs-v0.3",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.886278898117105",
+      "metric_value": 0.368863,
+      "model": "marcuscedricridia--pre-cursa-o1-v1.2",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.88194596713293",
+      "metric_value": 0.368819,
+      "model": "gz987--qwen2.5-7b-cabs-v0.4",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.8789647220093",
+      "metric_value": 0.36879,
+      "model": "microsoft--phi-3.5-moe-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.860642918566676",
+      "metric_value": 0.368606,
+      "model": "suayptalha--clarus-7b-v0.2",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.79978502425582",
+      "metric_value": 0.367998,
+      "model": "marcuscedricridia--cursa-o1-7b-v1.2-normalize-false",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.795179506465466",
+      "metric_value": 0.367952,
+      "model": "marcuscedricridia--pre-cursa-o1-v1.6",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.776154141235224",
+      "metric_value": 0.367762,
+      "model": "suayptalha--clarus-7b-v0.3",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.71219961022997",
+      "metric_value": 0.367122,
+      "model": "marcuscedricridia--pre-cursa-o1-v1.3",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.70965718904586",
+      "metric_value": 0.367097,
+      "model": "marcuscedricridia--cursa-o1-7b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.705259716178944",
+      "metric_value": 0.367053,
+      "model": "suayptalha--clarus-7b-v0.1",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.69314046938948",
+      "metric_value": 0.366931,
+      "model": "marcuscedricridia--sbr-o1-7b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "36.17428251510342",
+      "metric_value": 0.361743,
+      "model": "google--gemma-2-27b-it",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "35.200108659947965",
+      "metric_value": 0.352001,
+      "model": "qwen--qwen2.5-7b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "34.11985336826446",
+      "metric_value": 0.341199,
+      "model": "qwen--qwq-32b-preview",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "33.05654347527337",
+      "metric_value": 0.330565,
+      "model": "nvidia--aceinstruct-7b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "32.76394723937119",
+      "metric_value": 0.327639,
+      "model": "qwen--qwen2.5-7b-instruct-1m",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "32.34201367038736",
+      "metric_value": 0.32342,
+      "model": "microsoft--phi-3-small-8k-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "28.614516488633864",
+      "metric_value": 0.286145,
+      "model": "cognitivecomputations--dolphin-2.9.2-phi-3-medium",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "27.143883211239544",
+      "metric_value": 0.271439,
+      "model": "lgai-exaone--exaone-3.5-2.4b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "26.92045655620284",
+      "metric_value": 0.269205,
+      "model": "quazim0t0--odb-14b-sce",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "26.26573192518462",
+      "metric_value": 0.262657,
+      "model": "deepmount00--llama-3.1-8b-ita",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "25.69666706814397",
+      "metric_value": 0.256967,
+      "model": "qingy2024--benchmaxx-llama-3.2-1b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "23.911624360048616",
+      "metric_value": 0.239116,
+      "model": "ifaz--llama32_3b_en_emo_2000_stp",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "23.75197000352155",
+      "metric_value": 0.23752,
+      "model": "ifaz--llama32_3b_en_emo_300_stp",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "23.648597853327",
+      "metric_value": 0.236486,
+      "model": "ifaz--llama32_3b_en_emo_1000_stp",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "23.22281886664426",
+      "metric_value": 0.232228,
+      "model": "ifaz--llama32_3b_en_emo_5000_stp",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "22.32825544058106",
+      "metric_value": 0.223283,
+      "model": "darkc0de--buddyglass_v0.3_xortron7methedupswitchedup",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "21.712212822028288",
+      "metric_value": 0.217122,
+      "model": "ibm-granite--granite-3.1-2b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "20.18985986442293",
+      "metric_value": 0.201899,
+      "model": "nvidia--acemath-1.5b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "18.430509141644382",
+      "metric_value": 0.184305,
+      "model": "qwen--qwen2.5-1.5b-instruct",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "18.11586485792988",
+      "metric_value": 0.181159,
+      "model": "nvidia--aceinstruct-1.5b",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    },
+    {
+      "harness": "open-llm-leaderboard",
+      "metric_raw": "17.11540570593849",
+      "metric_value": 0.171154,
+      "model": "google--gemma-2-2b-jpn-it",
+      "provenance": "open_llm_leaderboard_contents_parquet",
+      "source": "open-llm-leaderboard"
+    }
+  ],
+  "sources": {
+    "open-llm-leaderboard": {
+      "display_name": "Open LLM Leaderboard Average",
+      "hub_dataset": "open-llm-leaderboard/contents",
+      "license_note": "OLL contents subset",
+      "metric": "average",
+      "snapshot_date": "2026-12-03",
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard/contents"
+    }
+  }
+}

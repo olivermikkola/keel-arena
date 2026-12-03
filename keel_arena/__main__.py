@@ -156,7 +156,10 @@ def main(argv=None):
         parser.error("predict requires --model (or a model id as the result positional)")
     if args.command == "fetch-baselines":
         if not args.source:
-            parser.error("fetch-baselines requires --source (currently: clawbench)")
+            parser.error(
+                "fetch-baselines requires --source "
+                "(aa-embed, clawbench, bigcodebench, open-llm-leaderboard, all)"
+            )
         if not args.out:
             parser.error("fetch-baselines requires --out")
     if args.command == "report" and args.baselines and args.format in ("svg", "html"):
