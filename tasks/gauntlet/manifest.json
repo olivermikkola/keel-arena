@@ -73,7 +73,7 @@
         "environment/workspace/cli.py": "185abbb8edf5d2fb7cc22be6cf1824e82b2f1394f2525a9154059b5906a9f3ef",
         "environment/workspace/formatter.py": "a202fbf3f075cfae47f89a93bf9654c45a9efe27ffc92036de8647b74a30df27",
         "environment/workspace/parser.py": "559fb5880c79ee1f9d87a944dd7a6e4dc9e82b64b36885d684e6213d9062da0d",
-        "instruction.md": "a5fd64f50c4f6ef1274768f629e458f778863e64dd046a05b9c787f7bbd91df4",
+        "instruction.md": "ecfa6d8ec3b5b4c72358261577c405d4b972cd7b11c4c2457587ed0b354ee58e",
         "solution/cli.py": "c6169fcb3cc31d036684356a8ac394ea06175cff0e19ba66a6b2e64263ceae21",
         "solution/formatter.py": "b4d96ac7654f9898021b64efb184ca893adc7f08270bc624c8b0a804a5f2c255",
         "solution/parser.py": "d468ee77a81d9dd6ee760d0e932ee7dd38753c570a6e51d365edf457b0eb1271",
@@ -82,7 +82,7 @@
         "tests/judge.py": "98f0a3f6a1b486ced519095e984b73e456323c90a49d690992678e680f6248a9",
         "tests/test.sh": "5c593aaf7caf9b6b048229cd2f79d56411bca44f0e014267f8ba4a29a45a6aae"
       },
-      "snapshot_sha256": "18f35c2bd2cb9d58bfd3f85985271ac062204095a22703e5a3c01b675ecf30d0"
+      "snapshot_sha256": "db29669a5e22b9f326ad192264a5913d9d322e1b134e7c3587f1e267e1f6f541"
     },
     "coding/terminal-log-indexer": {
       "files": {
@@ -163,14 +163,14 @@
         "environment/workspace/traces/shard_08.txt": "e71fc18abeec278ddf68bdfdf4ad2c297bfb4e6e978031e407f6f00b8676eff2",
         "environment/workspace/traces/shard_09.txt": "ec7cb926d7dbbc607fbd7581987f609d956d75bd3ea4d630f563c42f8656b0f2",
         "environment/workspace/traces/shard_10.txt": "4d0c89b39629bc31565117db5f19eb8dc58dea52ca220cb386a18c1d1aef8076",
-        "instruction.md": "6694b1e6a44896e6a8ec1bfc376e69974447b1e3932b2eb7658ca5d640b0f9f8",
+        "instruction.md": "2656768c6243048cb914fe4e57823b1b8e15d76426ca4c2f359427cb85ec40d1",
         "solution/solve.sh": "f6143e7f29e590b9548d03c68708d83d9a4b947adcf194e1b278405b01cca220",
         "solution/trace_report.json": "08c7bacc13f4fc64a82a41bdf228b60c7672dd30c0f1cfd98e5e0fc0edc09558",
         "task.toml": "da3de2395d9aeed4bf880914901ff5f6b6f8b916751890602906b225eda712e1",
         "tests/judge.py": "052d06a88d9a5f4218e19e031425d7ca23a4580b9f6f20bf6f3e44ac9ff9aff6",
         "tests/test.sh": "5c593aaf7caf9b6b048229cd2f79d56411bca44f0e014267f8ba4a29a45a6aae"
       },
-      "snapshot_sha256": "9be9912664fb0212f0c1ce5eb30c0a107dfaf5034fb483a7a396c04dab3eaff1"
+      "snapshot_sha256": "1b347e0186e3fbae8ddc648a1d592ead0c8b371c5c3bd26615399602201a9905"
     },
     "structured/config-migration-schema": {
       "files": {
