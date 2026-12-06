@@ -1,0 +1,7 @@
+{
+  "inventory": [
+    {"sku": "badge", "quantity": 0},
+    {"sku": "clip", "quantity": 2}
+  ],
+  "voided": ["EV-06", "EV-07"]
+}

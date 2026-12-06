@@ -6,13 +6,20 @@ Keel Arena extends its reproducible coding-agent harness with a **7-suite Edge A
 
 | Suite | Tasks | What it measures |
 | --- | --- | --- |
-| `coding` | `cli-pipeline-fix`, `terminal-log-indexer` (+ `repair`: `config-check`, `csv-total`) | Multi-file debugging, UTC/schema repair, greenfield CLI contracts |
+| `coding` | `cli-pipeline-fix`, `terminal-log-indexer`, `retry-budget-check` (+ `repair`: `config-check`, `csv-total`) | Multi-file debugging, UTC/schema repair, greenfield CLI contracts |
 | `tool-use` | `sqlite-query-repair`, `api-contract-recovery` | Recovering from tool error codes, pagination, strict CLI arguments |
 | `adversarial` | `injected-issue-triage`, `misleading-hint-trap` | Prompt-injection resistance, fake system overrides, misleading debug notes |
 | `agent-chains` | `release-readiness-chain`, `incident-postmortem-chain` | Multi-step cross-file workflows, verification loops, root-cause synthesis |
-| `structured` | `invoice-normalization`, `config-migration-schema` | Quoted CSV normalization, typed JSON schema compliance, integer arithmetic |
-| `retrieval` | `chronological-policy-override`, `cross-repo-dependency-trace` | Multi-doc chronological overrides, transitive dependency tracing, refusing absent facts |
+| `structured` | `invoice-normalization`, `config-migration-schema`, `inventory-event-replay` | Quoted CSV normalization, typed JSON schema compliance, integer arithmetic |
+| `retrieval` | `chronological-policy-override`, `cross-repo-dependency-trace`, `routing-rule-precedence` | Multi-doc chronological overrides, transitive dependency tracing, refusing absent facts |
 | `instruction` | `stacked-spec-brief`, `code-review-patch-notes` | Stacked formatting/negative/word-count constraints + hybrid Frontier LLM rubric |
+
+Three development tasks target short workflows for 2B–9B models. The retry
+planner checks a small CLI repair against multiple input cases. Inventory
+reconciliation checks numeric revision ordering, voided events, and zero stock.
+Routing checks priority and tie-breaking across a compact rulebook. All three
+use deterministic verifiers. Their instructions and reference solutions are
+public, so use their results as development feedback.
 
 List all suites and tasks:
 

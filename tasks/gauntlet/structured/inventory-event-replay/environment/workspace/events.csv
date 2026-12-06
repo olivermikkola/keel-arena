@@ -1,0 +1,12 @@
+event_id,revision,sku,state,delta
+EV-08,10,clip,posted,7
+EV-02,1,badge,posted,4
+EV-07,2,cable,void,0
+EV-01,3,badge,posted,-4
+EV-08,2,clip,posted,99
+EV-03,1,cable,posted,5
+EV-07,1,cable,posted,8
+EV-06,3,spare,void,0
+EV-05,1,clip,posted,-2
+EV-03,2,clip,posted,-3
+EV-01,1,badge,posted,-1
