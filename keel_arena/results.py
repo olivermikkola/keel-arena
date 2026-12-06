@@ -322,6 +322,24 @@ def _percentile(values, pct):
     return ordered[lo] + (ordered[hi] - ordered[lo]) * (idx - lo)
 
 
+def resource_totals(rows, solved):
+    """Measure all eligible attempts against the number of solves."""
+    wall = sum(row["wall_seconds"] for row in rows)
+    input_tokens = _total(rows, "input_tokens")
+    output_tokens = _total(rows, "output_tokens")
+    return {
+        "matched_wall_seconds": wall,
+        "matched_input_tokens": input_tokens,
+        "matched_output_tokens": output_tokens,
+        "seconds_per_solve": wall / solved if solved else None,
+        "tokens_per_solve": (
+            (input_tokens + output_tokens) / solved
+            if solved and input_tokens is not None and output_tokens is not None
+            else None
+        ),
+    }
+
+
 def summarize(data, pass_k=(1, 2, 4, 8)):
     validate(data)
     require(isinstance(pass_k, (list, tuple)) and 1 <= len(pass_k) <= 16,
@@ -340,8 +358,6 @@ def summarize(data, pass_k=(1, 2, 4, 8)):
     for name in sorted(data["contestants"]):
         own = [r for r in rows if r["contestant"] == name]
         eligible = [r for r in matched if r["contestant"] == name]
-        in_tok = _total(eligible, "input_tokens")
-        out_tok = _total(eligible, "output_tokens")
         ttft_vals = [r["ttft_seconds"] for r in eligible if r.get("ttft_seconds") is not None]
         decode_vals = [r["decode_tok_s"] for r in eligible if r.get("decode_tok_s") is not None]
         c_meta = data["contestants"][name]
@@ -350,21 +366,13 @@ def summarize(data, pass_k=(1, 2, 4, 8)):
             "matched_attempts": len(eligible),
             "matched_solved": len(solved[name]),
             "matched_solve_rate": len(solved[name]) / len(eligible) if eligible else None,
-            "matched_wall_seconds": sum(r["wall_seconds"] for r in eligible),
-            # Unknown usage remains unknown; never silently treat missing counts as zero.
-            "matched_input_tokens": in_tok,
-            "matched_output_tokens": out_tok,
+            **resource_totals(eligible, len(solved[name])),
             "quantization": c_meta["quantization"],
             "harness": c_meta.get("harness"),
             "edge_profile": c_meta.get("edge_profile"),
             "median_ttft_seconds": statistics.median(ttft_vals) if ttft_vals else None,
             "p95_ttft_seconds": _percentile(ttft_vals, 0.95) if ttft_vals else None,
             "mean_decode_tok_s": statistics.mean(decode_vals) if decode_vals else None,
-            "tokens_per_solve": (
-                (in_tok + out_tok) / len(solved[name])
-                if in_tok is not None and out_tok is not None and len(solved[name]) > 0
-                else None
-            ),
         }
     per_task = {}
     for task in sorted(data['tasks']):
