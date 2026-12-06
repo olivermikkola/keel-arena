@@ -26,7 +26,7 @@ Requires Python 3.11+ with **zero third-party dependencies** for validation, rep
 ```sh
 git clone https://github.com/olivermikkola/keel-arena.git && cd keel-arena
 
-python3 -m keel_arena list-suites        # see 16 tasks including the two repair tasks
+python3 -m keel_arena list-suites        # see 19 tasks including the two repair tasks
 python3 -m keel_arena probe-edge         # auto-detect CPU, RAM, GPU/Vulkan/CUDA, thermals
 python3 -m keel_arena list-models --baselines examples/baselines/catalog.json --size-tier 3-8B
 python3 -m keel_arena baselines --baselines examples/baselines --format markdown
@@ -52,7 +52,7 @@ Optional local install adds the `keel-arena` executable (`python3 -m pip install
 | Capability | Details | Guide |
 | --- | --- | --- |
 | **Baseline Elo catalog** | Real published snapshots: Artificial Analysis Intelligence + coding benches, ClawBench, BigCodeBench, Open LLM Leaderboard; size-aware Elo to pre-screen before a Keel run | [baselines.md](docs/baselines.md) |
-| **7-suite Edge Agentic Gauntlet** | 16 curated Harbor-format tasks including two repair tasks. Suites cover `coding`, `tool-use`, `adversarial`, `agent-chains`, `structured`, `retrieval`, and `instruction` (`+ repair`) with separate offline verifiers | [edge-gauntlet.md](docs/edge-gauntlet.md) |
+| **7-suite Edge Agentic Gauntlet** | 19 curated Harbor-format tasks including two repair tasks. Suites cover `coding`, `tool-use`, `adversarial`, `agent-chains`, `structured`, `retrieval`, and `instruction` (`+ repair`) with separate offline verifiers | [edge-gauntlet.md](docs/edge-gauntlet.md) |
 | **Frontier LLM Judge & Calibration** | Blinded rubric evaluation (`temp=0`, injection-contained), position-swapped pairwise **Elo**, and post-test human overrides with agreement & Cohen's κ | [frontier-judge.md](docs/frontier-judge.md) |
 | **Edge Telemetry & Cards** | `1 → N` concurrent SSE stream throughput (`tok/s`), median/p95 TTFT, tokens-per-solve, hardware auto-detection, SVG scorecards, and offline HTML dashboard | [edge-gauntlet.md](docs/edge-gauntlet.md) |
 | **Matched Matrix & `pass@k`** | Excludes infrastructure-failed `(task, repetition)` blocks across all contestants, separates timeouts from infra errors, equal task weights, combinatorial `pass@k` | [metrics.md](docs/metrics.md) |

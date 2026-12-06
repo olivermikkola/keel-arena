@@ -84,6 +84,19 @@
       },
       "snapshot_sha256": "db29669a5e22b9f326ad192264a5913d9d322e1b134e7c3587f1e267e1f6f541"
     },
+    "coding/retry-budget-check": {
+      "files": {
+        "environment/Dockerfile": "d688dfe4981d7f34181c284dd2f9d275bdfdef6bbb210395ca8eba056b9e7208",
+        "environment/workspace/retry.py": "a0c49521cc3c87bfc8e481882c8f247455f671c2edd42aa41e5d128f0ffc9af2",
+        "instruction.md": "93747f54d149be2d90aaa1aadf38527e176f597bc52d7dd7d30507e74973f2a9",
+        "solution/retry.py": "f63927e4514aa74f1f6d4facc157548a4026133a7427e9cfa8b24665e76cca16",
+        "solution/solve.sh": "2c628a16725ee38915e538c78b2f6cc23b5b04ae7602532adf0e2d04b4200261",
+        "task.toml": "6a108833f54b9885370077cf9fd1662e912983978663b34efd69435218962aa1",
+        "tests/judge.py": "b06bd68ffd424046ec85998cb881134fad447c6511e1cca83e70bd50998718a5",
+        "tests/test.sh": "5c593aaf7caf9b6b048229cd2f79d56411bca44f0e014267f8ba4a29a45a6aae"
+      },
+      "snapshot_sha256": "affae368e579a46160d924f51c050ab9324acdcbe60ffeb52d0c5958563a4911"
+    },
     "coding/terminal-log-indexer": {
       "files": {
         "environment/Dockerfile": "b254948d1879e513c982e9039032d9326cb0bce63e20a741166a8a79d6542988",
@@ -172,6 +185,19 @@
       },
       "snapshot_sha256": "1b347e0186e3fbae8ddc648a1d592ead0c8b371c5c3bd26615399602201a9905"
     },
+    "retrieval/routing-rule-precedence": {
+      "files": {
+        "environment/Dockerfile": "4b007a7f97740b2d7e3393fe8f573849e9ad659b3ac8b1e32d852ed033bd51ce",
+        "environment/workspace/rules.md": "eb1948de4a698a59354c0095aa33814d4b260edf244ea6eccff62f797e4777d2",
+        "instruction.md": "2e0a31191d4701adfcafad87ddb29455d2c13552b351d79df4e4c2ae6b6e9b14",
+        "solution/routes.json": "01f48d3c0d5b6f36a7f2208cc643dabd70b6d61c6bea234dae1d3e291da079af",
+        "solution/solve.sh": "fd536947e3d10fb69152b43c5f207a1cd3ec1cfe8eb03af56f051f1a9dd47aa6",
+        "task.toml": "5fcd6900e22ef7f2b7aa99391cc12992c550b7d82f24453f6ec1aabab06989bb",
+        "tests/judge.py": "46bb5c568b499cd6fd44c457bbfe4bf753327bdff96b2a50958395931536921c",
+        "tests/test.sh": "5c593aaf7caf9b6b048229cd2f79d56411bca44f0e014267f8ba4a29a45a6aae"
+      },
+      "snapshot_sha256": "82ab1c40fedf1338d1e2d14994d58ccaebb24cf0d54107b17725ebdcd319c003"
+    },
     "structured/config-migration-schema": {
       "files": {
         "environment/Dockerfile": "4017376ed7d38e21bddd7eb949c9b3bef686e05ddc5d97143489d9c79759d733",
@@ -185,6 +211,19 @@
         "tests/test.sh": "5c593aaf7caf9b6b048229cd2f79d56411bca44f0e014267f8ba4a29a45a6aae"
       },
       "snapshot_sha256": "3b63e7734eb44fb0273758558fba27bd00f6f98ebfde051a018ee2f95e879311"
+    },
+    "structured/inventory-event-replay": {
+      "files": {
+        "environment/Dockerfile": "c505000ceb3781d36879e3f65b7d6eb4b03df0ee0a1d032618c9b7ecac0c59dd",
+        "environment/workspace/events.csv": "7145317aad0d715a016bac4f8853f68e87a826bf0a4284cd732e4a512a726c44",
+        "instruction.md": "001041c65fc2b62aa4c9fe6cc7235c551ada4837aca5ed1af384a23160a67a4f",
+        "solution/inventory.json": "5bc8f078a613216ee2cafb6805d7c8a2a80e1a98e39b07a2bf298836ab2d3e8e",
+        "solution/solve.sh": "26a5af6a680705d431e47d80f2020fc09ff07bb2ecfd7b226c4ab87fe4c48dd0",
+        "task.toml": "8cf374937e57ba83beaa54ef7f7836b6e5e7b49815f394130e55ba62170a0e66",
+        "tests/judge.py": "2fd08d60837625b7341153e52059fb7dda9012d750c4325cf313d1144fa9cf0f",
+        "tests/test.sh": "5c593aaf7caf9b6b048229cd2f79d56411bca44f0e014267f8ba4a29a45a6aae"
+      },
+      "snapshot_sha256": "fa7408dd4b147efc649a2c7c5478393b8930e20682a138e47e89336d72bffbc6"
     },
     "structured/invoice-normalization": {
       "files": {

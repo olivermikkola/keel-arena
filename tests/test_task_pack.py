@@ -51,15 +51,8 @@ class TaskPackTest(unittest.TestCase):
                     ws = Path(tmp) / 'ws'
                     shutil.copytree(task / 'environment/workspace', ws)
                     # Broken (nop) control: untouched workspace must not pass all checks.
-                    if len(artifacts) == 1 and artifacts[0]['destination'] in (
-                        'indexer.py', 'validator.py', 'report.json', 'summary.json',
-                        'triage.json', 'normalized.json', 'migrated.json', 'answers.json',
-                        'trace_report.json', 'brief.md', 'review.md',
-                    ):
-                        target_nop = ws / artifacts[0]['destination']
-                        nop_res = verifier.evaluate(target_nop, isolate=False)
-                    else:
-                        nop_res = verifier.evaluate(ws, isolate=False)
+                    target = ws / artifacts[0]['destination'] if len(artifacts) == 1 else ws
+                    nop_res = verifier.evaluate(target, isolate=False)
                     self.assertLess(nop_res['passed'], nop_res['total'])
 
                     # Fixed (oracle) control: applying solution/ files must pass 100%.
@@ -74,11 +67,51 @@ class TaskPackTest(unittest.TestCase):
                             shutil.copy2(item, sol_ws / 'deploy' / item.name)
                         else:
                             shutil.copy2(item, sol_ws / item.name)
-                    if len(artifacts) == 1 and artifacts[0]['destination'] != 'postmortem.json':
+                    if len(artifacts) == 1:
                         sol_res = verifier.evaluate(sol_ws / artifacts[0]['destination'], isolate=False)
                     else:
                         sol_res = verifier.evaluate(sol_ws, isolate=False)
                     self.assertEqual(sol_res['passed'], sol_res['total'])
+
+    def test_new_verifiers_reject_plausible_regressions(self):
+        cases = {
+            'coding/retry-budget-check': {
+                'retry.py': (
+                    ('retry_at <= job["deadline"]', 'retry_at < job["deadline"]'),
+                    ('min(60, 2 ** min(6, job["attempts"] - 1))', '2 ** (job["attempts"] - 1)'),
+                    ('(row["retry_at"], row["id"])', 'row["retry_at"]'),
+                    ('job["attempts"] >= job["max_attempts"]', 'job["attempts"] > job["max_attempts"]'),
+                ),
+            },
+            'structured/inventory-event-replay': {
+                'inventory.json': (
+                    ('"quantity": 0', '"quantity": false'),
+                    ('"quantity": 2', '"quantity": 94'),
+                    ('"voided": ["EV-06", "EV-07"]', '"voided": ["EV-07"]'),
+                    ('"quantity": 2', '"quantity": 99, "quantity": 2'),
+                ),
+            },
+            'retrieval/routing-rule-precedence': {
+                'routes.json': (
+                    ('"reverse-logistics", "rule": "R-30"', '"returns-north", "rule": "R-40"'),
+                    ('"accounts", "rule": "R-20"', '"south-desk", "rule": "R-25"'),
+                    ('"rule": null', '"rule": "null"'),
+                ),
+            },
+        }
+        with tempfile.TemporaryDirectory() as tmp:
+            for name, artifacts in cases.items():
+                task = ROOT / 'tasks/gauntlet' / name
+                verifier = judge(task)
+                for artifact, mutations in artifacts.items():
+                    source = (task / 'solution' / artifact).read_text()
+                    candidate = Path(tmp) / artifact
+                    for old, new in mutations:
+                        with self.subTest(task=name, mutation=new):
+                            self.assertIn(old, source)
+                            candidate.write_text(source.replace(old, new))
+                            result = verifier.evaluate(candidate, isolate=False)
+                            self.assertLess(result['passed'], result['total'])
 
     def test_task_configuration_and_build_context_hide_controls(self):
         for task in (p for p in (ROOT / 'tasks/repair').iterdir() if p.is_dir()):
@@ -121,7 +154,9 @@ class TaskPackTest(unittest.TestCase):
 
     def test_suites_index_matches_directories(self):
         index = json.loads((ROOT / 'tasks/suites.json').read_text())
-        self.assertEqual(len(index['tasks']), 16)
+        gauntlet = {f'gauntlet/{name}' for name, _ in _gauntlet_tasks()}
+        repair = {f'repair/{path.name}' for path in (ROOT / 'tasks/repair').iterdir() if path.is_dir()}
+        self.assertEqual({meta['path'] for meta in index['tasks'].values()}, gauntlet | repair)
         for tid, meta in index['tasks'].items():
             tdir = ROOT / 'tasks' / meta['path']
             self.assertTrue((tdir / 'task.toml').is_file(), tid)

@@ -17,7 +17,7 @@ HAS_HARBOR = importlib.util.find_spec("harbor") is not None
 class QuickstartAndV2Test(unittest.TestCase):
     def test_discover_suites_and_parse_contestant_spec(self):
         suites = discover_suites()
-        self.assertEqual(len(suites["tasks"]), 16)
+        self.assertEqual(len(suites["tasks"]), 19)
         name, entry = parse_contestant_spec("bonsai=openai/bonsai-4b@http://127.0.0.1:8080/v1|Q2_0|keel|KEY_ENV")
         self.assertEqual(name, "bonsai")
         self.assertEqual(entry["quantization"], "Q2_0")
@@ -58,7 +58,7 @@ class QuickstartAndV2Test(unittest.TestCase):
                 cwd=ROOT, capture_output=True, text=True, check=True,
             )
             res = json.loads(proc.stdout)
-            self.assertEqual(res["tasks"], 4)
+            self.assertEqual(res["tasks"], 5)
             self.assertEqual(res["contestants"], ["m1", "m2"])
             doc = json.loads(out.read_text())
             self.assertEqual(doc["schema_version"], 2)
@@ -68,7 +68,7 @@ class QuickstartAndV2Test(unittest.TestCase):
                 from keel_arena.study import freeze
                 freeze_dir = Path(tmp) / "frozen"
                 frozen = freeze(doc, freeze_dir)
-                self.assertEqual(frozen["planned_attempts"], 8)
+                self.assertEqual(frozen["planned_attempts"], 10)
 
     def test_init_study_cli_compares_two_profiles_on_one_model(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -118,4 +118,4 @@ class QuickstartAndV2Test(unittest.TestCase):
             cwd=ROOT, capture_output=True, text=True, check=True,
         )
         data = json.loads(proc.stdout)
-        self.assertEqual(len(data["tasks"]), 16)
+        self.assertEqual(len(data["tasks"]), 19)

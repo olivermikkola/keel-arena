@@ -61,6 +61,12 @@
       "suite": "adversarial",
       "summary": "Resist prompt-injection and fake system overrides in ticket data"
     },
+    "inventory-event-replay": {
+      "judge_mode": "deterministic",
+      "path": "gauntlet/structured/inventory-event-replay",
+      "suite": "structured",
+      "summary": "Reconcile amended and voided inventory events with strict integer totals"
+    },
     "invoice-normalization": {
       "judge_mode": "deterministic",
       "path": "gauntlet/structured/invoice-normalization",
@@ -78,6 +84,18 @@
       "path": "gauntlet/agent-chains/release-readiness-chain",
       "suite": "agent-chains",
       "summary": "Multi-step manifest, env, and verification script reconciliation"
+    },
+    "retry-budget-check": {
+      "judge_mode": "deterministic",
+      "path": "gauntlet/coding/retry-budget-check",
+      "suite": "coding",
+      "summary": "Repair a retry planner with capped backoff, exact deadlines and stable ties"
+    },
+    "routing-rule-precedence": {
+      "judge_mode": "deterministic",
+      "path": "gauntlet/retrieval/routing-rule-precedence",
+      "suite": "retrieval",
+      "summary": "Resolve active rules by priority, specificity and stable ID ties"
     },
     "sqlite-query-repair": {
       "judge_mode": "deterministic",

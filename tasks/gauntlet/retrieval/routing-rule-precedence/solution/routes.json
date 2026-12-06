@@ -1,0 +1,6 @@
+{
+  "case-1": {"queue": "reverse-logistics", "rule": "R-30"},
+  "case-2": {"queue": "accounts", "rule": "R-20"},
+  "case-3": {"queue": "north-desk", "rule": "R-10"},
+  "case-4": {"queue": "intake", "rule": null}
+}

@@ -30,12 +30,12 @@ ALLOWED_DIRS |= {
     for part in ("", "/environment", "/environment/workspace", "/tests", "/solution")
 }
 GAUNTLET_TASKS = {
-    "coding": ("cli-pipeline-fix", "terminal-log-indexer"),
+    "coding": ("cli-pipeline-fix", "terminal-log-indexer", "retry-budget-check"),
     "tool-use": ("sqlite-query-repair", "api-contract-recovery"),
     "adversarial": ("injected-issue-triage", "misleading-hint-trap"),
     "agent-chains": ("release-readiness-chain", "incident-postmortem-chain"),
-    "structured": ("invoice-normalization", "config-migration-schema"),
-    "retrieval": ("chronological-policy-override", "cross-repo-dependency-trace"),
+    "structured": ("invoice-normalization", "config-migration-schema", "inventory-event-replay"),
+    "retrieval": ("chronological-policy-override", "cross-repo-dependency-trace", "routing-rule-precedence"),
     "instruction": ("stacked-spec-brief", "code-review-patch-notes"),
 }
 ALLOWED_DIRS |= {
