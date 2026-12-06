@@ -70,6 +70,48 @@ class QuickstartAndV2Test(unittest.TestCase):
                 frozen = freeze(doc, freeze_dir)
                 self.assertEqual(frozen["planned_attempts"], 8)
 
+    def test_init_study_cli_compares_two_profiles_on_one_model(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            binary = root / "keel"
+            binary.write_bytes(b"synthetic executable")
+            out = root / "study.json"
+            command = [
+                sys.executable, "-m", "keel_arena", "init-study",
+                "--binary", str(binary), "--suite", "repair", "--repetitions", "2",
+                "--contestant", "edge=openai/fixture@http://127.0.0.1:8080/v1|Q4_K_M",
+                "--compare-keel-profiles", "--out", str(out),
+            ]
+            subprocess.run(command, cwd=ROOT, capture_output=True, text=True, check=True)
+            doc = json.loads(out.read_text())
+            minimal = doc["contestants"]["edge-minimal"].copy()
+            full = doc["contestants"]["edge-full"].copy()
+            self.assertEqual(minimal.pop("keel_profile"), "minimal")
+            self.assertEqual(full.pop("keel_profile"), "full")
+            self.assertEqual(minimal, full)
+
+            if HAS_HARBOR:
+                from keel_arena.study import freeze
+                frozen_dir = root / "frozen"
+                self.assertEqual(freeze(doc, frozen_dir)["planned_attempts"], 8)
+                frozen = json.loads((frozen_dir / "frozen.json").read_text())
+                plan = frozen["manifest"]["plan"]
+                for binding in frozen["manifest"]["trials"]:
+                    name = binding["contestant"]
+                    profile = name.removeprefix("edge-")
+                    config = frozen["configs"][binding["directory"]]["agent"]
+                    self.assertEqual(plan["contestants"][name]["harness"], "keel-" + profile)
+                    self.assertEqual(config["kwargs"]["profile"], profile)
+                    self.assertEqual(config["kwargs"]["seed"], binding["repetition"])
+                    self.assertEqual(config["model_name"], minimal["model"])
+
+            result = subprocess.run(
+                [*command, "--contestant", "other=openai/else@http://localhost/v1"],
+                cwd=ROOT, capture_output=True, text=True,
+            )
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn("requires one --contestant", result.stderr)
+
     def test_list_suites_cli(self):
         proc = subprocess.run(
             [sys.executable, "-m", "keel_arena", "list-suites"],

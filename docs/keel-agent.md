@@ -28,6 +28,7 @@ not string values):
 
 | Setting | Default | Meaning |
 | --- | --- | --- |
+| `profile` | unset | Explicit Keel Code plugin profile for the trial (`minimal` or `full`) |
 | `max_model_requests` | 12 | Maximum upstream completion requests, including failed requests |
 | `max_output_tokens` | 4096 | Forced per-request `max_tokens` |
 | `context_tokens` | 16384 | Keel's context-management setting, not an exact tokenizer limit |
@@ -42,6 +43,28 @@ through Harbor's `--base-url` or model connection settings; API keys are resolve
 through `KEEL_API_KEY` or `OPENAI_API_KEY` into a scoped environment. They never
 appear in the subprocess command line or Arena's completion evidence. Provider
 identifiers remain private in job files and native Harbor results.
+
+## Compare Keel Code profiles
+
+Use a Keel Code binary that supports `--profile`. Arena creates two contestants
+from one model spec so both profiles share the endpoint, model, declared
+quantization, tasks, seeds, budgets and binary digest. Each trial explicitly
+passes its profile to Keel, and results identify the profiles as
+`keel-minimal` and `keel-full` in the harness column.
+
+```sh
+python3 -m keel_arena init-study --binary "$KEEL_BINARY" --suite gauntlet \
+  --contestant "$MODEL_SPEC" --compare-keel-profiles --out "$PRIVATE_DIR/study.json"
+HARBOR_TELEMETRY=0 python3 -m keel_arena freeze-study "$PRIVATE_DIR/study.json" --out "$PRIVATE_DIR/frozen"
+HARBOR_TELEMETRY=0 python3 -m keel_arena run-study "$PRIVATE_DIR/frozen"
+python3 -m keel_arena view "$PRIVATE_DIR/frozen/results.json" --out "$PRIVATE_DIR/compare"
+```
+
+Set `MODEL_SPEC` to a single normal contestant spec for a model endpoint
+reachable from Harbor's task container. In hand-authored schema v2 studies,
+set `keel_profile` on native Keel contestants. Studies without this field use
+the binary's default profile. Host profile configuration is outside the trial's
+fresh home.
 
 ## Why a bounded provider wrapper
 

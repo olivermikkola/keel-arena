@@ -128,10 +128,13 @@ def init_study(
     thinking=None,
     thermal_limit_c=65,
     probe_edge=False,
+    compare_keel_profiles=False,
     tasks_root=None,
 ):
     """Build a ready-to-freeze study configuration with auto-hashed binary & hardware metadata."""
     require(contestant_specs, "at least one --contestant is required")
+    if compare_keel_profiles:
+        require(len(contestant_specs) == 1, "--compare-keel-profiles requires one --contestant")
     require(integer(repetitions, 1), "repetitions must be positive")
     binary = _find_keel_binary(binary_path)
     binary_sha = _file_sha256(binary)
@@ -142,6 +145,8 @@ def init_study(
     for spec in contestant_specs:
         name, entry = parse_contestant_spec(spec)
         require(name not in contestants, "duplicate contestant name")
+        if compare_keel_profiles:
+            require(entry["harness"] == "keel", "--compare-keel-profiles requires the Keel harness")
         host = urllib.parse.urlsplit(entry["base_url"]).hostname
         if host:
             hosts.add(host)
@@ -158,7 +163,13 @@ def init_study(
         entry["model_revision_sha256"] = hashlib.sha256(
             json.dumps(manifest_basis, sort_keys=True, separators=(",", ":")).encode()
         ).hexdigest()
-        contestants[name] = entry
+        if compare_keel_profiles:
+            for profile in ("minimal", "full"):
+                contestant_name = f"{name}-{profile}"
+                require(identifier(contestant_name), "contestant name is too long to add profile suffix")
+                contestants[contestant_name] = {**entry, "keel_profile": profile}
+        else:
+            contestants[name] = entry
 
     doc = {
         "schema_version": 2,

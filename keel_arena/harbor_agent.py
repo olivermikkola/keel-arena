@@ -35,7 +35,7 @@ class KeelAgent(BaseInstalledAgent):
 
     def __init__(self, *args, binary_path, binary_sha256, max_model_requests=12,
                  max_output_tokens=4096, context_tokens=16384, timeout_seconds=300,
-                 temperature=0.0, top_p=1.0, seed=0, thinking=None, workspace=None, **kwargs):
+                 temperature=0.0, top_p=1.0, seed=0, thinking=None, workspace=None, profile=None, **kwargs):
         if thinking is not None and type(thinking) is not bool:
             raise ValueError('thinking must be a boolean or null in the job config')
         self.workspace = workspace
@@ -53,6 +53,8 @@ class KeelAgent(BaseInstalledAgent):
                                    max_model_requests=max_model_requests, max_output_tokens=max_output_tokens,
                                    context_tokens=context_tokens, timeout_seconds=timeout_seconds,
                                    temperature=temperature, top_p=top_p, seed=seed, thinking=thinking)
+        if profile is not None:
+            self.runtime_policy['profile'] = profile
         validate_config(self.runtime_policy)
         super().__init__(*args, **kwargs)
         if self.mcp_servers or self.skills_dir:

@@ -123,8 +123,10 @@ def validate_config(config):
     expected = {'binary', 'binary_sha256', 'root', 'home', 'logs', 'model', 'base_url',
                 'context_tokens', 'max_model_requests', 'max_output_tokens',
                 'temperature', 'top_p', 'seed', 'thinking', 'timeout_seconds'}
-    if not isinstance(config, dict) or set(config) != expected:
+    if not isinstance(config, dict) or set(config) - {'profile'} != expected:
         raise ValueError('invalid runtime config fields')
+    if 'profile' in config and config['profile'] not in ('minimal', 'full'):
+        raise ValueError('Keel profile must be minimal or full')
     for key in ('context_tokens', 'max_model_requests', 'max_output_tokens', 'timeout_seconds'):
         if type(config[key]) is not int or not 1 <= config[key] <= 1_000_000:
             raise ValueError('invalid runtime budget')
@@ -302,7 +304,10 @@ def run(config):
         env['KEEL_THINKING'] = '1' if config['thinking'] else '0'
     command = [str(binary), 'run', '--json', '--yolo', '--no-toolchains',
                '--root', config['root'], '--max-context-tokens', str(config['context_tokens']),
-               '--log', str(logs / 'session.jsonl'), '--', instruction]
+               '--log', str(logs / 'session.jsonl')]
+    if 'profile' in config:
+        command.extend(['--profile', config['profile']])
+    command.extend(['--', instruction])
     process = None
     previous = {}
 
@@ -346,6 +351,8 @@ def run(config):
                 'binary_sha256': config['binary_sha256'],
                 'policy': {k: config[k] for k in ('max_model_requests', 'max_output_tokens', 'temperature', 'top_p', 'seed', 'thinking', 'context_tokens', 'timeout_seconds')},
                 'transport': 'streaming-upstream-collected-sse-envelope'}
+    if 'profile' in config:
+        metadata['policy']['profile'] = config['profile']
     (logs / 'runtime.json').write_text(json.dumps(metadata, indent=2) + '\n')
     if status == 'timeout':
         return 124
