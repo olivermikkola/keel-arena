@@ -12,4 +12,4 @@ Output a JSON object with exactly two keys:
   (integer), sorted by SKU in ascending order.
 - `voided`: an array of void event IDs (strings), in ascending order.
 
-Leave the source CSV unchanged. Submit the JSON artifact only.
+Submit the JSON artifact only.

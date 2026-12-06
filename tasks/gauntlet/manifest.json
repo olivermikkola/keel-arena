@@ -216,14 +216,14 @@
       "files": {
         "environment/Dockerfile": "c505000ceb3781d36879e3f65b7d6eb4b03df0ee0a1d032618c9b7ecac0c59dd",
         "environment/workspace/events.csv": "7145317aad0d715a016bac4f8853f68e87a826bf0a4284cd732e4a512a726c44",
-        "instruction.md": "aa52b14b11ce10086fab98a7d45e86820c0fd2c27890dfbc2cc18d8f1de4820c",
+        "instruction.md": "001041c65fc2b62aa4c9fe6cc7235c551ada4837aca5ed1af384a23160a67a4f",
         "solution/inventory.json": "5bc8f078a613216ee2cafb6805d7c8a2a80e1a98e39b07a2bf298836ab2d3e8e",
         "solution/solve.sh": "26a5af6a680705d431e47d80f2020fc09ff07bb2ecfd7b226c4ab87fe4c48dd0",
         "task.toml": "8cf374937e57ba83beaa54ef7f7836b6e5e7b49815f394130e55ba62170a0e66",
         "tests/judge.py": "2fd08d60837625b7341153e52059fb7dda9012d750c4325cf313d1144fa9cf0f",
         "tests/test.sh": "5c593aaf7caf9b6b048229cd2f79d56411bca44f0e014267f8ba4a29a45a6aae"
       },
-      "snapshot_sha256": "6722e5fb7b3a0d8d9048d0388ee3245e39d4818521595306696400367764636e"
+      "snapshot_sha256": "fa7408dd4b147efc649a2c7c5478393b8930e20682a138e47e89336d72bffbc6"
     },
     "structured/invoice-normalization": {
       "files": {
