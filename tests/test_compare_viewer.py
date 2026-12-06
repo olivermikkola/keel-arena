@@ -73,6 +73,12 @@ class CompareViewerTest(unittest.TestCase):
                 saved["contestants"]["demo-edge-4b"]["outcomes"]["unsolved"],
                 1,
             )
+            self.assertEqual(saved["contestants"]["demo-edge-4b"]["seconds_per_solve"], 17)
+            self.assertEqual(saved["contestants"]["demo-edge-4b"]["tokens_per_solve"], 1895)
+            index = (out / "index.html").read_text()
+            self.assertIn("Secs / solved", index)
+            self.assertIn("Tokens / solved", index)
+            self.assertIn(">17.00</td><td class='num'>1,895.0</td>", index)
             for key in OUTCOME_ORDER:
                 self.assertIn(key, saved["contestants"]["demo-edge-2b"]["outcomes"])
 
@@ -159,6 +165,27 @@ class CompareViewerTest(unittest.TestCase):
         self.assertIn("sampling_sha256", html_doc)
         self.assertIn("badge-demo", html_doc)
         self.assertIn("left/cards/dashboard.html", html_doc)
+
+    def test_paired_costs_include_timeout_and_omit_entire_infrastructure_block(self):
+        left = load(RESULTS_A)
+        right = load(RESULTS_B)
+        for row in right["attempts"]:
+            row["input_tokens"] = 20
+            row["output_tokens"] = 10
+        report = compare_arena_results(left, right)
+        self.assertEqual(report["matched_attempts"], 4)
+        self.assertEqual(report["totals"]["left"]["seconds_per_solve"], 20)
+        self.assertIsNone(report["totals"]["left"]["tokens_per_solve"])
+        self.assertEqual(report["totals"]["right"]["seconds_per_solve"], 165)
+        self.assertEqual(report["totals"]["right"]["tokens_per_solve"], 60)
+        self.assertIn(">165.00</td><td class='num'>60.0</td>", render_paired_compare_html(report))
+
+    def test_zero_solves_render_both_costs_as_unavailable(self):
+        for row in self.data["attempts"]:
+            if row["outcome"] == "solved":
+                row["outcome"] = "unsolved"
+        report = summarize(self.data)
+        self.assertIn(">n/a</td><td class='num'>n/a</td>", render_compare_html(self.data, report))
 
     def test_write_paired_arena_bundle(self):
         with tempfile.TemporaryDirectory() as tmp:

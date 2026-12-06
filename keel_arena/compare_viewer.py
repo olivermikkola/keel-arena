@@ -17,9 +17,14 @@ from pathlib import Path
 
 from .cards import write_cards
 from .keel_mobile import compare_runs, load_run, parse_setup_pairs
-from .results import InvalidResult, load, require, summarize
+from .results import InvalidResult, load, require, resource_totals, summarize
 
 OUTCOME_ORDER = ("solved", "unsolved", "timeout", "infrastructure_error")
+COST_HEADERS = "<th>Secs / solved</th><th>Tokens / solved</th>"
+COST_NOTE = (
+    "Totals include matched unsolved attempts and timeouts. "
+    "A zero solve count or incomplete token usage displays as n/a where applicable."
+)
 
 
 def _esc(value):
@@ -35,6 +40,14 @@ def _short_digest(value, n=12):
 
 def _fmt_rate(value):
     return "n/a" if value is None else f"{value * 100:.1f}%"
+
+
+def _cost_cells(row):
+    seconds = row["seconds_per_solve"]
+    tokens = row["tokens_per_solve"]
+    seconds_text = "n/a" if seconds is None else f"{seconds:,.2f}"
+    tokens_text = "n/a" if tokens is None else f"{tokens:,.1f}"
+    return f"<td class='num'>{seconds_text}</td><td class='num'>{tokens_text}</td>"
 
 
 def _outcome_counts(outcomes):
@@ -125,6 +138,7 @@ a.button.secondary { background: transparent; color: var(--text); border: 1px so
 .note { color: var(--muted); font-size: 0.85rem; margin-top: 10px; }
 .warnings { color: #e5a95e; }
 .warnings li { margin: 4px 0; }
+.table-scroll { overflow-x: auto; }
 .empty { color: var(--muted); font-style: italic; }
 """
 
@@ -146,7 +160,8 @@ def render_compare_html(data, report, *, dashboard_href="cards/dashboard.html", 
             f"<td>{_esc(row.get('grade', 'N/A'))}</td>"
             f"<td>{_fmt_rate(row.get('matched_task_mean_solve_rate'))}</td>"
             f"<td>{row['matched_solved']}/{row['matched_attempts']}</td>"
-            f"<td class='ok'>{counts['solved']}</td>"
+            + _cost_cells(row)
+            + f"<td class='ok'>{counts['solved']}</td>"
             f"<td>{counts['unsolved']}</td>"
             f"<td class='warn'>{counts['timeout']}</td>"
             f"<td class='infra'>{counts['infrastructure_error']}</td>"
@@ -195,11 +210,12 @@ def render_compare_html(data, report, *, dashboard_href="cards/dashboard.html", 
 
   <section class="panel">
     <h2>Contestants &amp; outcomes</h2>
+    <div class="table-scroll">
     <table>
       <thead>
         <tr>
           <th>Contestant</th><th>Quant</th><th>Harness</th><th>Grade</th>
-          <th>Task mean</th><th>Solved / matched</th>
+          <th>Task mean</th><th>Solved / matched</th>{COST_HEADERS}
           <th>solved</th><th>unsolved</th><th>timeout</th><th>infra</th>
         </tr>
       </thead>
@@ -207,6 +223,8 @@ def render_compare_html(data, report, *, dashboard_href="cards/dashboard.html", 
         {''.join(contestant_rows)}
       </tbody>
     </table>
+    </div>
+    <p class="note">{COST_NOTE}</p>
   </section>
 
   <section class="panel">
@@ -266,23 +284,33 @@ def compare_arena_results(left_data, right_data, *, left_label="left", right_lab
             "no recorded protocol or result digest difference: score changes cannot be attributed to a setup"
         )
 
-    excluded = [
-        key for key in common
-        if "infrastructure_error" in (left_map[key], right_map[key])
-    ]
-    matched = [key for key in common if key not in excluded]
+    infra_blocks = {
+        (row["task"], row["repetition"])
+        for data in (left_data, right_data)
+        for row in data["attempts"]
+        if row["outcome"] == "infrastructure_error"
+    }
+    excluded = [key for key in common if (key[0], key[2]) in infra_blocks]
+    matched = [key for key in common if (key[0], key[2]) not in infra_blocks]
+    matched_keys = set(matched)
 
-    def totals(side_map):
+    def totals(side_map, attempts):
         outcomes = Counter(side_map[key] for key in matched)
         solved = outcomes.get("solved", 0)
+        eligible = [
+            row for row in attempts
+            if (row["task"], row["contestant"], row["repetition"]) in matched_keys
+        ]
         return {
+            **resource_totals(eligible, solved),
             "attempts": len(matched),
             "solved": solved,
             "solve_rate": (solved / len(matched)) if matched else None,
             "outcomes": {name: int(outcomes.get(name, 0)) for name in OUTCOME_ORDER[:3]},
         }
 
-    left_totals, right_totals = totals(left_map), totals(right_map)
+    left_totals = totals(left_map, left_data["attempts"])
+    right_totals = totals(right_map, right_data["attempts"])
     paired = Counter()
     for key in matched:
         a_solved = left_map[key] == "solved"
@@ -632,6 +660,14 @@ def render_paired_compare_html(
         )
 
     kind = report.get("kind", "paired_comparison")
+    costs = ""
+    if kind == "arena_results_paired_comparison":
+        costs = (
+            f"<table><thead><tr><th>Run</th>{COST_HEADERS}</tr></thead><tbody>"
+            f"<tr><th>{_esc(left_label)}</th>{_cost_cells(left_total)}</tr>"
+            f"<tr><th>{_esc(right_label)}</th>{_cost_cells(right_total)}</tr>"
+            f"</tbody></table><p class='note'>{COST_NOTE}</p>"
+        )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -674,6 +710,7 @@ def render_paired_compare_html(
       neither {paired.get('neither_solved', 0)}.
       Unchanged tasks: {report.get('unchanged_tasks', 0)}.
     </p>
+    {costs}
   </section>
 
   {warnings_html}
@@ -737,6 +774,8 @@ def write_compare_bundle(results_path, out_dir, *, source_label=None):
                 "matched_solved": row["matched_solved"],
                 "matched_attempts": row["matched_attempts"],
                 "matched_task_mean_solve_rate": row["matched_task_mean_solve_rate"],
+                "seconds_per_solve": row["seconds_per_solve"],
+                "tokens_per_solve": row["tokens_per_solve"],
                 "grade": row.get("grade"),
             }
             for name, row in report["contestants"].items()

@@ -60,6 +60,7 @@ Public fixtures above are `purpose: "demonstration"` — not measured model resu
 - Matched / planned / excluded block counts from `summarize`
 - Per-contestant grades, task-mean rates, and outcome counts
   (`solved` / `unsolved` / `timeout` / `infrastructure_error`)
+- Seconds and tokens per solved attempt.
 - Provenance digests: `result_sha256`, `harness_revision`, `environment_sha256`,
   `sampling_sha256`
 - Links to offline `cards/dashboard.html` and `cards/overview.svg`
@@ -68,12 +69,19 @@ Public fixtures above are `purpose: "demonstration"` — not measured model resu
 
 - Purpose badges for both sides
 - Headline solved rates and paired solved counts
+- Seconds and tokens per solved attempt for each Arena run on the paired cohort
 - Provenance / setup diffs (protocol digests for Arena JSON; model / harness /
   sampler / server / declared setup for Keel Mobile)
 - Changed tasks (outcome matrix diffs)
 - Timeouts and infrastructure exclusions
 - Warnings already emitted by `compare_runs` (or Arena digest mismatch notes)
 - Per-run dashboards when both sides are Arena results JSON
+
+Resource costs include all matched attempts, including unsolved attempts and
+timeouts. Both runs omit a task/repetition block if any contestant in either
+run records an infrastructure error on that block. The denominator is the
+number of matched solves. Both ratios show `n/a` with zero solves, and tokens
+also show `n/a` if any matched input or output count is missing.
 
 ## Boundary
 
