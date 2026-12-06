@@ -116,8 +116,8 @@ def freeze(settings, output):
                 if meta.get('judge_mode') is not None:
                     t_entry['judge_mode'] = meta['judge_mode']
         tasks[name] = t_entry
-    contestants = {}
-    optional_contestant = 'harness edge_profile agent_import_path agent_kwargs' if schema_version == 2 else ''
+    contestants, profiles = {}, {}
+    optional_contestant = 'harness edge_profile agent_import_path agent_kwargs keel_profile' if schema_version == 2 else ''
     for name, contestant in settings['contestants'].items():
         require(identifier(name), 'invalid contestant identity')
         fields(contestant, 'model base_url model_revision_sha256 quantization api_key_env',
@@ -128,16 +128,24 @@ def freeze(settings, output):
             require(isinstance(key, str) and re.fullmatch(r'[A-Z_][A-Z0-9_]{0,95}', key),
                     'API key must be an environment-variable name')
         agent_import = contestant.get('agent_import_path') or 'keel_arena.harbor_agent:KeelAgent'
+        if 'keel_profile' in contestant:
+            require(agent_import == 'keel_arena.harbor_agent:KeelAgent',
+                    'keel_profile requires the native Keel adapter')
+            profiles[name] = contestant['keel_profile']
         if agent_import == 'keel_arena.harbor_agent:KeelAgent':
+            profile_setting = {'profile': profiles[name]} if name in profiles else {}
             validate_config(dict(binary=str(binary), binary_sha256=settings['binary_sha256'],
                                  root='/workspace', home='/installed-agent/arena-home', logs='/logs/agent/run',
                                  model=contestant['model'], base_url=contestant['base_url'],
                                  max_model_requests=settings['budget']['max_steps'],
                                  max_output_tokens=settings['budget']['max_output_tokens'],
-                                 timeout_seconds=settings['budget']['timeout_seconds'], **settings['sampling']))
+                                 timeout_seconds=settings['budget']['timeout_seconds'],
+                                 **settings['sampling'], **profile_setting))
         c_entry = {k: contestant[k] for k in ('model_revision_sha256', 'quantization')}
         if schema_version == 2:
-            if contestant.get('harness') is not None:
+            if name in profiles:
+                c_entry['harness'] = f'keel-{profiles[name]}'
+            elif contestant.get('harness') is not None:
                 c_entry['harness'] = contestant['harness']
             if contestant.get('edge_profile') is not None:
                 c_entry['edge_profile'] = contestant['edge_profile']
@@ -148,7 +156,8 @@ def freeze(settings, output):
                          'environment_sha256': canonical_hash({'backend': HARBOR_VERSION,
                              'environment': settings['environment'], 'sources': task_sources,
                              'thermal_limit_c': limit, 'order': 'serial-rotating-v1',
-                             'code': _code_hashes()}),
+                             'code': _code_hashes(),
+                             **({'keel_profiles': profiles} if profiles else {})}),
                          'sampling_sha256': canonical_hash({'policy': settings['sampling'], 'seed_schedule': 'base-plus-repetition'}),
                          'budget': settings['budget']}}
     if schema_version == 2 and settings.get('hardware') is not None:
@@ -174,6 +183,8 @@ def freeze(settings, output):
                               'max_output_tokens': settings['budget']['max_output_tokens'],
                               'timeout_seconds': settings['budget']['timeout_seconds'],
                               **dict(settings['sampling'], seed=settings['sampling']['seed'] + repetition)}
+                    if contestant_name in profiles:
+                        kwargs['profile'] = profiles[contestant_name]
                 else:
                     kwargs = dict(contestant.get('agent_kwargs') or {})
                 config = TrialConfig(

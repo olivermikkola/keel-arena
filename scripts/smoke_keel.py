@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--profile', choices=('minimal', 'full'))
     parser.add_argument('--binary', type=Path, required=True)
     parser.add_argument('--out', type=Path, required=True, help='new private proof directory outside public Git')
     args = parser.parse_args()
@@ -65,6 +66,8 @@ def main():
                   'base_url': f'http://127.0.0.1:{server.server_port}/v1',
                   'max_model_requests': 3, 'max_output_tokens': 256, 'context_tokens': 16384,
                   'temperature': 0.0, 'top_p': 1.0, 'seed': 0, 'thinking': None, 'timeout_seconds': 15}
+        if args.profile is not None:
+            config['profile'] = args.profile
         path = args.out / 'config.json'
         path.write_text(json.dumps(config))
         env = {**os.environ, 'ARENA_INSTRUCTION': 'Create proof.txt containing the requested proof text.'}
@@ -77,6 +80,11 @@ def main():
         report = {'kind': 'scripted-provider-integration-proof', 'model_inference': False,
                   'passed': passed and observed, 'binary_sha256': digest,
                   'provider_requests': len(requests), 'tool_result_replayed': observed}
+        if args.profile is not None:
+            runtime_path = args.out / 'logs' / 'runtime.json'
+            if runtime_path.is_file():
+                report['profile'] = json.loads(runtime_path.read_text())['policy'].get('profile')
+            report['passed'] = report['passed'] and report.get('profile') == args.profile
         (args.out / 'proof.json').write_text(json.dumps(report, indent=2) + '\n')
         print(json.dumps(report, indent=2))
         return 0 if report['passed'] else 1

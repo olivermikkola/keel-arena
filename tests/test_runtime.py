@@ -117,7 +117,10 @@ with urllib.request.urlopen(req) as response:
 '''
 
     def test_actual_subprocess_gateway_limits_policy_and_credentials(self):
-        result = self.launch(self.REQUEST)
+        result = self.launch(self.REQUEST + """
+import sys
+assert '--profile' not in sys.argv
+""")
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
         body, auth = self.requests[0]
         self.assertEqual(body['max_tokens'], 128)
@@ -131,6 +134,15 @@ with urllib.request.urlopen(req) as response:
         self.assertEqual(self.metadata['output_tokens'], 2)
         self.assertEqual(self.metadata['status'], 'completed')
         self.assertNotIn('fixture-secret', (self.root / 'logs/completion-1.json').read_text())
+
+    def test_profile_is_passed_as_a_binary_option_and_recorded(self):
+        result = self.launch(self.REQUEST + """
+import sys
+index = sys.argv.index('--profile')
+assert sys.argv[index + 1:] == ['minimal', '--', 'synthetic test']
+""", profile='minimal')
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertEqual(self.metadata['policy']['profile'], 'minimal')
 
     def test_request_budget_is_enforced_independently_of_agent_exit(self):
         # Agent deliberately catches the HTTP failure and exits zero.

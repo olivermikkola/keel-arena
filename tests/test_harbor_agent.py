@@ -33,7 +33,7 @@ class HarborAgentTest(unittest.TestCase):
                          extra_env={'KEEL_API_KEY': 'fixture-secret'}, **kwargs)
 
     def test_real_sdk_setup_and_run_contract(self):
-        agent = self.agent(skip_install=True)
+        agent = self.agent(skip_install=True, profile='minimal')
         commands, uploads = [], []
 
         class Environment:
@@ -55,6 +55,7 @@ class HarborAgentTest(unittest.TestCase):
         self.assertIn('/installed-agent/arena-runtime.py', [p for p, _ in uploads])
         config = json.loads(next(raw for path, raw in uploads if path.endswith('arena-run.json')))
         self.assertEqual(config['binary_sha256'], self.hash)
+        self.assertEqual(config['profile'], 'minimal')
         launch = next(c for c in commands if 'python3 /installed-agent/arena-runtime.py' in c['command'])
         self.assertEqual(launch['env']['ARENA_INSTRUCTION'], 'prompt; $(not-a-command)')
         self.assertEqual(launch['env']['KEEL_API_KEY'], 'fixture-secret')
@@ -75,7 +76,7 @@ class HarborAgentTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.agent()
         self.hash = hashlib.sha256(self.binary.read_bytes()).hexdigest()
-        for kwargs in ({'max_model_requests': 0}, {'thinking': 'false'}, {'top_p': 2}):
+        for kwargs in ({'max_model_requests': 0}, {'thinking': 'false'}, {'top_p': 2}, {'profile': 'standard'}):
             with self.assertRaises(ValueError):
                 self.agent(**kwargs)
 

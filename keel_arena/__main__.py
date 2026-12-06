@@ -70,6 +70,8 @@ def main(argv=None):
     parser.add_argument("--contestant", action="append", default=[], help="name=model@base_url[|quant|harness|KEY_ENV]")
     parser.add_argument("--repetitions", type=int, default=1, help="repetitions per task for init-study")
     parser.add_argument("--thermal-limit", type=int, default=65, help="CPU thermal limit C for init-study")
+    parser.add_argument("--compare-keel-profiles", action="store_true",
+                        help="init-study: compare minimal and full for one Keel contestant")
     parser.add_argument("--probe-edge", action="store_true", help="probe contestant endpoints during init-study")
     # probe-edge / judge shared options
     parser.add_argument("--base-url", help="OpenAI-compatible endpoint base URL")
@@ -136,6 +138,8 @@ def main(argv=None):
         parser.error(f"{args.command} requires an input path")
     if args.command == "import-harbor" and not args.jobs_root:
         parser.error("import-harbor requires --jobs-root")
+    if args.compare_keel_profiles and (args.command != "init-study" or len(args.contestant) != 1):
+        parser.error("--compare-keel-profiles requires one --contestant with init-study")
     if args.command in ("freeze-study", "export-trace", "init-study", "cards", "view") and not args.out:
         parser.error("this command requires --out")
     if args.command == "view" and args.port < 0:
@@ -229,6 +233,7 @@ def main(argv=None):
                 repetitions=args.repetitions,
                 thermal_limit_c=args.thermal_limit,
                 probe_edge=args.probe_edge,
+                compare_keel_profiles=args.compare_keel_profiles,
             )
             if args.baselines:
                 from .baselines import load_catalog, predict_model, resolve_model
