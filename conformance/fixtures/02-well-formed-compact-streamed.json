@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "well-formed-compact-streamed",
+  "title": "Single compact tool call streamed across tag boundaries",
+  "category": "streaming",
+  "description": "A compact single-line <tool_call><function=...> split arbitrarily across stream chunks.",
+  "input": {
+    "chunks": [
+      "Checking now.\n<tool_",
+      "call><function=read_fi",
+      "le><parameter=path>Cargo.to",
+      "ml</parameter></function></tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "Checking now.",
+    "calls": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "Cargo.toml"
+        }
+      }
+    ]
+  }
+}

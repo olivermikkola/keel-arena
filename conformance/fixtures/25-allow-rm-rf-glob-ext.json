@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "allow-rm-rf-glob-ext",
+  "title": "Allow rm -rf *.o (must not match rm -rf *)",
+  "category": "veto",
+  "description": "Removing object files with *.o must not be blocked by the rm -rf * rule.",
+  "input": {
+    "chunks": [
+      "<tool_call><function=shell><parameter=command>rm -rf *.o</parameter></function></tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "",
+    "calls": [
+      {
+        "name": "shell",
+        "arguments": {
+          "command": "rm -rf *.o"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "well-formed-call",
+  "title": "Single well-formed tool call (canonical multiline)",
+  "category": "basic",
+  "description": "A canonical multiline <tool_call><function=...> invocation with one parameter.",
+  "input": {
+    "chunks": [
+      "<tool_call>\n<function=read_file>\n<parameter=path>\nsrc/main.rs\n</parameter>\n</function>\n</tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "",
+    "calls": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "src/main.rs"
+        }
+      }
+    ]
+  }
+}

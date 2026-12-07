@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "id": "args-quotes-and-newlines",
+  "title": "Arguments containing quotes, backslashes, indentation, and newlines",
+  "category": "escaping",
+  "description": "Parameter values must preserve double quotes, single quotes, backslashes, indentation, and internal newlines verbatim.",
+  "input": {
+    "chunks": [
+      "<tool_call>\n<function=write_file>\n<parameter=path>\nnotes.py\n</parameter>\n<parameter=content>\n",
+      "def greet(name):\n    msg = \"Hello, '\" + name + \"'!\\n\"\n    return msg\n",
+      "</parameter>\n</function>\n</tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "",
+    "calls": [
+      {
+        "name": "write_file",
+        "arguments": {
+          "path": "notes.py",
+          "content": "def greet(name):\n    msg = \"Hello, '\" + name + \"'!\\n\"\n    return msg"
+        }
+      }
+    ]
+  }
+}

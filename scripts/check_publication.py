@@ -23,6 +23,8 @@ ALLOWED_DIRS = {
     "scripts",
     ".github/workflows",
     "tasks/repair",
+    "conformance",
+    "conformance/fixtures",
 }
 ALLOWED_DIRS |= {
     f"tasks/repair/{task}{part}"

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "think-leakage-plain-text",
+  "title": "Stray </think> leakage before plain text (streamed)",
+  "category": "thinking",
+  "description": "Prompt prefilled <think>, so model emits reasoning then </think> split across chunks followed by visible text.",
+  "input": {
+    "chunks": [
+      "Let me verify the arithmetic: 6 * 7 = 42.\n</thi",
+      "nk>\nThe answer is 42."
+    ]
+  },
+  "expected": {
+    "kind": "plain_text",
+    "text": "The answer is 42."
+  }
+}

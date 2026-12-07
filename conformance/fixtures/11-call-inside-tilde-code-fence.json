@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "call-inside-tilde-code-fence",
+  "title": "Tool call inside a Markdown tilde code fence must not run",
+  "category": "fencing",
+  "description": "A <tool_call> inside a ~~~ fence must remain plain text with zero calls.",
+  "input": {
+    "chunks": [
+      "Example:\n~~~\n<tool_call><function=read_file><parameter=path>README.md</parameter></function></tool_call>\n~~~"
+    ]
+  },
+  "expected": {
+    "kind": "plain_text",
+    "text": "Example:\n~~~\n<tool_call><function=read_file><parameter=path>README.md</parameter></function></tool_call>\n~~~"
+  }
+}
