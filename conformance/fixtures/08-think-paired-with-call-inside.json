@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "think-paired-with-call-inside",
+  "title": "Tool call mentioned inside <think>...</think> must not run",
+  "category": "thinking",
+  "description": "A <tool_call> inside a <think> block is private reasoning and must be stripped, leaving only plain text.",
+  "input": {
+    "chunks": [
+      "<think>Maybe I could call <tool_call><function=shell><parameter=command>ls</parameter></function></tool_call>, actually no need.</think>\nAll set, no tools needed."
+    ]
+  },
+  "expected": {
+    "kind": "plain_text",
+    "text": "All set, no tools needed."
+  }
+}

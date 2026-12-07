@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "call-inside-backtick-code-fence",
+  "title": "Tool call inside a Markdown backtick code fence must not run",
+  "category": "fencing",
+  "description": "A <tool_call> shown as documentation inside a ```xml fence must remain plain text with zero calls.",
+  "input": {
+    "chunks": [
+      "Here is how the protocol looks:\n```xml\n<tool_call>\n<function=shell>\n<parameter=command>echo should-not-run</parameter>\n</function>\n</tool_call>\n```\nUse it carefully."
+    ]
+  },
+  "expected": {
+    "kind": "plain_text",
+    "text": "Here is how the protocol looks:\n```xml\n<tool_call>\n<function=shell>\n<parameter=command>echo should-not-run</parameter>\n</function>\n</tool_call>\n```\nUse it carefully."
+  }
+}

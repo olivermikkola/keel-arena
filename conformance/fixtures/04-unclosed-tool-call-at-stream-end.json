@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "unclosed-tool-call-at-stream-end",
+  "title": "Unclosed <tool_call> truncated at stream end",
+  "category": "parse_error",
+  "description": "Stream ends before </tool_call> arrives; must report a parse_error and not execute.",
+  "input": {
+    "chunks": [
+      "Reading the file.\n<tool_call>\n<function=read_file>\n",
+      "<parameter=path>\nsrc/main.rs\n</parameter>\n</function>"
+    ]
+  },
+  "expected": {
+    "kind": "parse_error",
+    "error_kind": "unclosed_tag"
+  }
+}

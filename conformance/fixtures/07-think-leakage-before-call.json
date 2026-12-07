@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "think-leakage-before-call",
+  "title": "Stray </think> leakage followed by a tool call",
+  "category": "thinking",
+  "description": "Leaked reasoning before stray </think> is discarded; the subsequent tool call is parsed cleanly.",
+  "input": {
+    "chunks": [
+      "I should inspect Cargo.toml first.\n</think>\n",
+      "<tool_call>\n<function=read_file>\n<parameter=path>\nCargo.toml\n</parameter>\n</function>\n</tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "",
+    "calls": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "Cargo.toml"
+        }
+      }
+    ]
+  }
+}

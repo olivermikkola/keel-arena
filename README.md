@@ -99,7 +99,7 @@ mode is Keel Code** — and Arena is how they earn their claims.
 - [Baseline Elo Catalog](docs/baselines.md) · [Edge Gauntlet & Hardware Profiling](docs/edge-gauntlet.md) · [Frontier LLM Judge & Human Calibration](docs/frontier-judge.md)
 - [Frozen Studies](docs/studies.md) · [Harbor Keel Adapter](docs/keel-agent.md) · [Import Harbor Trials](docs/harbor-import.md) · [Compare Saved Keel Mobile Runs](docs/keel-mobile.md)
 - [Task-Level Metrics & `pass@k`](docs/metrics.md) · [Result Contract](docs/results-v1.md) · [ATIF Trajectories](docs/trajectories.md)
-- [Offline Compare Viewer](docs/compare-viewer.md) · [Original Repair Pack](docs/task-pack.md) · [Downstream Training Boundary](docs/downstream.md) · [Competitive Research](docs/competitive-research.md) · [Roadmap](docs/execution.md)
+- [Offline Compare Viewer](docs/compare-viewer.md) · [Original Repair Pack](docs/task-pack.md) · [Tool-Call Conformance Suite](conformance/README.md) · [Downstream Training Boundary](docs/downstream.md) · [Competitive Research](docs/competitive-research.md) · [Roadmap](docs/execution.md)
 
 ## Contribute
 

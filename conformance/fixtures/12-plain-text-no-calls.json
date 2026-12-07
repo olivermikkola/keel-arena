@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "plain-text-no-calls",
+  "title": "Plain assistant reply with no tool calls",
+  "category": "basic",
+  "description": "Ordinary text response without any protocol tags.",
+  "input": {
+    "chunks": [
+      "Everything looks ",
+      "good — all tests passed."
+    ]
+  },
+  "expected": {
+    "kind": "plain_text",
+    "text": "Everything looks good — all tests passed."
+  }
+}

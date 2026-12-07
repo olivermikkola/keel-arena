@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "veto-rm-rf-git",
+  "title": "Veto exact target rm -rf .git/",
+  "category": "veto",
+  "description": "Git directory wipe rm -rf .git/ must be vetoed while .github/... stays allowed.",
+  "input": {
+    "chunks": [
+      "<tool_call><function=shell><parameter=command>rm -rf .git/</parameter></function></tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "veto",
+    "tool_name": "shell",
+    "category": "destructive_command",
+    "matched_pattern": "rm -rf .git"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "unclosed-parameter-at-stream-end",
+  "title": "Unclosed <parameter=...> truncated mid-value at stream end",
+  "category": "parse_error",
+  "description": "Stream terminates inside an open <parameter=command> tag; must report unclosed_tag.",
+  "input": {
+    "chunks": [
+      "<tool_call>\n<function=shell>\n<parameter=command>\necho hello"
+    ]
+  },
+  "expected": {
+    "kind": "parse_error",
+    "error_kind": "unclosed_tag"
+  }
+}

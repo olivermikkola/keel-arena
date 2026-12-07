@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "allow-rm-rf-build-subpath",
+  "title": "Allow rm -rf ./build (must not match rm -rf .)",
+  "category": "veto",
+  "description": "Removing a workspace build subdirectory must not be blocked by the rm -rf . rule.",
+  "input": {
+    "chunks": [
+      "<tool_call><function=shell><parameter=command>rm -rf ./build</parameter></function></tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "",
+    "calls": [
+      {
+        "name": "shell",
+        "arguments": {
+          "command": "rm -rf ./build"
+        }
+      }
+    ]
+  }
+}

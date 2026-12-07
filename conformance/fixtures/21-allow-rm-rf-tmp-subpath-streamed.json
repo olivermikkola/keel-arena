@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "allow-rm-rf-tmp-subpath-streamed",
+  "title": "Allow rm -rf /tmp/t streamed split right after / (keel-code #89)",
+  "category": "veto",
+  "description": "Exact regression from keel-code #89: chunk boundary immediately after 'rm -rf /' followed by 'tmp/t' must NOT false-veto.",
+  "input": {
+    "chunks": [
+      "<tool_call>\n<function=shell>\n<parameter=command>\nrm -rf /",
+      "tmp/t\n</parameter>\n</function>\n</tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "",
+    "calls": [
+      {
+        "name": "shell",
+        "arguments": {
+          "command": "rm -rf /tmp/t"
+        }
+      }
+    ]
+  }
+}

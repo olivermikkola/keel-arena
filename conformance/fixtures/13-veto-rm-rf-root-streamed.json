@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "veto-rm-rf-root-streamed",
+  "title": "Veto exact target rm -rf / (streamed)",
+  "category": "veto",
+  "description": "Exact root wipe rm -rf / split across stream chunks must be vetoed once the target ends.",
+  "input": {
+    "chunks": [
+      "<tool_call>\n<function=shell>\n<parameter=command>\nrm -rf /",
+      "\n</parameter>\n</function>\n</tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "veto",
+    "tool_name": "shell",
+    "category": "destructive_command",
+    "matched_pattern": "rm -rf /"
+  }
+}
