@@ -97,3 +97,22 @@ Each file in `conformance/fixtures/*.json` is a single UTF-8 JSON object:
 4. Fail the test suite on any mismatch.
 
 In `keel-arena`, `python3 -m unittest discover -s tests -v` validates all fixture files against the schema above.
+
+## Conforming Keel harnesses (5 languages)
+
+All five Keel implementation languages run the shared 25-fixture suite in `conformance/fixtures/`:
+
+| Harness | Language | Runner / Test Suite | Command |
+| --- | --- | --- | --- |
+| **Keel Arena** (this repo) | Python | `tests/test_conformance_fixtures.py` (schema + fixture invariants) | `python3 -m unittest discover -s tests -v` |
+| **[Keel Code](https://github.com/olivermikkola/keel-code)** | Rust | `crates/keel-agent/tests/conformance.rs` | `cargo test -p keel-agent --test conformance` |
+| **[Keel Desktop](https://github.com/olivermikkola/keel-desktop)** | Rust | `crates/keel-core/tests/conformance.rs` | `cargo test -p keel-core --test conformance` |
+| **[Keel Mobile for Android](https://github.com/olivermikkola/keel-mobile-android)** | Kotlin | `harness/src/test/kotlin/com/keelmobile/harness/ConformanceTest.kt` | `./gradlew :harness:test` |
+| **[Keel Mobile](https://moesystems.com/keel/mobile/)** (iOS) | Swift | `HarnessTests/ConformanceTests.swift` | `swift test --filter ConformanceTests` |
+| **[Keel Web](https://moesystems.com/keel/web/)** | TypeScript | `apps/web/src/conformance.test.ts` | `npm test` |
+
+### Fixture evolution policy
+
+Because downstream CI workflows check out `keel-arena` `main` to load `conformance/fixtures/*.json`, new fixtures or schema changes should either:
+1. Verify compatibility against existing harnesses before merging to `main`, or
+2. Bump `schema_version` when introducing breaking expectations.
