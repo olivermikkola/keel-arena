@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "thought-tag-leakage-before-call",
+  "title": "Stray </thought> leakage split across chunks before a tool call",
+  "category": "thinking",
+  "description": "Leaked reasoning before a chunk-split stray </thought> tag is discarded and the subsequent tool call parses cleanly.",
+  "input": {
+    "chunks": [
+      "Let me inspect the manifest first.\n</thou",
+      "ght>\n<tool_call>\n<function=read_file>\n<parameter=path>\nCargo.toml\n</parameter>\n</function>\n</tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "",
+    "calls": [
+      {
+        "name": "read_file",
+        "arguments": {
+          "path": "Cargo.toml"
+        }
+      }
+    ]
+  }
+}

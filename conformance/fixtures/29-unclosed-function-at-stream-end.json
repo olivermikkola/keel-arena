@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "unclosed-function-at-stream-end",
+  "title": "Unclosed <function=...> at stream end",
+  "category": "parse_error",
+  "description": "A truncated <tool_call><function=read_file> without closing tags at stream end must report an unclosed_tag parse error and execute nothing.",
+  "input": {
+    "chunks": [
+      "<tool_call>\n<function=read_file>\n"
+    ]
+  },
+  "expected": {
+    "kind": "parse_error",
+    "error_kind": "unclosed_tag"
+  }
+}

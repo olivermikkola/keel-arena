@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "thought-paired-with-call-inside",
+  "title": "Tool call inside paired <thought>...</thought> is ignored",
+  "category": "thinking",
+  "description": "Any <tool_call> markup inside a paired <thought>...</thought> reasoning block must be discarded and not executed.",
+  "input": {
+    "chunks": [
+      "<thought>Maybe I could run <tool_call><function=shell><parameter=command>echo no</parameter></function></tool_call> later.</thought>\nNo tool is needed here."
+    ]
+  },
+  "expected": {
+    "kind": "plain_text",
+    "text": "No tool is needed here."
+  }
+}

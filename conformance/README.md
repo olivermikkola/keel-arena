@@ -100,7 +100,7 @@ In `keel-arena`, `python3 -m unittest discover -s tests -v` validates all fixtur
 
 ## Conforming Keel harnesses (5 languages)
 
-All five Keel implementation languages run the shared 25-fixture suite in `conformance/fixtures/`:
+All five Keel implementation languages run the shared 31-fixture suite in `conformance/fixtures/`:
 
 | Harness | Language | Runner / Test Suite | Command |
 | --- | --- | --- | --- |

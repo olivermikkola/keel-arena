@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "zero-arg-tool-call",
+  "title": "Well-formed zero-argument tool call",
+  "category": "basic",
+  "description": "A <function=NAME></function> block with zero <parameter=...> elements must parse cleanly with an empty arguments object.",
+  "input": {
+    "chunks": [
+      "<tool_call><function=list_files></function></tool_call>"
+    ]
+  },
+  "expected": {
+    "kind": "calls",
+    "text": "",
+    "calls": [
+      {
+        "name": "list_files",
+        "arguments": {}
+      }
+    ]
+  }
+}
