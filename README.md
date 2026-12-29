@@ -7,9 +7,11 @@
 **Is your local model actually any good?** Keel Arena answers that on your own
 hardware: same tasks, same rules, honest scores — no leaderboard hype.
 
-**Edge AI & coding-agent benchmarking suite.** Compare local models, quantizations, and agent harnesses inside identical isolated environments with deterministic checks, **blinded Frontier LLM judging + human calibration**, hardware/throughput profiling, and shareable SVG scorecards.
-
-**Public tooling. Private evaluations. Training stays downstream.**
+Compare local models, quantizations and agent harnesses in identical isolated
+environments. Most tasks are scored by fixed checks; the rest by a blinded LLM
+judge that you can correct by hand. You get speed and hardware numbers and
+scorecards to share. The tooling is public, your results stay with you: nothing
+is uploaded, and there is no public leaderboard.
 
 <table>
 <tr>
@@ -21,29 +23,21 @@ hardware: same tasks, same rules, honest scores — no leaderboard hype.
 
 ## First 60 seconds
 
-Requires Python 3.11+ with **zero third-party dependencies** for validation, reporting, judging, hardware probing, and SVG/HTML cards (no containers, accounts, or API keys needed to try):
+You need Python 3.11+ and nothing else. No containers, accounts or API keys:
 
 ```sh
 git clone https://github.com/olivermikkola/keel-arena.git && cd keel-arena
 
-python3 -m keel_arena list-suites        # see 19 tasks including the two repair tasks
-python3 -m keel_arena probe-edge         # auto-detect CPU, RAM, GPU/Vulkan/CUDA, thermals
-python3 -m keel_arena list-models --baselines examples/baselines/catalog.json --size-tier 3-8B
-python3 -m keel_arena baselines --baselines examples/baselines --format markdown
-python3 -m keel_arena predict --baselines examples/baselines \
-  --model Qwen2.5-Coder-7B-Instruct --format markdown
-python3 -m keel_arena validate examples/synthetic-gauntlet-results.json
+python3 -m keel_arena list-suites        # the 19 tasks
+python3 -m keel_arena probe-edge         # what your CPU, RAM and GPU are
 python3 -m keel_arena report examples/synthetic-gauntlet-results.json --format markdown
-python3 -m keel_arena report examples/synthetic-gauntlet-results.json \
-  --baselines examples/baselines/catalog.json --format markdown
 python3 -m keel_arena cards examples/synthetic-gauntlet-results.json --out ./demo-cards
 python3 -m keel_arena view examples/synthetic-gauntlet-results.json --out ./artifacts/demo-compare
-python3 -m keel_arena view examples/synthetic-keel-mobile/base-run \
-  --against examples/synthetic-keel-mobile/adapted-run --out ./artifacts/demo-paired-mobile
-python3 -m keel_arena compare-keel-mobile examples/synthetic-keel-mobile/base-run \
-  --against examples/synthetic-keel-mobile/adapted-run --format markdown
-python3 -m unittest discover -s tests -v && python3 scripts/check_publication.py
 ```
+
+The example files are made up, so you can see the output before running a model.
+To look up published scores for known models, see [baselines](docs/baselines.md);
+to compare two Keel Mobile runs, see [Keel Mobile](docs/keel-mobile.md).
 
 Optional local install adds the `keel-arena` executable (`python3 -m pip install .`, or `python3 -m pip install '.[harbor]'` for Python 3.12+ with Harbor 0.26.0 container studies).
 
@@ -76,23 +70,20 @@ HARBOR_TELEMETRY=0 python3 -m keel_arena run-study "$PRIVATE_STUDY_DIR"
 python3 -m keel_arena cards "$PRIVATE_STUDY_DIR/results.json" --out "$PRIVATE_STUDY_DIR/cards"
 ```
 
-Start from `examples/study-template.json` if you prefer a hand-authored v1 matrix. Keep task banks, model manifests, raw traces, and study outputs **outside Git** (or inside ignored `private/`, `runs/`, and `artifacts/`). There is no automatic upload or public leaderboard.
+Start from `examples/study-template.json` if you prefer a hand-authored v1 matrix. Keep task banks, model manifests, raw traces, and study outputs **outside Git** (or inside ignored `private/`, `runs/`, and `artifacts/`).
 
-## Where it fits
+## The Keel family
 
-Arena is the proof layer of the [Keel family](https://github.com/olivermikkola/keel-code/blob/main/docs/VISION.md):
-**Keel Code is the terminal coding agent, Keel Desktop is the everyday app whose Code
-mode is Keel Code** — and Arena is how they earn their claims.
-
-| Project | Responsibility |
+| Product | What it is |
 | --- | --- |
-| [Keel Code](https://github.com/olivermikkola/keel-code) | CLI + TUI coding-agent harness (`keel`) for small local models |
-| [Keel Desktop](https://github.com/olivermikkola/keel-desktop) | Everyday local-AI app (Chat, Work, Images, Code) |
-| [Keel Mobile](https://moesystems.com/keel/mobile/) / [Keel Console](https://github.com/olivermikkola/keel-xbox) | On-device iPhone agent / living-room Xbox app |
-| [Keel Mobile for Android](https://github.com/olivermikkola/keel-mobile-android) | On-device Android agent, source-build pre-alpha |
-| [Keel Web](https://moesystems.com/keel/web/) | Browser-local WebGPU AI agent — runs in your browser with no install |
-| **Keel Arena** (this repo) | External baseline Elo catalog + Keel-specific Edge Gauntlet, frontier LLM judge, hardware profiling, and scorecards |
-| `llm-lab` (or downstream consumer) | Training-data selection, SFT/DPO experiments, and model weights |
+| [Keel Desktop](https://github.com/olivermikkola/keel-desktop) | The everyday app for Mac, Windows and Linux |
+| [Keel for iPhone and iPad](https://moesystems.com/keel/mobile/) | Runs the model on the phone. On the App Store |
+| [Keel Web](https://moesystems.com/keel/web/) | Runs in your browser, nothing to install |
+| [Keel Code](https://github.com/olivermikkola/keel-code) | Coding agent for the terminal |
+| [Keel for Android](https://github.com/olivermikkola/keel-mobile-android) | Pre-alpha, build it from source |
+| **Keel Arena** (this repo) | Benchmarks for local models and agents |
+
+How they fit together: [product vision](https://github.com/olivermikkola/keel-code/blob/main/docs/VISION.md).
 
 ## Documentation
 
