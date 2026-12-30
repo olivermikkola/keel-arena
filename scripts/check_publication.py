@@ -7,7 +7,7 @@ from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
 ALLOWED_FILES = {
-    ".gitignore", "AGENTS.md", "README.md", "LICENSE", "CONTRIBUTING.md",
+    ".gitignore", "AGENTS.md", "CLAUDE.md", "README.md", "LICENSE", "CONTRIBUTING.md",
     "SECURITY.md", "pyproject.toml", ".github/pull_request_template.md",
     "tasks/suites.json", "tasks/gauntlet/manifest.json",
 }
